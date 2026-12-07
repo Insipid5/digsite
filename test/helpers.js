@@ -3,6 +3,10 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
+// An empty global git config (os.devNull does not work as a config path on Windows).
+const EMPTY_CONFIG = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'digsite-cfg-')), 'gitconfig');
+fs.writeFileSync(EMPTY_CONFIG, '');
+
 /**
  * Build a small repo with commits in 2019, 2021 and 2023.
  * Returns the repo path. Steps: [{ date, files: {path: content|null}, msg, author }]
@@ -10,7 +14,7 @@ import { execFileSync } from 'node:child_process';
 export function makeRepo(steps) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'digsite-test-'));
   const run = (args, env = {}) =>
-    execFileSync('git', args, { cwd: dir, env: { ...process.env, GIT_CONFIG_GLOBAL: os.devNull, GIT_CONFIG_NOSYSTEM: '1', ...env }, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
+    execFileSync('git', args, { cwd: dir, env: { ...process.env, GIT_CONFIG_GLOBAL: EMPTY_CONFIG, GIT_CONFIG_NOSYSTEM: '1', ...env }, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
   run(['init', '-q', '-b', 'main']);
   for (const s of steps) {
     for (const [p, content] of Object.entries(s.files)) {
