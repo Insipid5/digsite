@@ -47,7 +47,7 @@ Hover anything in the HTML version ([live examples](https://insipid5.github.io/d
 <tr>
 <td><b>git/git</b><br>The oldest living line is <code>return 0;</code>, written by Linus Torvalds on 2005-04-07 in the very first commit, “Initial revision of "git", the information manager from hell”.</td>
 <td><b>jquery/jquery</b><br>The oldest living line is <code>jQuery.fn = jQuery.prototype = {</code>, written on 2006-06-22. 21 layers deep.</td>
-<td><b>bitcoin/bitcoin</b><br>The oldest living line is the MIT license text in <code>COPYING</code> from 2009. 957,530 living lines, 1,471 fossils.</td>
+<td><b>bitcoin/bitcoin</b><br>The oldest living line is the MIT license text in <code>COPYING</code> from 2009. 670,585 living lines, 1,376 fossils.</td>
 </tr>
 <tr>
 <td width="33%"><a href="https://insipid5.github.io/digsite/gallery/react/digsite.html"><img src="docs/gallery/react/thumb.png" alt="facebook/react"></a></td>
@@ -139,7 +139,7 @@ Don't have npm? Clone this repo and run `node bin/digsite.js`. It has zero depen
 4. **Clocks.** Some commits carry impossible dates (1970, or a 2099 typo). A commit keeps its author date unless that date is before 1971, more than a year older than the project's first real commit, later than when it was committed, or in the future; then the commit date is used.
 5. **Art.** The cross-section is drawn as plain SVG. Wobbly layer edges, pebbles and fossil positions come from a random generator seeded with the repo name, so the same repo always gets the same picture, and every repo gets its own.
 
-How long it takes depends on the number of files and the length of history: On a 4-core machine: express (6,000 commits) about 4 seconds, jQuery 7 seconds, React (4,000 sampled files) about 4 minutes, bitcoin 5 minutes, git/git (83,000 commits) 14 minutes. Most of that is `git blame`; `--max-files 1000` makes big repos much faster. Remote repos are cloned once into `~/.cache/digsite` and updated on the next run; delete that folder to free the space. digsite needs the full history, so it refuses shallow clones (run `git fetch --unshallow` first).
+How long it takes depends on the number of files and the length of history: On a 4-core machine: express (6,000 commits) about 5 seconds, jQuery 9 seconds, React (4,000 sampled files) about 5 minutes, bitcoin 6 minutes, git/git (83,000 commits, 4,000 sampled files) 18 minutes. Most of that is `git blame`; `--max-files 1000` makes big repos much faster. Remote repos are cloned once into `~/.cache/digsite` and updated on the next run; delete that folder to free the space. digsite needs the full history, so it refuses shallow clones (run `git fetch --unshallow` first).
 
 Everything runs on your machine with your own git. Nothing is uploaded anywhere, so it works on private repos too.
 

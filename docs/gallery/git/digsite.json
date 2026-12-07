@@ -5,17 +5,17 @@
     "sha": "2fbb48669fb5d142124e5f71cb194163dfd392c6",
     "time": 1796600460
   },
-  "generatedAt": "2026-12-07T03:19:12.934Z",
+  "generatedAt": "2026-12-06T23:41:00.000Z",
   "files": {
-    "rock": 4837,
+    "rock": 4760,
     "blamed": 4000,
     "sampled": true
   },
   "totals": {
-    "lines": 1671201,
+    "lines": 1085336,
     "commits": 83214,
-    "authors": 2511,
-    "fossils": 670,
+    "authors": 2412,
+    "fossils": 666,
     "years": 22
   },
   "bedrock": {
@@ -28,749 +28,749 @@
   "layers": [
     {
       "year": 2005,
-      "lines": 23140,
+      "lines": 23481,
       "commits": 2952,
       "deletions": 49697,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 9996
+          "lines": 10229
         },
         {
           "name": "Linus Torvalds",
-          "lines": 2801
+          "lines": 2165
         },
         {
           "name": "Paul Mackerras",
-          "lines": 1658
+          "lines": 1631
         }
       ],
       "topFiles": [
         {
           "path": "gitk-git/gitk",
-          "lines": 1723
+          "lines": 1696
         },
         {
           "path": "git-archimport.perl",
-          "lines": 1233
+          "lines": 1214
         },
         {
           "path": "t/t4100/t-apply-5.patch",
-          "lines": 736
+          "lines": 725
         }
       ]
     },
     {
       "year": 2006,
-      "lines": 41087,
+      "lines": 43414,
       "commits": 3604,
       "deletions": 62727,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 12472
+          "lines": 14473
         },
         {
           "name": "Jakub Narębski",
-          "lines": 3244
+          "lines": 3192
         },
         {
-          "name": "Paul Mackerras",
-          "lines": 2902
+          "name": "Linus Torvalds",
+          "lines": 2930
         }
       ],
       "topFiles": [
         {
           "path": "gitweb/gitweb.perl",
-          "lines": 3242
+          "lines": 3190
         },
         {
           "path": "gitk-git/gitk",
-          "lines": 3003
+          "lines": 2955
         },
         {
           "path": "git-cvsserver.perl",
-          "lines": 2639
+          "lines": 2597
         }
       ]
     },
     {
       "year": 2007,
-      "lines": 58662,
-      "commits": 4761,
-      "deletions": 74032,
+      "lines": 58095,
+      "commits": 4722,
+      "deletions": 69821,
       "topAuthors": [
         {
-          "name": "Shawn O. Pearce",
-          "lines": 12765
-        },
-        {
           "name": "Junio C Hamano",
-          "lines": 10559
+          "lines": 11401
         },
         {
-          "name": "Paul Mackerras",
-          "lines": 4353
+          "name": "Shawn O. Pearce",
+          "lines": 11381
+        },
+        {
+          "name": "J. Bruce Fields",
+          "lines": 4430
         }
       ],
       "topFiles": [
         {
           "path": "gitk-git/gitk",
-          "lines": 4658
+          "lines": 4584
         },
         {
-          "path": "git-gui/po/hu.po",
-          "lines": 1868
+          "path": "Documentation/user-manual.adoc",
+          "lines": 4335
         },
         {
-          "path": "git-gui/po/it.po",
-          "lines": 1803
+          "path": "git-gui/git-gui.sh",
+          "lines": 1416
         }
       ]
     },
     {
       "year": 2008,
-      "lines": 50697,
-      "commits": 3266,
-      "deletions": 45656,
+      "lines": 41939,
+      "commits": 3205,
+      "deletions": 36527,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 8110
+          "lines": 8592
         },
         {
           "name": "Alexander Gavrilov",
-          "lines": 3729
+          "lines": 3763
         },
         {
-          "name": "Christian Couder",
-          "lines": 3269
+          "name": "Miklos Vajna",
+          "lines": 2104
         }
       ],
       "topFiles": [
         {
-          "path": "git-gui/po/nb.po",
-          "lines": 2989
-        },
-        {
           "path": "gitk-git/gitk",
-          "lines": 2683
+          "lines": 2641
         },
         {
-          "path": "git-gui/po/fr.po",
-          "lines": 2618
+          "path": "gitweb/gitweb.perl",
+          "lines": 1150
+        },
+        {
+          "path": "graph.c",
+          "lines": 991
         }
       ]
     },
     {
       "year": 2009,
-      "lines": 46711,
-      "commits": 2760,
-      "deletions": 27501,
+      "lines": 42388,
+      "commits": 2749,
+      "deletions": 25473,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 5276
+          "lines": 5806
         },
         {
           "name": "Christian Couder",
-          "lines": 3321
+          "lines": 3232
         },
         {
-          "name": "Jimmy Angelakos",
-          "lines": 2631
+          "name": "Sam Vilain",
+          "lines": 2440
         }
       ],
       "topFiles": [
         {
-          "path": "git-gui/po/el.po",
-          "lines": 2425
-        },
-        {
           "path": "t/t9151/svn-mergeinfo.dump",
-          "lines": 1775
+          "lines": 1747
         },
         {
           "path": "Documentation/git-bisect-lk2009.adoc",
-          "lines": 1601
+          "lines": 1576
+        },
+        {
+          "path": "gitweb/gitweb.perl",
+          "lines": 866
         }
       ]
     },
     {
       "year": 2010,
-      "lines": 56841,
-      "commits": 2717,
-      "deletions": 35502,
+      "lines": 47163,
+      "commits": 2702,
+      "deletions": 32299,
       "topAuthors": [
         {
           "name": "Ævar Arnfjörð Bjarmason",
-          "lines": 13137
-        },
-        {
-          "name": "Alexandre Erwin Ittner",
-          "lines": 5008
+          "lines": 9378
         },
         {
           "name": "Jonathan Nieder",
-          "lines": 4625
+          "lines": 4397
+        },
+        {
+          "name": "Johan Herland",
+          "lines": 4386
         }
       ],
       "topFiles": [
         {
           "path": "compat/regex/regexec.c",
-          "lines": 5259
+          "lines": 5175
         },
         {
-          "path": "compat/regex/regcomp.c",
-          "lines": 4669
+          "path": "compat/regex/regex_internal.c",
+          "lines": 2061
         },
         {
-          "path": "git-gui/po/pt_br.po",
-          "lines": 3104
+          "path": "t/t9151/svn-mergeinfo.dump",
+          "lines": 1056
         }
       ]
     },
     {
       "year": 2011,
-      "lines": 35189,
-      "commits": 2296,
-      "deletions": 30867,
+      "lines": 35172,
+      "commits": 2289,
+      "deletions": 30531,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 5541
+          "lines": 5727
         },
         {
           "name": "Jeff King",
-          "lines": 4997
+          "lines": 4599
         },
         {
           "name": "Jonathan Nieder",
-          "lines": 3073
+          "lines": 3024
         }
       ],
       "topFiles": [
         {
           "path": "gitweb/gitweb.perl",
-          "lines": 1120
+          "lines": 1102
         },
         {
           "path": "Documentation/gitweb.conf.adoc",
-          "lines": 995
+          "lines": 979
         },
         {
-          "path": "t/t1510-repo-setup.sh",
-          "lines": 801
+          "path": "kwset.c",
+          "lines": 865
         }
       ]
     },
     {
       "year": 2012,
-      "lines": 48242,
-      "commits": 2473,
-      "deletions": 61489,
+      "lines": 40082,
+      "commits": 2344,
+      "deletions": 32193,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 4734
-        },
-        {
-          "name": "Nguyễn Thái Ngọc Duy",
-          "lines": 3899
+          "lines": 5466
         },
         {
           "name": "Michael G. Schwern",
-          "lines": 3818
+          "lines": 4053
+        },
+        {
+          "name": "Nguyễn Thái Ngọc Duy",
+          "lines": 3716
         }
       ],
       "topFiles": [
         {
           "path": "perl/Git/SVN.pm",
-          "lines": 2726
+          "lines": 2682
         },
         {
           "path": "git-cvsserver.perl",
-          "lines": 2221
+          "lines": 2186
         },
         {
-          "path": "po/zh_CN.po",
-          "lines": 1813
+          "path": "t/t9809-git-p4-client-view.sh",
+          "lines": 975
         }
       ]
     },
     {
       "year": 2013,
-      "lines": 44831,
-      "commits": 2871,
-      "deletions": 68263,
+      "lines": 44782,
+      "commits": 2810,
+      "deletions": 33284,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 5778
+          "lines": 6211
         },
         {
-          "name": "Thomas Rast",
-          "lines": 3585
+          "name": "Nguyễn Thái Ngọc Duy",
+          "lines": 3708
         },
         {
           "name": "Jeff King",
-          "lines": 3579
+          "lines": 3697
         }
       ],
       "topFiles": [
         {
-          "path": "po/fr.po",
-          "lines": 1955
-        },
-        {
-          "path": "line-log.c",
-          "lines": 1123
-        },
-        {
           "path": "t/t0008-ignores.sh",
-          "lines": 903
+          "lines": 889
+        },
+        {
+          "path": "builtin/clean.c",
+          "lines": 884
+        },
+        {
+          "path": "pack-bitmap.c",
+          "lines": 760
         }
       ]
     },
     {
       "year": 2014,
-      "lines": 27630,
-      "commits": 2070,
-      "deletions": 75578,
+      "lines": 24074,
+      "commits": 1995,
+      "deletions": 24534,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 3951
+          "lines": 4229
         },
         {
           "name": "Jeff King",
-          "lines": 3604
+          "lines": 3877
         },
         {
           "name": "Nguyễn Thái Ngọc Duy",
-          "lines": 2131
+          "lines": 2072
         }
       ],
       "topFiles": [
         {
-          "path": "po/ca.po",
-          "lines": 2030
+          "path": "t/t7513-interpret-trailers.sh",
+          "lines": 984
         },
         {
-          "path": "gitk-git/po/vi.po",
-          "lines": 1204
+          "path": "t/t3301-notes.sh",
+          "lines": 526
         },
         {
-          "path": "gitk-git/po/bg.po",
-          "lines": 1131
+          "path": "trailer.c",
+          "lines": 493
         }
       ]
     },
     {
       "year": 2015,
-      "lines": 40328,
-      "commits": 2113,
-      "deletions": 97815,
+      "lines": 31730,
+      "commits": 1971,
+      "deletions": 28600,
       "topAuthors": [
         {
           "name": "Junio C Hamano",
-          "lines": 10236
+          "lines": 6765
         },
         {
           "name": "Jeff King",
-          "lines": 3685
+          "lines": 3752
         },
         {
           "name": "Paul Tan",
-          "lines": 3538
+          "lines": 3496
         }
       ],
       "topFiles": [
         {
-          "path": "git-gui/po/vi.po",
-          "lines": 3253
-        },
-        {
-          "path": "po/ru.po",
-          "lines": 2383
-        },
-        {
           "path": "builtin/am.c",
-          "lines": 2191
+          "lines": 2156
+        },
+        {
+          "path": "mailinfo.c",
+          "lines": 1077
+        },
+        {
+          "path": "ref-filter.c",
+          "lines": 1032
         }
       ]
     },
     {
       "year": 2016,
-      "lines": 66165,
-      "commits": 2480,
-      "deletions": 129379,
+      "lines": 34029,
+      "commits": 2376,
+      "deletions": 30228,
       "topAuthors": [
         {
-          "name": "Changwoo Ryu",
-          "lines": 12778
+          "name": "Junio C Hamano",
+          "lines": 4937
         },
         {
-          "name": "Vasco Almeida",
-          "lines": 7931
+          "name": "Jeff King",
+          "lines": 4220
         },
         {
-          "name": "Christian Couder",
-          "lines": 5327
+          "name": "Michael Haggerty",
+          "lines": 2415
         }
       ],
       "topFiles": [
         {
-          "path": "po/ko.po",
-          "lines": 12816
+          "path": "Documentation/RelNotes/2.10.0.adoc",
+          "lines": 802
         },
         {
-          "path": "apply.c",
-          "lines": 5075
+          "path": "t/t4060-diff-submodule-option-diff-format.sh",
+          "lines": 798
         },
         {
-          "path": "git-gui/po/pt_pt.po",
-          "lines": 3284
+          "path": "refs/files-backend.c",
+          "lines": 765
         }
       ]
     },
     {
       "year": 2017,
-      "lines": 66782,
-      "commits": 3040,
-      "deletions": 142520,
+      "lines": 50613,
+      "commits": 2944,
+      "deletions": 38562,
       "topAuthors": [
         {
           "name": "Jeff King",
-          "lines": 7173
+          "lines": 7473
         },
         {
           "name": "Junio C Hamano",
-          "lines": 4960
+          "lines": 5003
         },
         {
-          "name": "Brandon Williams",
-          "lines": 4818
+          "name": "Stefan Beller",
+          "lines": 3449
         }
       ],
       "topFiles": [
         {
-          "path": "po/es.po",
-          "lines": 4714
-        },
-        {
-          "path": "po/ko.po",
-          "lines": 2797
-        },
-        {
           "path": "sha1dc/sha1.c",
-          "lines": 2292
+          "lines": 2255
+        },
+        {
+          "path": "blame.c",
+          "lines": 1964
+        },
+        {
+          "path": "sequencer.c",
+          "lines": 1603
         }
       ]
     },
     {
       "year": 2018,
-      "lines": 81725,
-      "commits": 3357,
-      "deletions": 183013,
+      "lines": 64713,
+      "commits": 3268,
+      "deletions": 55716,
       "topAuthors": [
         {
           "name": "Nguyễn Thái Ngọc Duy",
-          "lines": 9487
+          "lines": 9251
         },
         {
           "name": "Elijah Newren",
-          "lines": 7865
+          "lines": 8419
         },
         {
-          "name": "Changwoo Ryu",
-          "lines": 6144
+          "name": "Johannes Schindelin",
+          "lines": 3959
         }
       ],
       "topFiles": [
         {
-          "path": "po/ko.po",
-          "lines": 6142
-        },
-        {
           "path": "t/t6423-merge-rename-directories.sh",
-          "lines": 4173
+          "lines": 4107
         },
         {
           "path": "sequencer.c",
-          "lines": 1590
+          "lines": 1565
+        },
+        {
+          "path": "t/t4256/1/mailinfo.c",
+          "lines": 1480
         }
       ]
     },
     {
       "year": 2019,
-      "lines": 120944,
-      "commits": 2720,
-      "deletions": 176899,
+      "lines": 56142,
+      "commits": 2633,
+      "deletions": 33006,
       "topAuthors": [
         {
-          "name": "Jimmy Angelakos",
-          "lines": 25964
-        },
-        {
-          "name": "Alessandro Menti",
-          "lines": 22300
-        },
-        {
           "name": "Jeff Hostetler",
-          "lines": 7051
+          "lines": 6064
+        },
+        {
+          "name": "Johannes Schindelin",
+          "lines": 5125
+        },
+        {
+          "name": "Nguyễn Thái Ngọc Duy",
+          "lines": 3952
         }
       ],
       "topFiles": [
         {
-          "path": "po/el.po",
-          "lines": 25960
+          "path": "add-patch.c",
+          "lines": 1667
         },
         {
-          "path": "po/it.po",
-          "lines": 22299
+          "path": "Documentation/technical/api-trace2.adoc",
+          "lines": 1291
         },
         {
-          "path": "po/zh_TW.po",
-          "lines": 5789
+          "path": "builtin/stash.c",
+          "lines": 1265
         }
       ]
     },
     {
       "year": 2020,
-      "lines": 85212,
-      "commits": 2578,
-      "deletions": 234009,
+      "lines": 55997,
+      "commits": 2467,
+      "deletions": 41278,
       "topAuthors": [
         {
-          "name": "Daniel Santos",
-          "lines": 12496
-        },
-        {
-          "name": "Alessandro Menti",
-          "lines": 8228
-        },
-        {
           "name": "Johannes Schindelin",
-          "lines": 7207
+          "lines": 6852
+        },
+        {
+          "name": "Elijah Newren",
+          "lines": 5836
+        },
+        {
+          "name": "brian m. carlson",
+          "lines": 4908
         }
       ],
       "topFiles": [
         {
-          "path": "po/pt_PT.po",
-          "lines": 12496
-        },
-        {
-          "path": "po/it.po",
-          "lines": 8228
-        },
-        {
           "path": "merge-ort.c",
-          "lines": 2027
+          "lines": 1994
+        },
+        {
+          "path": "Documentation/technical/reftable.adoc",
+          "lines": 1261
+        },
+        {
+          "path": "contrib/buildsystems/CMakeLists.txt",
+          "lines": 978
         }
       ]
     },
     {
       "year": 2021,
-      "lines": 85298,
-      "commits": 2873,
-      "deletions": 249186,
+      "lines": 62996,
+      "commits": 2741,
+      "deletions": 37761,
       "topAuthors": [
         {
-          "name": "Bagas Sanjaya",
-          "lines": 8158
-        },
-        {
           "name": "Elijah Newren",
-          "lines": 7482
+          "lines": 7687
         },
         {
           "name": "Ævar Arnfjörð Bjarmason",
-          "lines": 7287
+          "lines": 7438
+        },
+        {
+          "name": "Han-Wen Nienhuys",
+          "lines": 5068
         }
       ],
       "topFiles": [
         {
-          "path": "po/id.po",
-          "lines": 8033
-        },
-        {
-          "path": "po/pt_PT.po",
-          "lines": 6860
-        },
-        {
           "path": "merge-ort.c",
-          "lines": 3207
+          "lines": 3156
+        },
+        {
+          "path": "t/t1092-sparse-checkout-compatibility.sh",
+          "lines": 1389
+        },
+        {
+          "path": "diffcore-rename.c",
+          "lines": 1273
         }
       ]
     },
     {
       "year": 2022,
-      "lines": 235598,
-      "commits": 2516,
-      "deletions": 378060,
+      "lines": 58696,
+      "commits": 2430,
+      "deletions": 25953,
       "topAuthors": [
         {
-          "name": "Bagas Sanjaya",
-          "lines": 21343
+          "name": "Ævar Arnfjörð Bjarmason",
+          "lines": 8736
         },
         {
-          "name": "Yi-Jyun Pan",
-          "lines": 20332
+          "name": "Jeff Hostetler",
+          "lines": 6459
         },
         {
-          "name": "Fangyi Zhou",
-          "lines": 20103
+          "name": "Derrick Stolee",
+          "lines": 5817
         }
       ],
       "topFiles": [
         {
-          "path": "po/id.po",
-          "lines": 21353
+          "path": "t/t7527-builtin-fsmonitor.sh",
+          "lines": 1114
         },
         {
-          "path": "po/zh_TW.po",
-          "lines": 20332
+          "path": "t/t4301-merge-tree-write-tree.sh",
+          "lines": 1076
         },
         {
-          "path": "po/zh_CN.po",
-          "lines": 20100
+          "path": "compat/fsmonitor/fsm-listen-win32.c",
+          "lines": 1019
         }
       ]
     },
     {
       "year": 2023,
-      "lines": 80999,
-      "commits": 2047,
-      "deletions": 50936,
+      "lines": 42945,
+      "commits": 1998,
+      "deletions": 29179,
       "topAuthors": [
         {
-          "name": "Arkadii Yakovets",
-          "lines": 25060
-        },
-        {
           "name": "Elijah Newren",
-          "lines": 5607
+          "lines": 5506
         },
         {
           "name": "Junio C Hamano",
-          "lines": 3854
+          "lines": 3744
+        },
+        {
+          "name": "Taylor Blau",
+          "lines": 3318
         }
       ],
       "topFiles": [
         {
-          "path": "po/uk.po",
-          "lines": 25054
+          "path": "ref-filter.c",
+          "lines": 954
         },
         {
-          "path": "po/sv.po",
-          "lines": 2730
+          "path": "t/t5558-clone-bundle-uri.sh",
+          "lines": 802
         },
         {
-          "path": "po/ru.po",
-          "lines": 2035
+          "path": "t/t3321-notes-stripspace.sh",
+          "lines": 682
         }
       ]
     },
     {
       "year": 2024,
-      "lines": 96843,
-      "commits": 2837,
-      "deletions": 58849,
+      "lines": 67754,
+      "commits": 2779,
+      "deletions": 40282,
       "topAuthors": [
         {
           "name": "Patrick Steinhardt",
-          "lines": 27532
+          "lines": 27836
         },
         {
-          "name": "Jordi Mas",
-          "lines": 8196
+          "name": "Taylor Blau",
+          "lines": 7082
         },
         {
-          "name": "Vũ Tiến Hưng",
-          "lines": 6988
+          "name": "Junio C Hamano",
+          "lines": 4272
         }
       ],
       "topFiles": [
         {
-          "path": "po/ca.po",
-          "lines": 8194
-        },
-        {
-          "path": "po/vi.po",
-          "lines": 6983
-        },
-        {
           "path": "refs/reftable-backend.c",
-          "lines": 2729
+          "lines": 2686
+        },
+        {
+          "path": "meson.build",
+          "lines": 1958
+        },
+        {
+          "path": "midx-write.c",
+          "lines": 1764
         }
       ]
     },
     {
       "year": 2025,
-      "lines": 90136,
-      "commits": 2533,
-      "deletions": 83583,
+      "lines": 66185,
+      "commits": 2480,
+      "deletions": 60839,
       "topAuthors": [
         {
           "name": "Patrick Steinhardt",
-          "lines": 16049
-        },
-        {
-          "name": "Jean-Noël Avila",
-          "lines": 5352
+          "lines": 17056
         },
         {
           "name": "Junio C Hamano",
-          "lines": 5341
+          "lines": 4383
+        },
+        {
+          "name": "Meet Soni",
+          "lines": 3754
         }
       ],
       "topFiles": [
         {
-          "path": "po/vi.po",
-          "lines": 3202
+          "path": "t/for-each-ref-tests.sh",
+          "lines": 2542
         },
         {
-          "path": "po/zh_TW.po",
-          "lines": 3113
+          "path": "gitk-git/gitk",
+          "lines": 1059
         },
         {
-          "path": "po/zh_CN.po",
-          "lines": 3052
+          "path": "builtin/gc.c",
+          "lines": 739
         }
       ]
     },
     {
       "year": 2026,
-      "lines": 188141,
-      "commits": 2784,
-      "deletions": 66966,
+      "lines": 92946,
+      "commits": 2717,
+      "deletions": 46896,
       "topAuthors": [
         {
-          "name": "Daniel Pereira",
-          "lines": 32162
-        },
-        {
-          "name": "Stéfan Driaan Turvey",
-          "lines": 31872
-        },
-        {
           "name": "Patrick Steinhardt",
-          "lines": 22478
+          "lines": 20952
+        },
+        {
+          "name": "Michael Montalbo",
+          "lines": 5436
+        },
+        {
+          "name": "Taylor Blau",
+          "lines": 5116
         }
       ],
       "topFiles": [
         {
-          "path": "po/pt_BR.po",
-          "lines": 32158
+          "path": "odb/source-files.c",
+          "lines": 1610
         },
         {
-          "path": "po/af.po",
-          "lines": 31867
+          "path": "odb/source-loose.c",
+          "lines": 1385
         },
         {
-          "path": "po/ca.po",
-          "lines": 6477
+          "path": "t/t1800-hook.sh",
+          "lines": 1334
         }
       ]
     }
@@ -784,8 +784,8 @@
     "summary": "Initial revision of \"git\", the information manager from hell",
     "text": "return 0;"
   },
-  "medianTime": 1589521896,
-  "theseus": 0.013846329675484876,
+  "medianTime": 1527657034,
+  "theseus": 0.02163477485313304,
   "fossils": [
     {
       "path": "contrib/emacs/git.el",
@@ -938,14 +938,6 @@
       "sha": "9a19b79e7599432754cab22b29a0ad3291b3d455",
       "author": "Patrick Steinhardt",
       "subject": "contrib: remove \"hooks\" directory"
-    },
-    {
-      "path": "po/git-gui.pot",
-      "born": 1185066738,
-      "died": 1735048028,
-      "sha": "295de106db0315f230a560c47555e79989cd5b6f",
-      "author": "Johannes Sixt",
-      "subject": "git-gui: treat the message template file as a built file"
     },
     {
       "path": "ppc/sha1.c",
@@ -2218,14 +2210,6 @@
       "sha": "0f1eb7d6e976c64c0016d4355200660ce2fdf1ec",
       "author": "René Scharfe",
       "subject": "mergesort: remove llist_mergesort()"
-    },
-    {
-      "path": "po/git.pot",
-      "born": 1329115079,
-      "died": 1653576631,
-      "sha": "e448263716f1c89ddcd6e5423c2c119d767b5518",
-      "author": "Jiang Xin",
-      "subject": "po/git.pot: this is now a generated file"
     },
     {
       "path": "contrib/examples/git-revert.sh",
@@ -4082,22 +4066,6 @@
       "sha": "68cd492a3e662c75dec364986c81e94716d4ac56",
       "author": "Patrick Steinhardt",
       "subject": "object-store: merge \"object-store-ll.h\" and \"object-store.h\""
-    },
-    {
-      "path": "po/nl.po",
-      "born": 1333368848,
-      "died": 1390036094,
-      "sha": "608a82348b640e694ac0e9b89f372f9f88d0e442",
-      "author": "Jiang Xin",
-      "subject": "l10n: remove 2 blank translations on Danish, Dutch"
-    },
-    {
-      "path": "po/da.po",
-      "born": 1334076659,
-      "died": 1390036094,
-      "sha": "608a82348b640e694ac0e9b89f372f9f88d0e442",
-      "author": "Jiang Xin",
-      "subject": "l10n: remove 2 blank translations on Danish, Dutch"
     },
     {
       "path": "Documentation/git-applypatch.txt",
@@ -6150,31 +6118,31 @@
   ],
   "extinctions": [
     {
-      "sha": "e448263716f1c89ddcd6e5423c2c119d767b5518",
-      "time": 1653576631,
-      "year": 2022,
-      "author": "Jiang Xin",
-      "subject": "po/git.pot: this is now a generated file",
-      "deletions": 25151,
-      "files": 1
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "time": 1522010813,
+      "year": 2018,
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*",
+      "deletions": 8137,
+      "files": 27
     },
     {
-      "sha": "71e3a31e40203e3ac9cc4bf5d5cac943963f1e8f",
-      "time": 1656102234,
-      "year": 2022,
-      "author": "Peter Krefting",
-      "subject": "l10n: sv.po: Update Swedish translation (5367t0f0u)",
-      "deletions": 22159,
-      "files": 1
+      "sha": "0b725501100547a8b9a4b8407bce479663af476a",
+      "time": 1778244658,
+      "year": 2026,
+      "author": "Johannes Schindelin",
+      "subject": "mingw: remove the vendored compat/nedmalloc/ subtree",
+      "deletions": 7054,
+      "files": 5
     },
     {
-      "sha": "c9d5deafe2447e240d995ca1dd904b8b2124c507",
-      "time": 1655989708,
-      "year": 2022,
-      "author": "Yi-Jyun Pan",
-      "subject": "l10n: zh_TW: v2.37.0 round 1",
-      "deletions": 19973,
-      "files": 1
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "time": 1623313764,
+      "year": 2021,
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy",
+      "deletions": 6303,
+      "files": 12
     }
   ]
 }

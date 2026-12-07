@@ -5,17 +5,17 @@
     "sha": "f81190c0bed3584858c51a7c07588f1b8d5b3f10",
     "time": 1796561435
   },
-  "generatedAt": "2026-12-07T03:01:19.440Z",
+  "generatedAt": "2026-12-06T12:50:35.000Z",
   "files": {
-    "rock": 2962,
-    "blamed": 2962,
+    "rock": 2859,
+    "blamed": 2859,
     "sampled": false
   },
   "totals": {
-    "lines": 957530,
+    "lines": 670585,
     "commits": 51894,
-    "authors": 1383,
-    "fossils": 1471,
+    "authors": 1361,
+    "fossils": 1376,
     "years": 18
   },
   "bedrock": {
@@ -59,8 +59,8 @@
     {
       "year": 2010,
       "lines": 48,
-      "commits": 264,
-      "deletions": 100359,
+      "commits": 253,
+      "deletions": 99242,
       "topAuthors": [
         {
           "name": "s_nakamoto",
@@ -88,21 +88,21 @@
     },
     {
       "year": 2011,
-      "lines": 8582,
-      "commits": 943,
-      "deletions": 67970,
+      "lines": 7017,
+      "commits": 893,
+      "deletions": 41999,
       "topAuthors": [
         {
           "name": "Wladimir J. van der Laan",
-          "lines": 5493
-        },
-        {
-          "name": "Nils Schneider",
-          "lines": 1086
+          "lines": 5360
         },
         {
           "name": "p2k",
           "lines": 860
+        },
+        {
+          "name": "Gavin Andresen",
+          "lines": 244
         }
       ],
       "topFiles": [
@@ -122,21 +122,21 @@
     },
     {
       "year": 2012,
-      "lines": 9212,
-      "commits": 1179,
-      "deletions": 118190,
+      "lines": 6131,
+      "commits": 1164,
+      "deletions": 25546,
       "topAuthors": [
         {
-          "name": "Philip Kaufmann",
-          "lines": 2865
-        },
-        {
-          "name": "Nils Schneider",
-          "lines": 1587
-        },
-        {
           "name": "Wladimir J. van der Laan",
-          "lines": 1556
+          "lines": 1485
+        },
+        {
+          "name": "Philip Kaufmann",
+          "lines": 1481
+        },
+        {
+          "name": "Pieter Wuille",
+          "lines": 1202
         }
       ],
       "topFiles": [
@@ -149,28 +149,28 @@
           "lines": 342
         },
         {
-          "path": "src/qt/locale/bitcoin_sv.ts",
+          "path": "src/qt/rpcconsole.cpp",
           "lines": 273
         }
       ]
     },
     {
       "year": 2013,
-      "lines": 33634,
-      "commits": 916,
-      "deletions": 116389,
+      "lines": 29489,
+      "commits": 912,
+      "deletions": 53845,
       "topAuthors": [
         {
           "name": "Vinnie Falco",
           "lines": 19251
         },
         {
-          "name": "Philip Kaufmann",
-          "lines": 4106
+          "name": "Wladimir J. van der Laan",
+          "lines": 1952
         },
         {
-          "name": "Wladimir J. van der Laan",
-          "lines": 3018
+          "name": "Jonas Schnelli",
+          "lines": 1600
         }
       ],
       "topFiles": [
@@ -190,17 +190,17 @@
     },
     {
       "year": 2014,
-      "lines": 30355,
-      "commits": 1744,
-      "deletions": 299165,
+      "lines": 25510,
+      "commits": 1728,
+      "deletions": 48157,
       "topAuthors": [
-        {
-          "name": "Wladimir J. van der Laan",
-          "lines": 9722
-        },
         {
           "name": "Pieter Wuille",
           "lines": 6591
+        },
+        {
+          "name": "Wladimir J. van der Laan",
+          "lines": 4877
         },
         {
           "name": "Cory Fields",
@@ -224,9 +224,9 @@
     },
     {
       "year": 2015,
-      "lines": 22296,
-      "commits": 1373,
-      "deletions": 49620,
+      "lines": 20046,
+      "commits": 1371,
+      "deletions": 29656,
       "topAuthors": [
         {
           "name": "Pieter Wuille",
@@ -234,7 +234,7 @@
         },
         {
           "name": "Wladimir J. van der Laan",
-          "lines": 5488
+          "lines": 3238
         },
         {
           "name": "Jonas Schnelli",
@@ -258,13 +258,13 @@
     },
     {
       "year": 2016,
-      "lines": 29749,
-      "commits": 1723,
-      "deletions": 113930,
+      "lines": 27498,
+      "commits": 1722,
+      "deletions": 37938,
       "topAuthors": [
         {
           "name": "Wladimir J. van der Laan",
-          "lines": 8736
+          "lines": 6485
         },
         {
           "name": "Pieter Wuille",
@@ -292,14 +292,10 @@
     },
     {
       "year": 2017,
-      "lines": 36880,
-      "commits": 2231,
-      "deletions": 61650,
+      "lines": 25757,
+      "commits": 2227,
+      "deletions": 53309,
       "topAuthors": [
-        {
-          "name": "Wladimir J. van der Laan",
-          "lines": 14155
-        },
         {
           "name": "Pieter Wuille",
           "lines": 5579
@@ -307,6 +303,10 @@
         {
           "name": "John Newbery",
           "lines": 4180
+        },
+        {
+          "name": "Wladimir J. van der Laan",
+          "lines": 3043
         }
       ],
       "topFiles": [
@@ -326,13 +326,13 @@
     },
     {
       "year": 2018,
-      "lines": 27335,
-      "commits": 2082,
-      "deletions": 74868,
+      "lines": 21673,
+      "commits": 2080,
+      "deletions": 44252,
       "topAuthors": [
         {
           "name": "Wladimir J. van der Laan",
-          "lines": 8498
+          "lines": 2836
         },
         {
           "name": "MarcoFalke",
@@ -360,14 +360,10 @@
     },
     {
       "year": 2019,
-      "lines": 40072,
+      "lines": 29756,
       "commits": 2375,
-      "deletions": 86562,
+      "deletions": 49719,
       "topAuthors": [
-        {
-          "name": "Wladimir J. van der Laan",
-          "lines": 13042
-        },
         {
           "name": "Pieter Wuille",
           "lines": 4578
@@ -375,13 +371,13 @@
         {
           "name": "Andrew Chow",
           "lines": 2967
+        },
+        {
+          "name": "Wladimir J. van der Laan",
+          "lines": 2855
         }
       ],
       "topFiles": [
-        {
-          "path": "src/qt/locale/bitcoin_ko.ts",
-          "lines": 1441
-        },
         {
           "path": "doc/release-notes/release-notes-0.18.0.md",
           "lines": 1224
@@ -389,18 +385,22 @@
         {
           "path": "src/script/miniscript.h",
           "lines": 1224
+        },
+        {
+          "path": "doc/release-notes/release-notes-0.19.0.1.md",
+          "lines": 1089
         }
       ]
     },
     {
       "year": 2020,
-      "lines": 67783,
+      "lines": 56189,
       "commits": 3244,
-      "deletions": 117743,
+      "deletions": 62330,
       "topAuthors": [
         {
           "name": "Wladimir J. van der Laan",
-          "lines": 22280
+          "lines": 10686
         },
         {
           "name": "Pieter Wuille",
@@ -417,20 +417,20 @@
           "lines": 2969
         },
         {
-          "path": "src/qt/locale/bitcoin_ca.ts",
-          "lines": 1385
-        },
-        {
           "path": "test/functional/feature_taproot.py",
           "lines": 1218
+        },
+        {
+          "path": "src/net_processing.cpp",
+          "lines": 1094
         }
       ]
     },
     {
       "year": 2021,
-      "lines": 78143,
-      "commits": 3299,
-      "deletions": 70495,
+      "lines": 77701,
+      "commits": 3297,
+      "deletions": 63904,
       "topAuthors": [
         {
           "name": "Pieter Wuille",
@@ -462,14 +462,10 @@
     },
     {
       "year": 2022,
-      "lines": 59850,
-      "commits": 2717,
-      "deletions": 163112,
+      "lines": 49101,
+      "commits": 2716,
+      "deletions": 45539,
       "topAuthors": [
-        {
-          "name": "laanwj",
-          "lines": 11968
-        },
         {
           "name": "Pieter Wuille",
           "lines": 4938
@@ -477,33 +473,33 @@
         {
           "name": "fanquake",
           "lines": 3616
+        },
+        {
+          "name": "MacroFake",
+          "lines": 3178
         }
       ],
       "topFiles": [
         {
-          "path": "src/qt/locale/bitcoin_ga.ts",
-          "lines": 1421
-        },
-        {
-          "path": "src/qt/locale/bitcoin_tr.ts",
-          "lines": 1157
-        },
-        {
           "path": "src/net_processing.cpp",
           "lines": 930
+        },
+        {
+          "path": "src/crypto/sha256_arm_shani.cpp",
+          "lines": 883
+        },
+        {
+          "path": "src/test/argsman_tests.cpp",
+          "lines": 864
         }
       ]
     },
     {
       "year": 2023,
-      "lines": 90839,
-      "commits": 2380,
-      "deletions": 147626,
+      "lines": 58841,
+      "commits": 2379,
+      "deletions": 43479,
       "topAuthors": [
-        {
-          "name": "Hennadii Stepanov",
-          "lines": 32848
-        },
         {
           "name": "Pieter Wuille",
           "lines": 19859
@@ -511,6 +507,10 @@
         {
           "name": "MarcoFalke",
           "lines": 4299
+        },
+        {
+          "name": "glozow",
+          "lines": 3309
         }
       ],
       "topFiles": [
@@ -519,25 +519,21 @@
           "lines": 6354
         },
         {
-          "path": "src/qt/locale/bitcoin_sr@ijekavianlatin.ts",
-          "lines": 1840
-        },
-        {
           "path": "src/secp256k1/src/wycheproof/ecdsa_secp256k1_sha256_bitcoin_test.h",
           "lines": 1563
+        },
+        {
+          "path": "src/net.cpp",
+          "lines": 1294
         }
       ]
     },
     {
       "year": 2024,
-      "lines": 92581,
-      "commits": 2664,
-      "deletions": 128156,
+      "lines": 77932,
+      "commits": 2662,
+      "deletions": 77452,
       "topAuthors": [
-        {
-          "name": "Hennadii Stepanov",
-          "lines": 20487
-        },
         {
           "name": "Ava Chow",
           "lines": 11297
@@ -545,6 +541,10 @@
         {
           "name": "Pieter Wuille",
           "lines": 8375
+        },
+        {
+          "name": "josibake",
+          "lines": 7141
         }
       ],
       "topFiles": [
@@ -564,13 +564,13 @@
     },
     {
       "year": 2025,
-      "lines": 81762,
-      "commits": 2507,
-      "deletions": 127941,
+      "lines": 69229,
+      "commits": 2506,
+      "deletions": 51056,
       "topAuthors": [
         {
           "name": "Hennadii Stepanov",
-          "lines": 26364
+          "lines": 13831
         },
         {
           "name": "Ryan Ofsky",
@@ -598,14 +598,10 @@
     },
     {
       "year": 2026,
-      "lines": 247831,
-      "commits": 2773,
-      "deletions": 228570,
+      "lines": 88089,
+      "commits": 2772,
+      "deletions": 48389,
       "topAuthors": [
-        {
-          "name": "Hennadii Stepanov",
-          "lines": 163310
-        },
         {
           "name": "fanquake",
           "lines": 20268
@@ -613,6 +609,10 @@
         {
           "name": "MarcoFalke",
           "lines": 6901
+        },
+        {
+          "name": "Ava Chow",
+          "lines": 6851
         }
       ],
       "topFiles": [
@@ -625,8 +625,8 @@
           "lines": 4747
         },
         {
-          "path": "src/qt/locale/bitcoin_fo.ts",
-          "lines": 4653
+          "path": "src/chainparamsseeds.h",
+          "lines": 2406
         }
       ]
     }
@@ -640,8 +640,8 @@
     "summary": "First commit",
     "text": "Permission is hereby granted, free of charge, to any person obtaining a copy"
   },
-  "medianTime": 1682074066,
-  "theseus": 0.0006036364395893601,
+  "medianTime": 1645445765,
+  "theseus": 0.0008619339830148303,
   "fossils": [
     {
       "path": "share/qt/extract_strings_qt.py",
@@ -650,14 +650,6 @@
       "sha": "3c4a109aa821cbf1e46a67275b4f456673ed13d8",
       "author": "Daniel Pfeifer",
       "subject": "cmake: Drop python dependency for translate"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_CL.ts",
-      "born": 1319318463,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
     },
     {
       "path": "share/genbuild.sh",
@@ -684,22 +676,6 @@
       "subject": "mv contrib/verify-commits/pre-push-hook.sh to maintainer tools repo"
     },
     {
-      "path": "src/qt/locale/bitcoin_ky.ts",
-      "born": 1393507133,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_DO.ts",
-      "born": 1393507133,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
-    },
-    {
       "path": "build-aux/m4/ax_boost_base.m4",
       "born": 1369698901,
       "died": 1725049899,
@@ -722,14 +698,6 @@
       "sha": "d71ac768424333b65a6d88c9752cc9c7fdb276f3",
       "author": "Hennadii Stepanov",
       "subject": "build: Remove Autotools-based build system"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_MX.ts",
-      "born": 1389202284,
-      "died": 1741215303,
-      "sha": "9132824947005421057f6a5f035082c7b99f3853",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 29.0 translations update"
     },
     {
       "path": "doc/build-openbsd.md",
@@ -884,14 +852,6 @@
       "subject": "test: drop --html option from combine_logs.py"
     },
     {
-      "path": "src/qt/locale/bitcoin_es_VE.ts",
-      "born": 1449062915,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
-    },
-    {
       "path": "src/timedata.cpp",
       "born": 1403183317,
       "died": 1707023306,
@@ -978,14 +938,6 @@
       "sha": "29fde0223abc706925188014209eba75390a9df8",
       "author": "fanquake",
       "subject": "Squashed 'src/secp256k1/' changes from 199d27cea3..efe85c70a2"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_CO.ts",
-      "born": 1466515419,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
     },
     {
       "path": "src/support/events.h",
@@ -1124,14 +1076,6 @@
       "subject": "qt: Remove menu icons"
     },
     {
-      "path": "src/qt/locale/bitcoin_ro_RO.ts",
-      "born": 1328444919,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
       "path": "build-aux/m4/l_atomic.m4",
       "born": 1471935315,
       "died": 1725049899,
@@ -1204,22 +1148,6 @@
       "subject": "Remove no longer used contrib/bitcoin-qt.pro from the repo"
     },
     {
-      "path": "src/qt/locale/bitcoin_el_GR.ts",
-      "born": 1337118289,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_pt_PT.ts",
-      "born": 1337118289,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
       "path": "build-aux/m4/ax_boost_thread.m4",
       "born": 1369698901,
       "died": 1612234626,
@@ -1250,22 +1178,6 @@
       "sha": "fa4ee0ddf1b5150a9dcdd3bb711d5a06220ecebb",
       "author": "MarcoFalke",
       "subject": "build: Remove unused src/obj-test folder"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ca_ES.ts",
-      "born": 1331921125,
-      "died": 1569829271,
-      "sha": "977dd23e4023ac2f6cbbe86eb769db079b8018be",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_fa_IR.ts",
-      "born": 1331921125,
-      "died": 1569829271,
-      "sha": "977dd23e4023ac2f6cbbe86eb769db079b8018be",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
     },
     {
       "path": "src/checkpoints.cpp",
@@ -1434,14 +1346,6 @@
       "sha": "f5910d1a3aaac058a0ba52f6a95ebb4a9a861780",
       "author": "Hennadii Stepanov",
       "subject": "ci: Remove Windows + MSVCRT jobs for cross-compiling and native testing"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_lv_LV.ts",
-      "born": 1365334438,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
     },
     {
       "path": "contrib/guix/libexec/build.sh",
@@ -1732,52 +1636,12 @@
       "subject": "release: remove gitian"
     },
     {
-      "path": "src/qt/locale/bitcoin_id_ID.ts",
-      "born": 1377091591,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ms_MY.ts",
-      "born": 1377091591,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_sk_SK.ts",
-      "born": 1377091591,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_vi_VN.ts",
-      "born": 1377091591,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
       "path": "contrib/debian/bitcoin-qt.protocol",
       "born": 1324700832,
       "died": 1532972701,
       "sha": "fa0e1e2f630e6ca6cdfca64d8d92a7f0f85baa4d",
       "author": "MarcoFalke",
       "subject": "contrib: Remove debian and rpm subfolders"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_sn.ts",
-      "born": 1549287005,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
     },
     {
       "path": "ci/test/wrap-valgrind.sh",
@@ -1842,30 +1706,6 @@
       "sha": "bdca9bcb6c9379707d09c63f02326884befbefb2",
       "author": "Pieter Wuille",
       "subject": "Squashed 'src/secp256k1/' changes from 3967d96bf1..efad3506a8"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_af_ZA.ts",
-      "born": 1368427974,
-      "died": 1569829271,
-      "sha": "977dd23e4023ac2f6cbbe86eb769db079b8018be",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_sl_SI.ts",
-      "born": 1384437486,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_en_GB.ts",
-      "born": 1449062915,
-      "died": 1646063955,
-      "sha": "b67ef6d59b832035aae85f8f59ca27bcbc8bc531",
-      "author": "laanwj",
-      "subject": "qt: Pre-branch translation updates for 23.x"
     },
     {
       "path": "src/test/util/str.cpp",
@@ -2300,14 +2140,6 @@
       "subject": "contrib: Replace developer keys with list of pgp fingerprints"
     },
     {
-      "path": "src/qt/locale/bitcoin_mr_IN.ts",
-      "born": 1569829271,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
       "path": "contrib/gitian-descriptors/README.md",
       "born": 1319560029,
       "died": 1506603862,
@@ -2362,22 +2194,6 @@
       "sha": "5e794e62024eef612e1fbb71c76ea54d17435c14",
       "author": "Hennadii Stepanov",
       "subject": "depends: Bump `qt` package up to 6.7.3"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ca@valencia.ts",
-      "born": 1393507133,
-      "died": 1569829271,
-      "sha": "977dd23e4023ac2f6cbbe86eb769db079b8018be",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_UY.ts",
-      "born": 1393507133,
-      "died": 1569829271,
-      "sha": "977dd23e4023ac2f6cbbe86eb769db079b8018be",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
     },
     {
       "path": "test/functional/wallet_zapwallettxes.py",
@@ -2458,14 +2274,6 @@
       "sha": "42c202893b879d1bda54624d44c90b28143fc167",
       "author": "laanwj",
       "subject": "doc: Fix gen-manpages, rewrite in Python"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_my.ts",
-      "born": 1585738155,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
     },
     {
       "path": "contrib/devtools/optimize-pngs.py",
@@ -2740,14 +2548,6 @@
       "subject": "build, test, doc: Temporarily remove Android-related stuff"
     },
     {
-      "path": "src/qt/locale/bitcoin_zu.ts",
-      "born": 1601583848,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
       "path": "src/Makefile.qt_locale.include",
       "born": 1569759797,
       "died": 1725049899,
@@ -2762,14 +2562,6 @@
       "sha": "6390a04862c043cd2bdf3610f3bcf9cb5526659f",
       "author": "fanquake",
       "subject": "macdeploy: consolidate .DS_Store generation"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_en.xlf",
-      "born": 1618923355,
-      "died": 1773665841,
-      "sha": "4f553bd0da2568dd3865806dd3274c7f4d1b7399",
-      "author": "Hennadii Stepanov",
-      "subject": "cmake, translation: Remove TS to XLIFF conversion"
     },
     {
       "path": "contrib/debian/manpages/bitcoin.conf.5",
@@ -3114,30 +2906,6 @@
       "sha": "47b66ac4acd148da9fd0d894574f8bb3b3b33368",
       "author": "Fabian Jahr",
       "subject": "lint: Convert Python linter to Python"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_fr_FR.ts",
-      "born": 1449062915,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_ES.ts",
-      "born": 1449062915,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_tr_TR.ts",
-      "born": 1449062915,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
     },
     {
       "path": "contrib/macdeploy/extract-osx-sdk.sh",
@@ -3676,14 +3444,6 @@
       "subject": "lint: remove qt SIGNAL/SLOT lint"
     },
     {
-      "path": "src/qt/locale/bitcoin_it_IT.ts",
-      "born": 1466515419,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
       "path": "test/lint/lint-circular-dependencies.sh",
       "born": 1531860609,
       "died": 1650322650,
@@ -4010,38 +3770,6 @@
       "sha": "fa92912b4bb4629addcbfdfb7cc000be701614af",
       "author": "MarcoFalke",
       "subject": "rpc: Use RPCHelpMan for check-rpc-mappings linter"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_gd.ts",
-      "born": 1646063955,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_kl.ts",
-      "born": 1646063955,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_sc.ts",
-      "born": 1646063955,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ug.ts",
-      "born": 1646063955,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
     },
     {
       "path": "test/lint/lint-python-utf8-encoding.py",
@@ -4516,22 +4244,6 @@
       "subject": "Remove bad chain alert partition check"
     },
     {
-      "path": "src/qt/locale/bitcoin_et_EE.ts",
-      "born": 1484049080,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_bg_BG.ts",
-      "born": 1468316177,
-      "died": 1569829271,
-      "sha": "977dd23e4023ac2f6cbbe86eb769db079b8018be",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
-    },
-    {
       "path": "depends/packages/native_llvm.mk",
       "born": 1615953989,
       "died": 1717071221,
@@ -4820,14 +4532,6 @@
       "subject": "test: add new python linter to check file names and permissions"
     },
     {
-      "path": "src/qt/locale/bitcoin_gu_IN.ts",
-      "born": 1359016600,
-      "died": 1449062915,
-      "sha": "93236c0455ded01f1af5d28f8be0801120a18ff2",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Final translation update before 0.12 fork"
-    },
-    {
       "path": "contrib/gitian-keys/fanquake-key.pgp",
       "born": 1423662624,
       "died": 1513361791,
@@ -5090,22 +4794,6 @@
       "sha": "faeab66f884767c7d96e70e9bdd285621ec8d6cc",
       "author": "MarcoFalke",
       "subject": "contrib: Replace developer keys with list of pgp fingerprints"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ha.ts",
-      "born": 1677506009,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_pa.ts",
-      "born": 1677506009,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
     },
     {
       "path": "src/qt/res/icons/qrcode.png",
@@ -5388,14 +5076,6 @@
       "subject": "gitian: Windows 64 bit support"
     },
     {
-      "path": "src/qt/locale/bitcoin_ach.ts",
-      "born": 1377091591,
-      "died": 1449062915,
-      "sha": "93236c0455ded01f1af5d28f8be0801120a18ff2",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Final translation update before 0.12 fork"
-    },
-    {
       "path": "qa/pull-tester/tests_config.py.in",
       "born": 1414724293,
       "died": 1485817047,
@@ -5676,30 +5356,6 @@
       "subject": "guix: replace GCC unaligned VMOV patch with binutils patch"
     },
     {
-      "path": "src/qt/locale/bitcoin_mg.ts",
-      "born": 1693550340,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_mr.ts",
-      "born": 1693550340,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_so.ts",
-      "born": 1693550340,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
       "path": "depends/patches/qt46/stlfix.patch",
       "born": 1409282478,
       "died": 1472775644,
@@ -5874,46 +5530,6 @@
       "sha": "331a25cb16632042dd6782a9b62fcc5c8aa6da3b",
       "author": "furszy",
       "subject": "test: indexes, avoid creating threads when sync runs synchronously"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_de_AT.ts",
-      "born": 1693550340,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_de_CH.ts",
-      "born": 1693550340,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_SV.ts",
-      "born": 1693550340,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_fr_CM.ts",
-      "born": 1693550340,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_fr_LU.ts",
-      "born": 1693550340,
-      "died": 1754052921,
-      "sha": "a26fbee38f95e71fbbeb6cf09e18ed7fff089ec8",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translations update"
     },
     {
       "path": "doc/release-notes-25375.md",
@@ -6196,14 +5812,6 @@
       "subject": "depends: zeromq 4.3.5"
     },
     {
-      "path": "src/qt/locale/bitcoin_sah.ts",
-      "born": 1393507133,
-      "died": 1449062915,
-      "sha": "93236c0455ded01f1af5d28f8be0801120a18ff2",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Final translation update before 0.12 fork"
-    },
-    {
       "path": "src/obj/nogui/.gitignore",
       "born": 1280263435,
       "died": 1335536073,
@@ -6324,14 +5932,6 @@
       "subject": "tests: Remove old sh-based test framework"
     },
     {
-      "path": "locale/readme.txt",
-      "born": 1266427321,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
       "path": "depends/patches/native_biplist/sorted_list.patch",
       "born": 1468957296,
       "died": 1520378294,
@@ -6418,22 +6018,6 @@
       "sha": "74c989398971864afc7098818262ff0b76fbcf71",
       "author": "fanquake",
       "subject": "guix: use glibc 2.27 for all Linux builds"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_lb.ts",
-      "born": 1707297822,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_sd.ts",
-      "born": 1707297822,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
     },
     {
       "path": "contrib/debian/manpages/bitcoin-cli.1",
@@ -6700,44 +6284,12 @@
       "subject": "remove CRPCCommand constructor that takes rpcfn_type function pointer"
     },
     {
-      "path": "locale/it/LC_MESSAGES/bitcoin.mo",
-      "born": 1274969463,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/it/LC_MESSAGES/bitcoin.po",
-      "born": 1274969463,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
       "path": "contrib/guix/patches/gcc-broken-longjmp.patch",
       "born": 1649846505,
       "died": 1692782582,
       "sha": "6cbedc3d9b67538e9949816226ccbe065e4f26a4",
       "author": "fanquake",
       "subject": "guix: drop Windows broken-longjmp.patch"
-    },
-    {
-      "path": "locale/nl/LC_MESSAGES/bitcoin.mo",
-      "born": 1275516606,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/nl/LC_MESSAGES/bitcoin.po",
-      "born": 1275516606,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "depends/patches/libevent/reuseaddr.patch",
@@ -6762,22 +6314,6 @@
       "sha": "35ef34eab7b36e3c53ed438d74a9b783cbcaec27",
       "author": "Ava Chow",
       "subject": "docs: Remove release 28.0 release notes fragments"
-    },
-    {
-      "path": "locale/de/LC_MESSAGES/bitcoin.mo",
-      "born": 1276706134,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/de/LC_MESSAGES/bitcoin.po",
-      "born": 1276706134,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "depends/patches/systemtap/fix_variadic_warning.patch",
@@ -6860,60 +6396,12 @@
       "subject": "test: remove legacy wallet functional tests"
     },
     {
-      "path": "locale/pt/LC_MESSAGES/bitcoin.mo",
-      "born": 1278612434,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/pt/LC_MESSAGES/bitcoin.po",
-      "born": 1278612434,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
       "path": "depends/patches/fontconfig/remove_char_width_usage.patch",
       "born": 1597668920,
       "died": 1636706012,
       "sha": "6575d354c8176c67c847b0e0a6cdd42800731a00",
       "author": "Hennadii Stepanov",
       "subject": "build: Bump Fonconfig version up to 2.12.6"
-    },
-    {
-      "path": "locale/es/LC_MESSAGES/bitcoin.mo",
-      "born": 1279501727,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/es/LC_MESSAGES/bitcoin.po",
-      "born": 1279501727,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/fr/LC_MESSAGES/bitcoin.mo",
-      "born": 1279501727,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/fr/LC_MESSAGES/bitcoin.po",
-      "born": 1279501727,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "contrib/gitian-descriptors/assign_DISTNAME",
@@ -7250,22 +6738,6 @@
       "sha": "fafe78f6aedfc0ac865379c412a87670b6211021",
       "author": "MarcoFalke",
       "subject": "ci: Rename .travis/ to ./ci/"
-    },
-    {
-      "path": "locale/ru/LC_MESSAGES/bitcoin.mo",
-      "born": 1286156450,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/ru/LC_MESSAGES/bitcoin.po",
-      "born": 1286156450,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "src/qt/Makefile.am",
@@ -8356,14 +7828,6 @@
       "subject": "Remove unmaintained example test script_test.py"
     },
     {
-      "path": "src/qt/locale/bitcoin_af.ts",
-      "born": 1707297822,
-      "died": 1724657938,
-      "sha": "a0cdf43c4dde4f8d1983311fee2393fcde9123fe",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 28.0 translations update"
-    },
-    {
       "path": "doc/files.txt",
       "born": 1359568385,
       "died": 1376535837,
@@ -8428,14 +7892,6 @@
       "subject": "More complicated package name substitution for Mac deployment"
     },
     {
-      "path": "src/qt/locale/bitcoin_yo.ts",
-      "born": 1772540072,
-      "died": 1789057293,
-      "sha": "2c2667eaa9021cf98f6dc2e3e01eb0ee9c8e9288",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 32.0 translations update"
-    },
-    {
       "path": "doc/release-notes-27501.md",
       "born": 1681644185,
       "died": 1698141081,
@@ -8498,86 +7954,6 @@
       "sha": "5df082721cdb013bb2308e00593282085e7d1198",
       "author": "sedited",
       "subject": "doc: Move release notes to wiki ahead of branch-off"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_cs_CZ.ts",
-      "born": 1569829271,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_de_DE.ts",
-      "born": 1569829271,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_en_AU.ts",
-      "born": 1569829271,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_hu_HU.ts",
-      "born": 1569829271,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_nl_NL.ts",
-      "born": 1569829271,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_uk_UA.ts",
-      "born": 1569829271,
-      "died": 1585738155,
-      "sha": "740614e3c36b1b6906e30027990bbca92d3edd9b",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Translations update pre-branch"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ay.ts",
-      "born": 1741215303,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_or.ts",
-      "born": 1741215303,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_sa.ts",
-      "born": 1741215303,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_tn.ts",
-      "born": 1741215303,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
     },
     {
       "path": "doc/release-notes-31560.md",
@@ -8812,14 +8188,6 @@
       "subject": "doc: Remove 25.0 release note fragments"
     },
     {
-      "path": "src/qt/locale/bitcoin_pt@qtfiletype.ts",
-      "born": 1693550340,
-      "died": 1707297822,
-      "sha": "42cbf561a7c5530261a9c2fd7dd355872110dbdc",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: Translation updates from Transifex"
-    },
-    {
       "path": "doc/release-notes-14054.md",
       "born": 1552605511,
       "died": 1566234872,
@@ -8890,22 +8258,6 @@
       "sha": "fa8b6020ec9350c5ddf05018eb390ff565cefca3",
       "author": "MarcoFalke",
       "subject": "doc: Merge release notes for 0.20.0 release"
-    },
-    {
-      "path": "locale/lt/LC_MESSAGES/bitcoin.mo",
-      "born": 1305327412,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/lt/LC_MESSAGES/bitcoin.po",
-      "born": 1305327412,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "doc/release-notes-27826.md",
@@ -9028,22 +8380,6 @@
       "subject": "doc: Move release notes to wiki ahead of branch-off"
     },
     {
-      "path": "locale/zh_cn/LC_MESSAGES/bitcoin.mo",
-      "born": 1306090139,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/zh_cn/LC_MESSAGES/bitcoin.po",
-      "born": 1306090139,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
       "path": "doc/release-notes-26628.md",
       "born": 1670021596,
       "died": 1682013666,
@@ -9066,22 +8402,6 @@
       "sha": "35ef34eab7b36e3c53ed438d74a9b783cbcaec27",
       "author": "Ava Chow",
       "subject": "docs: Remove release 28.0 release notes fragments"
-    },
-    {
-      "path": "locale/eo/LC_MESSAGES/bitcoin.mo",
-      "born": 1306278838,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/eo/LC_MESSAGES/bitcoin.po",
-      "born": 1306278838,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "doc/release-notes-18202.md",
@@ -9218,22 +8538,6 @@
       "sha": "1b5ee3be5948a21d72fa671d8ad00d5daa1e9de3",
       "author": "Hennadii Stepanov",
       "subject": "ci: Upgrade IWYU to 0.27 compatible with Clang 23"
-    },
-    {
-      "path": "locale/cs/LC_MESSAGES/bitcoin.mo",
-      "born": 1306441959,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/cs/LC_MESSAGES/bitcoin.po",
-      "born": 1306441959,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "doc/release-notes-34544.md",
@@ -9498,14 +8802,6 @@
       "sha": "5df082721cdb013bb2308e00593282085e7d1198",
       "author": "sedited",
       "subject": "doc: Move release notes to wiki ahead of branch-off"
-    },
-    {
-      "path": "locale/sv/LC_MESSAGES/bitcoin.po",
-      "born": 1307775127,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "doc/release-notes-32459.md",
@@ -9796,14 +9092,6 @@
       "subject": "delete release note fragments for v29"
     },
     {
-      "path": "locale/pl/LC_MESSAGES/bitcoin.po",
-      "born": 1309286271,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
       "path": "doc/release-notes-15454.md",
       "born": 1592863098,
       "died": 1601630765,
@@ -9930,14 +9218,6 @@
       "sha": "180dc3c8863fc42e93657eda839001a2a35ef634",
       "author": "fanquake",
       "subject": "build: miniupnpc 2.2.2"
-    },
-    {
-      "path": "locale/sv/LC_MESSAGES/bitcoin.mo",
-      "born": 1310146704,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "src/json/json_spirit_writer_options.h",
@@ -11036,14 +10316,6 @@
       "subject": "doc: move-only release note snippets"
     },
     {
-      "path": "src/qt/locale/bitcoin_tt.ts",
-      "born": 1754052921,
-      "died": 1757113339,
-      "sha": "b320f5efa1753aead857d4cddd742af16e51d8d1",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 30.0 translations update"
-    },
-    {
       "path": "contrib/test-patches/temp-revert-1.patch",
       "born": 1365713637,
       "died": 1368736041,
@@ -11146,22 +10418,6 @@
       "sha": "35ef34eab7b36e3c53ed438d74a9b783cbcaec27",
       "author": "Ava Chow",
       "subject": "docs: Remove release 28.0 release notes fragments"
-    },
-    {
-      "path": "locale/ro/LC_MESSAGES/bitcoin.po",
-      "born": 1315334493,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
-    },
-    {
-      "path": "locale/ro/LC_MESSAGES/bitcoin.mo",
-      "born": 1315335718,
-      "died": 1318109361,
-      "sha": "0b3f3657c8cfacba017b206ab72792cc47e939d6",
-      "author": "Gavin Andresen",
-      "subject": "Remove old wx translations, updated qt translations"
     },
     {
       "path": "doc/release-notes-19219.md",
@@ -11298,14 +10554,6 @@
       "sha": "fad389862725abe4351879e3333e47e9e5bf9e0c",
       "author": "MarcoFalke",
       "subject": "doc: move-only release notes of individual prs"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_ru_RU.ts",
-      "born": 1707297822,
-      "died": 1709546546,
-      "sha": "632b69f79bb83d2313df7d76667763fbb590136b",
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 27.0 translations update"
     },
     {
       "path": "contrib/test-patches/bitcoind-comparison.patch",
@@ -11802,14 +11050,6 @@
       "sha": "ae2e438b257f2b5322080087ed7dc8843d4f9cca",
       "author": "Hennadii Stepanov",
       "subject": "cmake: Move IPC tests to `ipc/test`"
-    },
-    {
-      "path": "src/qt/locale/bitcoin_es_419.ts",
-      "born": 1466515419,
-      "died": 1467107257,
-      "sha": "3b2dadc8d5bbe1f2485fd9e9cef0df31dffa2f57",
-      "author": "Wladimir J. van der Laan",
-      "subject": "qt: Periodic translations update"
     },
     {
       "path": "contrib/verify-commits/allow-sha1-commits",
@@ -12414,31 +11654,31 @@
   ],
   "extinctions": [
     {
-      "sha": "2c2667eaa9021cf98f6dc2e3e01eb0ee9c8e9288",
-      "time": 1789057293,
-      "year": 2026,
-      "author": "Hennadii Stepanov",
-      "subject": "qt: 32.0 translations update",
-      "deletions": 159371,
-      "files": 103
+      "sha": "8bd66202c324a6c7a79abc0f1f0558dacbc59460",
+      "time": 1279122871,
+      "year": 2010,
+      "author": "Gavin Andresen",
+      "subject": "Fix CRLF",
+      "deletions": 32064,
+      "files": 60
     },
     {
-      "sha": "6f5d33b3d2901799311d8596c394a45211ff978f",
-      "time": 1409224232,
-      "year": 2014,
-      "author": "Wladimir J. van der Laan",
-      "subject": "Update translations after update script improvements",
-      "deletions": 118924,
-      "files": 70
+      "sha": "0a61b0df1224a5470bcddab302bc199ca5a9e356",
+      "time": 1283101095,
+      "year": 2010,
+      "author": "s_nakamoto",
+      "subject": "propset svn:eol-style native",
+      "deletions": 31004,
+      "files": 65
     },
     {
-      "sha": "b67ef6d59b832035aae85f8f59ca27bcbc8bc531",
-      "time": 1646063955,
-      "year": 2022,
-      "author": "laanwj",
-      "subject": "qt: Pre-branch translation updates for 23.x",
-      "deletions": 109183,
-      "files": 97
+      "sha": "64753f0438f66c51ba7ae2173120ae97f22d186e",
+      "time": 1367633194,
+      "year": 2013,
+      "author": "Vinnie Falco",
+      "subject": "Remove leveldb in preparation for git-subtree",
+      "deletions": 27582,
+      "files": 136
     }
   ]
 }
