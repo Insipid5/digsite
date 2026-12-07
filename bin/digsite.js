@@ -102,6 +102,19 @@ async function fetchRemote(url, log) {
 }
 
 const isTTY = process.stderr.isTTY;
+function dur(sec) {
+  return sec < 60 ? `${sec.toFixed(1)}s` : `${Math.floor(sec / 60)}m ${String(Math.round(sec % 60)).padStart(2, '0')}s`;
+}
+function clip(s, n) {
+  s = String(s);
+  return s.length > n ? s.slice(0, n - 1) + '…' : s;
+}
+export function pctText(f) {
+  const p = f * 100;
+  if (p === 0) return '0%';
+  if (p < 0.1) return '<0.1%';
+  return (p < 10 ? p.toFixed(1) : p.toFixed(0)) + '%';
+}
 function rgb(hex) {
   const n = parseInt(hex.slice(1), 16);
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
@@ -134,7 +147,8 @@ export function terminalSection(data, width = 48) {
     const c = mix(stops[k], stops[k + 1], x - k);
     const w = l.lines ? Math.max(1, Math.round((l.lines / max) * width)) : 0;
     const bar = w ? bg(c, ' '.repeat(w)) : dim('┄'.repeat(6));
-    const pct = l.lines ? `${((l.lines / total) * 100).toFixed(0).padStart(3)}%` : '    ';
+    const p = (l.lines / total) * 100;
+    const pct = l.lines ? (p < 1 ? ' <1%' : `${p.toFixed(0).padStart(3)}%`) : '    ';
     rows.push(`  ${bold(String(l.year))}  ${bar}${' '.repeat(Math.max(0, width - w))}${pct}  ${dim(l.lines ? compact(l.lines) + ' lines' : 'no survivors')}`);
   });
   rows.push(`  ${bg('#2a2221', ' bedrock ')} ${dim(`initial commit ${data.bedrock.sha.slice(0, 7)} · ${fmtDate(data.bedrock.time)} · ${data.bedrock.author}`)}`);
@@ -248,15 +262,18 @@ function writeOutputs(data, o, t0, log) {
     out.push('');
     out.push(terminalSection(data));
     out.push('');
-    if (data.oldest) out.push(`  ${fg('#ffb238', '①')} oldest living line   ${data.oldest.file}:${data.oldest.line} ${dim(`(${fmtDate(data.oldest.time)}, ${data.oldest.author})`)}`);
+    if (data.oldest) {
+      out.push(`  ${fg('#ffb238', '①')} oldest living line   ${data.oldest.file}:${data.oldest.line} ${dim(`(${fmtDate(data.oldest.time)}, ${data.oldest.author})`)}`);
+      if (data.oldest.text) out.push(`                         ${fg('#ffb238', clip(data.oldest.text, 60))}`);
+    }
     if (data.extinctions[0]) {
       const e = data.extinctions[0];
-      out.push(`  ${fg('#e0604c', '②')} mass extinction      ${fmtInt(e.deletions)} lines in ${e.sha.slice(0, 7)} ${dim(`(${fmtDate(e.time)}) “${e.subject.slice(0, 50)}”`)}`);
+      out.push(`  ${fg('#e0604c', '②')} mass extinction      ${fmtInt(e.deletions)} lines in ${e.sha.slice(0, 7)} ${dim(`(${fmtDate(e.time)}) “${clip(e.subject, 40)}”`)}`);
     }
     out.push(`  ${fg('#f1e6cc', '☼')} fossils              ${fmtInt(data.totals.fossils)} extinct files`);
-    out.push(`  ${fg('#9db08a', '⚓')} ship of theseus      ${(data.theseus * 100).toFixed(1)}% of today's code is from ${data.bedrock.year}`);
+    out.push(`  ${fg('#9db08a', '⚓')} ship of theseus      ${pctText(data.theseus)} of today's code is from ${data.bedrock.year}`);
     out.push('');
-    out.push(`  ${fg('#6f8f4e', '✓')} wrote ${files.html}, ${files.svg}, ${files.json} ${dim(`in ${((Date.now() - t0) / 1000).toFixed(1)}s`)}`);
+    out.push(`  ${fg('#6f8f4e', '✓')} wrote ${files.html}, ${files.svg}, ${files.json} ${dim(`in ${dur((Date.now() - t0) / 1000)}`)}`);
     if (data.files.sampled) out.push(dim(`    sampled ${fmtInt(data.files.blamed)} of ${fmtInt(data.files.rock)} files; use --max-files to dig deeper`));
     out.push('');
     process.stderr.write(out.join('\n') + '\n');

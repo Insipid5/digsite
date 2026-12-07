@@ -1,0 +1,2866 @@
+{
+  "version": 1,
+  "repo": "jquery/jquery",
+  "head": {
+    "sha": "3a0ae6f4539985d5140a408d2d188b0ea7b2b22d",
+    "time": 1796222979
+  },
+  "generatedAt": "2026-12-07T02:42:25.227Z",
+  "files": {
+    "rock": 321,
+    "blamed": 321,
+    "sampled": false
+  },
+  "totals": {
+    "lines": 58897,
+    "commits": 6875,
+    "authors": 388,
+    "fossils": 260,
+    "years": 21
+  },
+  "bedrock": {
+    "sha": "8a4a1edf047f2c272f663866eb7b5fcd644d65b3",
+    "time": 1142998387,
+    "author": "John Resig",
+    "subject": "Inital Import.",
+    "year": 2006
+  },
+  "layers": [
+    {
+      "year": 2006,
+      "lines": 135,
+      "commits": 495,
+      "deletions": 46314,
+      "topAuthors": [
+        {
+          "name": "John Resig",
+          "lines": 73
+        },
+        {
+          "name": "Jörn Zaefferer",
+          "lines": 44
+        },
+        {
+          "name": "Gilles van den Hoven",
+          "lines": 18
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "src/core.js",
+          "lines": 45
+        },
+        {
+          "path": "LICENSE.txt",
+          "lines": 18
+        },
+        {
+          "path": "test/unit/core.js",
+          "lines": 18
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "lines": 504,
+      "commits": 655,
+      "deletions": 21314,
+      "topAuthors": [
+        {
+          "name": "Brandon Aaron",
+          "lines": 221
+        },
+        {
+          "name": "John Resig",
+          "lines": 195
+        },
+        {
+          "name": "David Serduke",
+          "lines": 72
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/effects.js",
+          "lines": 100
+        },
+        {
+          "path": "test/unit/core.js",
+          "lines": 59
+        },
+        {
+          "path": "test/unit/event.js",
+          "lines": 50
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "lines": 350,
+      "commits": 282,
+      "deletions": 11898,
+      "topAuthors": [
+        {
+          "name": "Ariel Flesler",
+          "lines": 171
+        },
+        {
+          "name": "Brandon Aaron",
+          "lines": 83
+        },
+        {
+          "name": "John Resig",
+          "lines": 81
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/event.js",
+          "lines": 107
+        },
+        {
+          "path": "src/event.js",
+          "lines": 34
+        },
+        {
+          "path": "test/unit/core.js",
+          "lines": 34
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "lines": 1506,
+      "commits": 681,
+      "deletions": 22632,
+      "topAuthors": [
+        {
+          "name": "John Resig",
+          "lines": 569
+        },
+        {
+          "name": "Brandon Aaron",
+          "lines": 464
+        },
+        {
+          "name": "Yehuda Katz",
+          "lines": 174
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/attributes.js",
+          "lines": 155
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 137
+        },
+        {
+          "path": "test/unit/effects.js",
+          "lines": 121
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "lines": 1597,
+      "commits": 656,
+      "deletions": 14453,
+      "topAuthors": [
+        {
+          "name": "John Resig",
+          "lines": 1100
+        },
+        {
+          "name": "Julian Aubourg",
+          "lines": 166
+        },
+        {
+          "name": "Colin Snover",
+          "lines": 65
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/event.js",
+          "lines": 420
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 233
+        },
+        {
+          "path": "test/unit/attributes.js",
+          "lines": 174
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "lines": 3452,
+      "commits": 1011,
+      "deletions": 37391,
+      "topAuthors": [
+        {
+          "name": "Julian Aubourg",
+          "lines": 933
+        },
+        {
+          "name": "Dave Methvin",
+          "lines": 794
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 557
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/event.js",
+          "lines": 457
+        },
+        {
+          "path": "test/unit/effects.js",
+          "lines": 245
+        },
+        {
+          "path": "test/unit/attributes.js",
+          "lines": 240
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "lines": 5054,
+      "commits": 926,
+      "deletions": 35127,
+      "topAuthors": [
+        {
+          "name": "Julian Aubourg",
+          "lines": 1288
+        },
+        {
+          "name": "Richard Gibson",
+          "lines": 863
+        },
+        {
+          "name": "Corey Frang",
+          "lines": 517
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 961
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 568
+        },
+        {
+          "path": "test/unit/effects.js",
+          "lines": 520
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "lines": 4920,
+      "commits": 524,
+      "deletions": 39198,
+      "topAuthors": [
+        {
+          "name": "Timmy Willison",
+          "lines": 2081
+        },
+        {
+          "name": "Richard Gibson",
+          "lines": 712
+        },
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 461
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 453
+        },
+        {
+          "path": "test/unit/event.js",
+          "lines": 444
+        },
+        {
+          "path": "test/unit/effects.js",
+          "lines": 360
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "lines": 1349,
+      "commits": 245,
+      "deletions": 23661,
+      "topAuthors": [
+        {
+          "name": "Richard Gibson",
+          "lines": 505
+        },
+        {
+          "name": "Oleg Gaidarenko",
+          "lines": 305
+        },
+        {
+          "name": "Dave Methvin",
+          "lines": 224
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/deferred.js",
+          "lines": 296
+        },
+        {
+          "path": "src/deferred.js",
+          "lines": 167
+        },
+        {
+          "path": "test/unit/selector.js",
+          "lines": 146
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "lines": 8389,
+      "commits": 272,
+      "deletions": 19365,
+      "topAuthors": [
+        {
+          "name": "Oleg Gaidarenko",
+          "lines": 4960
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 708
+        },
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 659
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 865
+        },
+        {
+          "path": "test/unit/effects.js",
+          "lines": 778
+        },
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 695
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "lines": 2382,
+      "commits": 184,
+      "deletions": 11138,
+      "topAuthors": [
+        {
+          "name": "Richard Gibson",
+          "lines": 821
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 404
+        },
+        {
+          "name": "Oleg Gaidarenko",
+          "lines": 345
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/deferred.js",
+          "lines": 311
+        },
+        {
+          "path": "test/unit/css.js",
+          "lines": 304
+        },
+        {
+          "path": "test/unit/attributes.js",
+          "lines": 160
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "lines": 2488,
+      "commits": 106,
+      "deletions": 12556,
+      "topAuthors": [
+        {
+          "name": "Richard Gibson",
+          "lines": 957
+        },
+        {
+          "name": "Timo Tijhof",
+          "lines": 892
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 237
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/event.js",
+          "lines": 265
+        },
+        {
+          "path": "test/data/mock.php",
+          "lines": 230
+        },
+        {
+          "path": "test/data/qunit-fixture.html",
+          "lines": 226
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "lines": 730,
+      "commits": 74,
+      "deletions": 763,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 213
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 137
+        },
+        {
+          "name": "Saptak Sengupta",
+          "lines": 117
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/css.js",
+          "lines": 216
+        },
+        {
+          "path": "test/unit/dimensions.js",
+          "lines": 64
+        },
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 52
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "lines": 4599,
+      "commits": 88,
+      "deletions": 68094,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 4057
+        },
+        {
+          "name": "abnud1",
+          "lines": 251
+        },
+        {
+          "name": "Sean Robinson",
+          "lines": 140
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/selector.js",
+          "lines": 1556
+        },
+        {
+          "path": "src/selector.js",
+          "lines": 1233
+        },
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 249
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "lines": 1342,
+      "commits": 70,
+      "deletions": 1398,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 1150
+        },
+        {
+          "name": "Christian Wenz",
+          "lines": 54
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 52
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 206
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 184
+        },
+        {
+          "path": "test/unit/event.js",
+          "lines": 156
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "lines": 445,
+      "commits": 30,
+      "deletions": 336,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 364
+        },
+        {
+          "name": "fecore1",
+          "lines": 30
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 29
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/data/trusted-html.html",
+          "lines": 75
+        },
+        {
+          "path": "test/data/trusted-types-attributes.html",
+          "lines": 61
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 34
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "lines": 1253,
+      "commits": 43,
+      "deletions": 1079,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 1222
+        },
+        {
+          "name": "Alex",
+          "lines": 10
+        },
+        {
+          "name": "Christian Oliff",
+          "lines": 6
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/selector.js",
+          "lines": 188
+        },
+        {
+          "path": "test/unit/effects.js",
+          "lines": 175
+        },
+        {
+          "path": "src/manipulation/domManip.js",
+          "lines": 97
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "lines": 3158,
+      "commits": 62,
+      "deletions": 5502,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 2347
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 791
+        },
+        {
+          "name": "Timo Tijhof",
+          "lines": 13
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 318
+        },
+        {
+          "path": "test/unit/event.js",
+          "lines": 314
+        },
+        {
+          "path": "test/unit/selector.js",
+          "lines": 276
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "lines": 12188,
+      "commits": 92,
+      "deletions": 85145,
+      "topAuthors": [
+        {
+          "name": "Timmy Willison",
+          "lines": 11374
+        },
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 717
+        },
+        {
+          "name": "Richard Gibson",
+          "lines": 41
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/data/jquery-3.7.1.js",
+          "lines": 10716
+        },
+        {
+          "path": "eslint.config.js",
+          "lines": 148
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 133
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "lines": 799,
+      "commits": 53,
+      "deletions": 76464,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 672
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 97
+        },
+        {
+          "name": "Ulises Gascón",
+          "lines": 25
+        }
+      ],
+      "topFiles": [
+        {
+          "path": ".github/workflows/browser-tests-beta.yml",
+          "lines": 137
+        },
+        {
+          "path": "test/unit/manipulation.js",
+          "lines": 110
+        },
+        {
+          "path": ".github/workflows/browser-tests.yml",
+          "lines": 96
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "lines": 2257,
+      "commits": 76,
+      "deletions": 206102,
+      "topAuthors": [
+        {
+          "name": "Michał Gołębiowski-Owczarek",
+          "lines": 1790
+        },
+        {
+          "name": "Timmy Willison",
+          "lines": 146
+        },
+        {
+          "name": "Apoorv Darshan",
+          "lines": 128
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "test/unit/ajax.js",
+          "lines": 941
+        },
+        {
+          "path": "test/unit/selector.js",
+          "lines": 241
+        },
+        {
+          "path": "test/unit/serialize.js",
+          "lines": 144
+        }
+      ]
+    }
+  ],
+  "oldest": {
+    "time": 1151007281,
+    "sha": "6ae392a4e57834224b2a686d774ab210da25daa5",
+    "file": "src/core.js",
+    "line": 28,
+    "author": "John Resig",
+    "summary": "Updated global namespaces.",
+    "text": "jQuery.fn = jQuery.prototype = {"
+  },
+  "medianTime": 1470170494,
+  "theseus": 0.0022921371207362006,
+  "fossils": [
+    {
+      "path": "test/localfile.html",
+      "born": 1296577321,
+      "died": 1695164080,
+      "sha": "93ca49e6d1ac23fee33b3bc3b7f4d93dd1a25cb7",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Simplify code post browser support reduction"
+    },
+    {
+      "path": "Gruntfile.cjs",
+      "born": 1334779655,
+      "died": 1708958530,
+      "sha": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate testing infrastructure to minimal dependencies"
+    },
+    {
+      "path": "test/data/jquery-1.9.1.js",
+      "born": 1383861106,
+      "died": 1708958530,
+      "sha": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate testing infrastructure to minimal dependencies"
+    },
+    {
+      "path": "src/selector-sizzle.js",
+      "born": 1256595811,
+      "died": 1564427686,
+      "sha": "47835965bd100a3661d8299d8b769ceeb8b6ce48",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Selector: Inline Sizzle into the selector module"
+    },
+    {
+      "path": "src/outro.js",
+      "born": 1158331915,
+      "died": 1457369855,
+      "sha": "4a098f4883a3f7cc2634444117ac5a5d7f39b85b",
+      "author": "Timmy Willison",
+      "subject": "Build: combine intro and outro"
+    },
+    {
+      "path": ".travis.yml",
+      "born": 1379002109,
+      "died": 1639416172,
+      "sha": "5f4d449aa836f376eab2d2ca7585d5476d12f095",
+      "author": "Timmy Willison",
+      "subject": "Build: remove travis.yml and travis mentions from core (#4983)"
+    },
+    {
+      "path": "test/node_smoke_tests/document_missing.js",
+      "born": 1430069585,
+      "died": 1689009248,
+      "sha": "8be4c0e4f89d6c8f780e5937a0534921d8c7815e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Add `exports` to package.json, export slim & esm builds"
+    },
+    {
+      "path": "test/node_smoke_tests/document_passed.js",
+      "born": 1430069585,
+      "died": 1689009248,
+      "sha": "8be4c0e4f89d6c8f780e5937a0534921d8c7815e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Add `exports` to package.json, export slim & esm builds"
+    },
+    {
+      "path": "test/node_smoke_tests/document_present_originally.js",
+      "born": 1430069585,
+      "died": 1689009248,
+      "sha": "8be4c0e4f89d6c8f780e5937a0534921d8c7815e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Add `exports` to package.json, export slim & esm builds"
+    },
+    {
+      "path": "test/node_smoke_tests/iterable_with_native_symbol.js",
+      "born": 1433193938,
+      "died": 1689009248,
+      "sha": "8be4c0e4f89d6c8f780e5937a0534921d8c7815e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Add `exports` to package.json, export slim & esm builds"
+    },
+    {
+      "path": "test/node_smoke_tests/lib/ensure_iterability_es6.js",
+      "born": 1433193938,
+      "died": 1689009248,
+      "sha": "8be4c0e4f89d6c8f780e5937a0534921d8c7815e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Add `exports` to package.json, export slim & esm builds"
+    },
+    {
+      "path": ".github/lock.yml",
+      "born": 1525812914,
+      "died": 1758745101,
+      "sha": "ef743289e635b1634ba7678c33699ecd387c80f8",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Migrate lockbot to GitHub Actions"
+    },
+    {
+      "path": ".eslintignore",
+      "born": 1462871197,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": ".eslintrc.json",
+      "born": 1462871197,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "src/.eslintrc.json",
+      "born": 1462871197,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "test/.eslintrc.json",
+      "born": 1462871197,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "test/node_smoke_tests/.eslintrc.json",
+      "born": 1462871197,
+      "died": 1689009248,
+      "sha": "8be4c0e4f89d6c8f780e5937a0534921d8c7815e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Add `exports` to package.json, export slim & esm builds"
+    },
+    {
+      "path": "test/promises_aplus_adapters/.eslintrc.json",
+      "born": 1469819938,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "src/event/alias.js",
+      "born": 1359262139,
+      "died": 1579612355,
+      "sha": "23d53928f383b0e7440bf4b08b7524e6af232fad",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Ajax: Deprecate AJAX event aliases, inline event/alias into deprecated"
+    },
+    {
+      "path": ".eslintrc-browser.json",
+      "born": 1478130694,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": ".eslintrc-node.json",
+      "born": 1478130694,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "test/karma.context.html",
+      "born": 1501606365,
+      "died": 1708958530,
+      "sha": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate testing infrastructure to minimal dependencies"
+    },
+    {
+      "path": "test/karma.debug.html",
+      "born": 1501606365,
+      "died": 1708958530,
+      "sha": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate testing infrastructure to minimal dependencies"
+    },
+    {
+      "path": "test/data/support/csp.php",
+      "born": 1295381589,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/core/cc_on.html",
+      "born": 1358980948,
+      "died": 1556571369,
+      "sha": "cf84696fd1d7fe314a11492606529b5a658ee9e3",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Drop support for IE <11, iOS <11, Firefox <65, Android Browser & PhantomJS"
+    },
+    {
+      "path": "test/data/test.js",
+      "born": 1159626889,
+      "died": 1354603167,
+      "sha": "228ab3ddae527f72cc3122a1c6115d7718bcfd57",
+      "author": "jaubourg",
+      "subject": "Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore."
+    },
+    {
+      "path": "Makefile",
+      "born": 1155482786,
+      "died": 1350308307,
+      "sha": "1cda1120e3fee605e456a8258bd0b26ca1d00c8e",
+      "author": "Mike Sherov",
+      "subject": "Remove the Makefile and replace the submodule update with a grunt task. Thanks to @ryanneufeld. Closes gh-953."
+    },
+    {
+      "path": "src/var/concat.js",
+      "born": 1376590549,
+      "died": 1566201841,
+      "sha": "9df4f1de12728b44a4b0f91748f12421008d9079",
+      "author": "Ahmed.S.ElAfifi",
+      "subject": "Core: Use Array.prototype.flat where supported"
+    },
+    {
+      "path": "GPL-LICENSE.txt",
+      "born": 1156189004,
+      "died": 1344450835,
+      "sha": "5e906366dd86dda95df050257513c95834020e5e",
+      "author": "Dave Methvin",
+      "subject": "Update to use just the MIT license; copiers can still use GPL."
+    },
+    {
+      "path": "test/data/text.php",
+      "born": 1167672042,
+      "died": 1354603167,
+      "sha": "228ab3ddae527f72cc3122a1c6115d7718bcfd57",
+      "author": "jaubourg",
+      "subject": "Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore."
+    },
+    {
+      "path": "version.txt",
+      "born": 1160439798,
+      "died": 1344540135,
+      "sha": "d308531339ed22d9394183cb2ea7b52a6528ed38",
+      "author": "Dave Methvin",
+      "subject": "Update release script; use package.json as the One True Version."
+    },
+    {
+      "path": "external/qunit/qunit.css",
+      "born": 1386363355,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "external/qunit/qunit.js",
+      "born": 1386363355,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "external/requirejs/require.js",
+      "born": 1386363355,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "src/attributes/support.js",
+      "born": 1377557653,
+      "died": 1557776396,
+      "sha": "3527a3840585e6a359cd712591c9c57398357b9b",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Remove IE-specific support tests, rely on document.documentMode"
+    },
+    {
+      "path": "src/manipulation/support.js",
+      "born": 1377557653,
+      "died": 1557776396,
+      "sha": "3527a3840585e6a359cd712591c9c57398357b9b",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Remove IE-specific support tests, rely on document.documentMode"
+    },
+    {
+      "path": "src/event/support.js",
+      "born": 1377557653,
+      "died": 1556565216,
+      "sha": "8a741376937dfacf9f82b2b88f93b239fe267435",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Event: Stop shimming focusin & focusout events"
+    },
+    {
+      "path": "src/css/addGetHookIf.js",
+      "born": 1378860311,
+      "died": 1556571369,
+      "sha": "cf84696fd1d7fe314a11492606529b5a658ee9e3",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Drop support for IE <11, iOS <11, Firefox <65, Android Browser & PhantomJS"
+    },
+    {
+      "path": "test/data/readywaitasset.js",
+      "born": 1297478555,
+      "died": 1474776740,
+      "sha": "fcc9a9ec9685e25864ca793698e4ac5e60226272",
+      "author": "Steve Mao",
+      "subject": "Tests: move readywait to an iframe test"
+    },
+    {
+      "path": "test/data/readywaitloader.js",
+      "born": 1297478555,
+      "died": 1474776740,
+      "sha": "fcc9a9ec9685e25864ca793698e4ac5e60226272",
+      "author": "Steve Mao",
+      "subject": "Tests: move readywait to an iframe test"
+    },
+    {
+      "path": "test/data/test.html",
+      "born": 1187566646,
+      "died": 1354603167,
+      "sha": "228ab3ddae527f72cc3122a1c6115d7718bcfd57",
+      "author": "jaubourg",
+      "subject": "Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore."
+    },
+    {
+      "path": "external/qunit/LICENSE.txt",
+      "born": 1403718189,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "test/data/longLoadScript.php",
+      "born": 1341583940,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "speed/benchmarker.css",
+      "born": 1237764303,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "speed/benchmarker.js",
+      "born": 1237764303,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "speed/index.html",
+      "born": 1237764303,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "speed/jquery-basis.js",
+      "born": 1237764303,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "test/data/testinit-jsdom.js",
+      "born": 1552331034,
+      "died": 1708958530,
+      "sha": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate testing infrastructure to minimal dependencies"
+    },
+    {
+      "path": "external/qunit/MIT-LICENSE.txt",
+      "born": 1402428745,
+      "died": 1550512958,
+      "sha": "c3498187421d0a50ee0369163428481137a04b99",
+      "author": "abnud1",
+      "subject": "Build: Update test code for compatibility with QUnit 2.x (#4297)"
+    },
+    {
+      "path": "src/support.js",
+      "born": 1229900802,
+      "died": 1377557653,
+      "sha": "bbbdd947256a3fcd788fb9d4f306046082a1ef1f",
+      "author": "Michał Gołębiowski",
+      "subject": "Fix #10814. Make support tests lazy and broken out to components."
+    },
+    {
+      "path": "test/polluted.php",
+      "born": 1212005958,
+      "died": 1359347678,
+      "sha": "363299ac24aebbf2445207621840f44fcaaf670a",
+      "author": "Richard Gibson",
+      "subject": "Ref #13316: Sync all documents on full vs. minified source. Close gh-1147."
+    },
+    {
+      "path": "external/npo/npo.js",
+      "born": 1419880453,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "speed/slice.vs.concat.html",
+      "born": 1248397047,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "speed/benchmark.js",
+      "born": 1248400241,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "test/data/atom+xml.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/echoData.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/echoQuery.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/errorWithText.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/etag.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/headers.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/if_modified_since.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/json.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/jsonp.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/name.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/params_html.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/script.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/statusText.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/test.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/with_fries_over_jsonp.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/ajax/evalScript.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/testbar.php",
+      "born": 1354715654,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "external/sizzle/LICENSE.txt",
+      "born": 1418664643,
+      "died": 1564427686,
+      "sha": "47835965bd100a3661d8299d8b769ceeb8b6ce48",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Selector: Inline Sizzle into the selector module"
+    },
+    {
+      "path": "src/css/var/rcustomProp.js",
+      "born": 1632396918,
+      "died": 1776702921,
+      "sha": "a104324d7a9808250bed64e59ecafaaff8de35e4",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Selector: Be more strict in quick selection paths"
+    },
+    {
+      "path": "test/data/nocontent.php",
+      "born": 1358991197,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/test.js",
+      "born": 1155520067,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/data/errorWithJSON.php",
+      "born": 1360337196,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "build.xml",
+      "born": 1155762843,
+      "died": 1295311764,
+      "sha": "d503845d0cf45632c0d7c3542ffd1b19257a8e5e",
+      "author": "Colin Snover",
+      "subject": "Replace build system with a faster new one that uses Node and UglifyJS and generates smaller minified files. Also removes builds through rake/ant since having 3 different build systems was too much to maintain (make was the only one consistently kept up-to-date). Fixes #7973."
+    },
+    {
+      "path": "src/core/support.js",
+      "born": 1418222935,
+      "died": 1556571369,
+      "sha": "cf84696fd1d7fe314a11492606529b5a658ee9e3",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Drop support for IE <11, iOS <11, Firefox <65, Android Browser & PhantomJS"
+    },
+    {
+      "path": "test/data/core/dont_return.php",
+      "born": 1364094110,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "speed/event.html",
+      "born": 1265341403,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "src/css/var/rmargin.js",
+      "born": 1378859066,
+      "died": 1505750390,
+      "sha": "94ddf620224d6555aaa7eaac20c583b15c6f50d8",
+      "author": "Richard Gibson",
+      "subject": "CSS: Detect more WebKit styles erroneously reported as percentages"
+    },
+    {
+      "path": ".jshintrc",
+      "born": 1340635761,
+      "died": 1462871197,
+      "sha": "f80ae67c53c0a4bfc95741ed39d7f9e498eaf02b",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: Switch from jscs+jshint to eslint"
+    },
+    {
+      "path": "src/.jshintrc",
+      "born": 1340635761,
+      "died": 1462871197,
+      "sha": "f80ae67c53c0a4bfc95741ed39d7f9e498eaf02b",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: Switch from jscs+jshint to eslint"
+    },
+    {
+      "path": "test/.jshintrc",
+      "born": 1340635761,
+      "died": 1462871197,
+      "sha": "f80ae67c53c0a4bfc95741ed39d7f9e498eaf02b",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: Switch from jscs+jshint to eslint"
+    },
+    {
+      "path": "external/qunit-assert-step/MIT-LICENSE.txt",
+      "born": 1431301166,
+      "died": 1551726621,
+      "sha": "6ced2639b567ab4a5089f38a8e90efedc12801bf",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Update QUnit from 1.23.1 to 2.9.2"
+    },
+    {
+      "path": "external/qunit-assert-step/qunit-assert-step.js",
+      "born": 1431301166,
+      "died": 1551726621,
+      "sha": "6ced2639b567ab4a5089f38a8e90efedc12801bf",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Update QUnit from 1.23.1 to 2.9.2"
+    },
+    {
+      "path": "test/node_smoke_tests/iterable_with_symbol_polyfill.js",
+      "born": 1433193938,
+      "died": 1551720651,
+      "sha": "9cb124ed00aad8ac47690e31ad0bb8c3c365663d",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Update jsdom; migrate a test with Symbol polyfill to an iframe test"
+    },
+    {
+      "path": "test/data/support/csp-clean.php",
+      "born": 1383135638,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "test/data/support/csp-log.php",
+      "born": 1383135638,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "external/sinon/LICENSE.txt",
+      "born": 1453895679,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "external/sinon/sinon.js",
+      "born": 1453895679,
+      "died": 1566838434,
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly"
+    },
+    {
+      "path": "test/data/cow.jpg",
+      "born": 1173978569,
+      "died": 1285548439,
+      "sha": "42aa714fb79199ad0a45d5f76f43729b399b058a",
+      "author": "John Resig",
+      "subject": "Removing the old cow image from the effects tests - it's no longer needed. Fixes #7086."
+    },
+    {
+      "path": "speed/css.html",
+      "born": 1284752307,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "src/event/focusin.js",
+      "born": 1446691989,
+      "died": 1556565216,
+      "sha": "8a741376937dfacf9f82b2b88f93b239fe267435",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Event: Stop shimming focusin & focusout events"
+    },
+    {
+      "path": "speed/closest.html",
+      "born": 1286685182,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "speed/filter.html",
+      "born": 1286734595,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "speed/find.html",
+      "born": 1286741193,
+      "died": 1395320422,
+      "sha": "9ad6e7e93e62a27e6ef803fbf46623bca732750f",
+      "author": "Dave Methvin",
+      "subject": "Tests: Remove obsolete speed directory"
+    },
+    {
+      "path": "src/selector/contains.js",
+      "born": 1564427686,
+      "died": 1670880479,
+      "sha": "024d87195ac46690023e2b0b308d4406a8a5a27e",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core:Selector: Move jQuery.contains from the selector to the core module"
+    },
+    {
+      "path": "README",
+      "born": 1155520828,
+      "died": 1257197809,
+      "sha": "a1bb3ee44d59912b0f911db0133ea459186529ed",
+      "author": "Michael Bensoussan",
+      "subject": "from txt to markdown"
+    },
+    {
+      "path": "test/data/json_assigned_obj.js",
+      "born": 1196363240,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "src/selector/support.js",
+      "born": 1663613762,
+      "died": 1761584243,
+      "sha": "65e35450c9954173dc1ddd3576242a913d8efb88",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Selector: Remove the workaround for `:has`; test both on iPhone & iPad"
+    },
+    {
+      "path": "src/var/rnotwhite.js",
+      "born": 1376590549,
+      "died": 1473697922,
+      "sha": "3bbcce68d7b8b8a7a2164a0f7a280ae9daf70b5c",
+      "author": "Timmy Willison",
+      "subject": "Core: rnotwhite -> rhtmlnotwhite and jQuery.trim -> stripAndCollapse"
+    },
+    {
+      "path": "ChangeLog.txt",
+      "born": 1165847455,
+      "died": 1256262336,
+      "sha": "1ef930b3845248379f37a6b26c826122e9f65932",
+      "author": "John Resig",
+      "subject": "Removing some old text files."
+    },
+    {
+      "path": ".jshintignore",
+      "born": 1373561527,
+      "died": 1462871548,
+      "sha": "58c6ca9822afa42d3b40cca8edb0abe90a2bcb34",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: ESLint details"
+    },
+    {
+      "path": "test/otherlibs/mootools/1.11/mootools.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/prototype/1.6.0.2/prototype.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/builder.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/controls.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/dragdrop.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/effects.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/scriptaculous.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/slider.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/sound.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.8.1/unittest.js",
+      "born": 1212005958,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/jquery/1.2.1/jquery.js",
+      "born": 1212016705,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/jquery/1.2.3/jquery.js",
+      "born": 1212016705,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/builder.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/controls.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/dragdrop.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/effects.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/scriptaculous.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/slider.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/otherlibs/scriptaculous/1.7.0/unittest.js",
+      "born": 1216692728,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "test/data/ua.txt",
+      "born": 1354715654,
+      "died": 1434464716,
+      "sha": "e831856490d2212bdbaff4cd76137b93ccf26d92",
+      "author": "Michał Gołębiowski",
+      "subject": "Tests: Remove test/data/ua.txt"
+    },
+    {
+      "path": "test/data/ajax/method.php",
+      "born": 1423597341,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": "src/ajax/parseJSON.js",
+      "born": 1378688707,
+      "died": 1456354039,
+      "sha": "93a8fa6bfc1c8a469e188630b61e736dfb69e128",
+      "author": "Michał Gołębiowski",
+      "subject": "Core: Deprecate jQuery.parseJSON"
+    },
+    {
+      "path": "test/data/qunit-fixture.js",
+      "born": 1501606365,
+      "died": 1578437948,
+      "sha": "0f780ba7cc5968d53bba386bdcb59b8d9410873b",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build:Tests: Fix custom build tests, verify on Travis"
+    },
+    {
+      "path": "test/qunit",
+      "born": 1300216569,
+      "died": 1373472026,
+      "sha": "b13d8229ae25a6c48b1d59a0e592cde154e063f0",
+      "author": "Timmy Willison",
+      "subject": "Include Sizzle and Qunit with bower. Fixes #14118."
+    },
+    {
+      "path": ".gitmodules",
+      "born": 1300216569,
+      "died": 1373472026,
+      "sha": "b13d8229ae25a6c48b1d59a0e592cde154e063f0",
+      "author": "Timmy Willison",
+      "subject": "Include Sizzle and Qunit with bower. Fixes #14118."
+    },
+    {
+      "path": "src/sizzle",
+      "born": 1300216569,
+      "died": 1373472026,
+      "sha": "b13d8229ae25a6c48b1d59a0e592cde154e063f0",
+      "author": "Timmy Willison",
+      "subject": "Include Sizzle and Qunit with bower. Fixes #14118."
+    },
+    {
+      "path": ".jscsrc",
+      "born": 1397570898,
+      "died": 1462871197,
+      "sha": "f80ae67c53c0a4bfc95741ed39d7f9e498eaf02b",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: Switch from jscs+jshint to eslint"
+    },
+    {
+      "path": "test/data/support/testElementCrash.html",
+      "born": 1312498609,
+      "died": 1377557653,
+      "sha": "bbbdd947256a3fcd788fb9d4f306046082a1ef1f",
+      "author": "Michał Gołębiowski",
+      "subject": "Fix #10814. Make support tests lazy and broken out to components."
+    },
+    {
+      "path": "test/data/ajax/content-type.php",
+      "born": 1444669006,
+      "died": 1501606365,
+      "sha": "ecd8ddea33dc40ae2a57e4340be03faf2ba2f99b",
+      "author": "Timo Tijhof",
+      "subject": "Tests: Add support for running unit tests via grunt with karma"
+    },
+    {
+      "path": ".babelrc",
+      "born": 1453895679,
+      "died": 1506358939,
+      "sha": "90bac40a5123038c94a6fd8c1fde7fbe758b08c7",
+      "author": "Henry Zhu",
+      "subject": "Build: Update to Babel 7, use for-of plugin instead of preset-es2015"
+    },
+    {
+      "path": "src/exports.js",
+      "born": 1321290805,
+      "died": 1372960826,
+      "sha": "1f67d07c60c37e60052db37fc03d42af482c2d03",
+      "author": "Timmy Willison",
+      "subject": "Support CommonJS environments by accentuating the need for a window with a document. Fixes #13768."
+    },
+    {
+      "path": "src/css/defaultDisplay.js",
+      "born": 1376590549,
+      "died": 1428008253,
+      "sha": "86419b10bfa5e3b71a7d416288ab806d47a31d1f",
+      "author": "Richard Gibson",
+      "subject": "CSS: Ignore the CSS cascade in show()/hide()/etc."
+    },
+    {
+      "path": "test/offset.html",
+      "born": 1196801476,
+      "died": 1247868937,
+      "sha": "6504751006e6848369c9bfa5758f06b5ff40ba58",
+      "author": "Brandon Aaron",
+      "subject": "integrated offset tests into main test suite. offset tests now use iframes instead of popups"
+    },
+    {
+      "path": "src/css/var/rboxStyle.js",
+      "born": 1505750390,
+      "died": 1556652078,
+      "sha": "b220f6df88d34dd908f55d57417fcec377787e5c",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Fix AMD dependencies in curCSS"
+    },
+    {
+      "path": "bower.json",
+      "born": 1373472026,
+      "died": 1422473849,
+      "sha": "26eca143c2dd857b9e3d1c446a467fed16e903d2",
+      "author": "Timmy Willison",
+      "subject": "Release: Distribute files to distribution repo"
+    },
+    {
+      "path": "test/data/dimensions/documentSmall.html",
+      "born": 1330193596,
+      "died": 1377557653,
+      "sha": "bbbdd947256a3fcd788fb9d4f306046082a1ef1f",
+      "author": "Michał Gołębiowski",
+      "subject": "Fix #10814. Make support tests lazy and broken out to components."
+    },
+    {
+      "path": "external/sinon/fake_timers.js",
+      "born": 1386363355,
+      "died": 1431983481,
+      "sha": "cdaed15c7ea1bbfdde5a5bea691c583ce7961526",
+      "author": "Corey Frang",
+      "subject": "Effects: Add tests for jQuery.Tween"
+    },
+    {
+      "path": "src/var/isFunction.js",
+      "born": 1513147410,
+      "died": 1556571369,
+      "sha": "cf84696fd1d7fe314a11492606529b5a658ee9e3",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Drop support for IE <11, iOS <11, Firefox <65, Android Browser & PhantomJS"
+    },
+    {
+      "path": "reminder.txt",
+      "born": 1215631601,
+      "died": 1256262336,
+      "sha": "1ef930b3845248379f37a6b26c826122e9f65932",
+      "author": "John Resig",
+      "subject": "Removing some old text files."
+    },
+    {
+      "path": "Rakefile",
+      "born": 1259529714,
+      "died": 1295311764,
+      "sha": "d503845d0cf45632c0d7c3542ffd1b19257a8e5e",
+      "author": "Colin Snover",
+      "subject": "Replace build system with a faster new one that uses Node and UglifyJS and generates smaller minified files. Also removes builds through rake/ant since having 3 different build systems was too much to maintain (make was the only one consistently kept up-to-date). Fixes #7973."
+    },
+    {
+      "path": "src/var/trim.js",
+      "born": 1556571369,
+      "died": 1589836838,
+      "sha": "0b676ae12d20721e2df6f6f32f37f7302f8805bf",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Deprecated: Remove jQuery.trim"
+    },
+    {
+      "path": "test/data/support/boxModelIE.html",
+      "born": 1305023033,
+      "died": 1337043762,
+      "sha": "c4e22ad8b5edd52ac78ec44bf7df8a7f37403623",
+      "author": "Mike Sherov",
+      "subject": "Fix #11721. Remove jQuery.boxModel, deprecate jQuery.support.boxModel."
+    },
+    {
+      "path": "test/data/support/hiddenIFrameFF.html",
+      "born": 1305023033,
+      "died": 1335210206,
+      "sha": "54fab3174c7844959b374e98b453c048b60de0d0",
+      "author": "Mike Sherov",
+      "subject": "Fix #10067. Create jQuery.quickReady; closes gh-736."
+    },
+    {
+      "path": "src/var/strundefined.js",
+      "born": 1376590549,
+      "died": 1406316082,
+      "sha": "29838b6cab6f2e508f3e9692f32918c72b1a504b",
+      "author": "Chris Antaki",
+      "subject": "Core: Drop strundefined variable"
+    },
+    {
+      "path": "test/node_smoke_tests/.jshintrc",
+      "born": 1433193938,
+      "died": 1462871197,
+      "sha": "f80ae67c53c0a4bfc95741ed39d7f9e498eaf02b",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: Switch from jscs+jshint to eslint"
+    },
+    {
+      "path": "src/selector/var/booleans.js",
+      "born": 1676309681,
+      "died": 1705018683,
+      "sha": "e06ff08849057cd099365bf43598c8952fe9956d",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Selector: Make `selector.js` module depend on `attributes/attr.js`"
+    },
+    {
+      "path": ".bowerrc",
+      "born": 1377627748,
+      "died": 1405612979,
+      "sha": "e1949f43711b5808d42378bafb6728b40b1738d6",
+      "author": "Timmy Willison",
+      "subject": "Build: drop bower; use npm for front-end deps"
+    },
+    {
+      "path": "test/runner/browsers.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/browserstack/api.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/browserstack/buildBrowserFromString.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/browserstack/createAuthHeader.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/browserstack/local.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/command.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/createTestServer.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/flags/modules.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/lib/buildTestUrl.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/lib/generateHash.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/lib/getBrowserString.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/lib/prettyMs.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/listeners.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/reporter.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/run.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/selenium/createDriver.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/server.js",
+      "born": 1708958530,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/queue.js",
+      "born": 1709667841,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/data/support/shrinkWrapBlocks.html",
+      "born": 1350404551,
+      "died": 1377557653,
+      "sha": "bbbdd947256a3fcd788fb9d4f306046082a1ef1f",
+      "author": "Michał Gołębiowski",
+      "subject": "Fix #10814. Make support tests lazy and broken out to components."
+    },
+    {
+      "path": "src/core/var/rhtml.js",
+      "born": 1564427686,
+      "died": 1591098308,
+      "sha": "40c3abd0ab049449acab5f2e12c34b9cc3199482",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build:Event: Make sure all source modules' exports are used (#4648)"
+    },
+    {
+      "path": "test/runner/flags/browsers.js",
+      "born": 1711981416,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/runner/jsdom/createWindow.js",
+      "born": 1711981416,
+      "died": 1736825770,
+      "sha": "733e62d20328dd3e5b226fd9793b159637d922b8",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate test runner to jquery-test-runner"
+    },
+    {
+      "path": "test/data/evalScript.php",
+      "born": 1331135645,
+      "died": 1354603167,
+      "sha": "228ab3ddae527f72cc3122a1c6115d7718bcfd57",
+      "author": "jaubourg",
+      "subject": "Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore."
+    },
+    {
+      "path": "test/data/versioncheck.js",
+      "born": 1304373235,
+      "died": 1326335713,
+      "sha": "dd900460ac6f77be71ceb878bc2cd1465397dc60",
+      "author": "Mike Sherov",
+      "subject": "Fix #10902. DRY up the ways to include src files in tests."
+    },
+    {
+      "path": "external/sinon/sinon-1.14.1.js",
+      "born": 1431983481,
+      "died": 1453895679,
+      "sha": "67c96a59f5af9e8404b3f904028e1c730d647498",
+      "author": "Michał Gołębiowski",
+      "subject": "Build: Update npm deps, fix Sinon npmcopy config"
+    },
+    {
+      "path": "src/var/isAttached.js",
+      "born": 1520272623,
+      "died": 1541762131,
+      "sha": "9b77def560212d12fef2d0b9c12aa50727e3e5d7",
+      "author": "Saptak Sengupta",
+      "subject": "Core: Recognize Shadow DOM in attachment checks"
+    },
+    {
+      "path": "test/fix.html",
+      "born": 1198103165,
+      "died": 1218216102,
+      "sha": "c66aa570299459ea948eb123a442da6e22a9611b",
+      "author": "Jörn Zaefferer",
+      "subject": "core: deleted useless test/fix.html"
+    },
+    {
+      "path": "test/.jshintignore",
+      "born": 1353871816,
+      "died": 1373561527,
+      "sha": "c33108cad16ba6ff831d5cbc45b9dfbf12650e0e",
+      "author": "Michał Gołębiowski",
+      "subject": "Update devDependencies, adjust .jshintrc to jsHint 2.x, use .jshintignore. Close gh-1283."
+    },
+    {
+      "path": ".jscs.json",
+      "born": 1379019119,
+      "died": 1397570898,
+      "sha": "b7283d738ec4c2d9d87cb16c32a3209cab567ed1",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: Update jscsrc"
+    },
+    {
+      "path": "src/sizzle/test/data/empty.js",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/data/mixed_sort.html",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/data/testinit.js",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/index.html",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/jquery.js",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/unit/extending.js",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/unit/selector.js",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "src/sizzle/test/unit/utilities.js",
+      "born": 1386363355,
+      "died": 1402427583,
+      "sha": "8d113104e980179e9eb4d092df0b1ab37cdc6fa5",
+      "author": "Scott González",
+      "subject": "Build: Remove unused Sizzle test files"
+    },
+    {
+      "path": "test/data/support/boxSizing.html",
+      "born": 1362370825,
+      "died": 1377557653,
+      "sha": "bbbdd947256a3fcd788fb9d4f306046082a1ef1f",
+      "author": "Michał Gołębiowski",
+      "subject": "Fix #10814. Make support tests lazy and broken out to components."
+    },
+    {
+      "path": "test/server.js",
+      "born": 1695055140,
+      "died": 1708958530,
+      "sha": "dfc693ea25fe85e5f29da23752b0c7c8d285fbf0",
+      "author": "Timmy Willison",
+      "subject": "Tests: migrate testing infrastructure to minimal dependencies"
+    },
+    {
+      "path": "test/data/include_js.php",
+      "born": 1326335713,
+      "died": 1339443144,
+      "sha": "849303701a889a7efa4c7f239f80092ec17528e9",
+      "author": "Timo Tijhof",
+      "subject": "Test: Remove unused file \"include_js.php\", closes gh-820."
+    },
+    {
+      "path": "sort/sort.js",
+      "born": 1142998387,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "tmpl/tmpl.js",
+      "born": 1142998387,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "drag/drag.js",
+      "born": 1143443965,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "test/data/notmodified.php",
+      "born": 1285096954,
+      "died": 1296861623,
+      "sha": "08fcde6a59e5bb6ca9e58bf78aac64ff2c15c29d",
+      "author": "Anton M",
+      "subject": "Remove an invalid ajax test and some code that is no longer used by any test."
+    },
+    {
+      "path": "attr/attr.js",
+      "born": 1144555492,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "test/data/event/longLoad.php",
+      "born": 1335210206,
+      "died": 1345758372,
+      "sha": "a9c2a9bf61af4c09e8f089b45e8986b9a5416d46",
+      "author": "Mike Sherov",
+      "subject": "Scorch the earth and retreat on readyState interactive! Close gh-907."
+    },
+    {
+      "path": "test/data/event/asyncReady.html",
+      "born": 1336139852,
+      "died": 1345758372,
+      "sha": "a9c2a9bf61af4c09e8f089b45e8986b9a5416d46",
+      "author": "Mike Sherov",
+      "subject": "Scorch the earth and retreat on readyState interactive! Close gh-907."
+    },
+    {
+      "path": "test/node_smoke_tests/commonjs/document_passed.cjs",
+      "born": 1689009248,
+      "died": 1695142704,
+      "sha": "46f6e3da796ee9d28c7c1428793b72d66bcbb0b7",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Move the factory to separate exports"
+    },
+    {
+      "path": "test/node_smoke_tests/module/document_missing.js",
+      "born": 1689009248,
+      "died": 1695142704,
+      "sha": "46f6e3da796ee9d28c7c1428793b72d66bcbb0b7",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Move the factory to separate exports"
+    },
+    {
+      "path": "test/node_smoke_tests/module/document_passed.js",
+      "born": 1689009248,
+      "died": 1695142704,
+      "sha": "46f6e3da796ee9d28c7c1428793b72d66bcbb0b7",
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Core: Move the factory to separate exports"
+    },
+    {
+      "path": "dist-module/.eslintrc.json",
+      "born": 1689009248,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "test/node_smoke_tests/commonjs/.eslintrc.json",
+      "born": 1689009248,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "test/node_smoke_tests/module/.eslintrc.json",
+      "born": 1689009248,
+      "died": 1695055140,
+      "sha": "2bdecf8b7bd10864e5337a4e24e39476c78cf23a",
+      "author": "Timmy Willison",
+      "subject": "Build: migrate most grunt tasks off of grunt"
+    },
+    {
+      "path": "test/data/css.php",
+      "born": 1291919668,
+      "died": 1297557271,
+      "sha": "fbf79c0b495e08d67c3a4767f371ec7bcfc40a17",
+      "author": "Anton M",
+      "subject": "Remove old cruft from test folder. Change \"polluted\" test suite loader to use CDN hosted libraries."
+    },
+    {
+      "path": "build.bat",
+      "born": 1149867069,
+      "died": 1155481955,
+      "sha": "991390e2422d558cac2cfa5508fe3e921ac38e42",
+      "author": "John Resig",
+      "subject": "Added the inital build directory."
+    },
+    {
+      "path": "build.sh",
+      "born": 1150061054,
+      "died": 1155481955,
+      "sha": "991390e2422d558cac2cfa5508fe3e921ac38e42",
+      "author": "John Resig",
+      "subject": "Added the inital build directory."
+    },
+    {
+      "path": "plugins/form/form.js",
+      "born": 1150673649,
+      "died": 1155490241,
+      "sha": "c3a32e296492525c95598e4bb3a7d8e755982f88",
+      "author": "John Resig",
+      "subject": "Moved the plugins down a level."
+    },
+    {
+      "path": "test/promises_aplus_adapters/.eslintrc",
+      "born": 1465630212,
+      "died": 1469819938,
+      "sha": "6acf4a79467a5aea5bc1eb7d552d72366718635d",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: .eslintrc -> .eslintrc.json"
+    },
+    {
+      "path": "src/dimensions/dimensions.js",
+      "born": 1157708249,
+      "died": 1161890514,
+      "sha": "fce3c7f74bea447340645b9929c46797b9779f8c",
+      "author": "John Resig",
+      "subject": "Moved dimensions to the plugins area."
+    },
+    {
+      "path": "test/data/event/syncReadyLongLoad.html",
+      "born": 1341583940,
+      "died": 1345758372,
+      "sha": "a9c2a9bf61af4c09e8f089b45e8986b9a5416d46",
+      "author": "Mike Sherov",
+      "subject": "Scorch the earth and retreat on readyState interactive! Close gh-907."
+    },
+    {
+      "path": "test/runner/jsdom.js",
+      "born": 1708958530,
+      "died": 1711981416,
+      "sha": "284b082eb86602705519d6ca754c40f6d2f8fcc0",
+      "author": "Timmy Willison",
+      "subject": "Tests: share queue/browser handling for all worker types"
+    },
+    {
+      "path": "test/runner/selenium/queue.js",
+      "born": 1708958530,
+      "died": 1711981416,
+      "sha": "284b082eb86602705519d6ca754c40f6d2f8fcc0",
+      "author": "Timmy Willison",
+      "subject": "Tests: share queue/browser handling for all worker types"
+    },
+    {
+      "path": "test/runner/selenium/runSelenium.js",
+      "born": 1708958530,
+      "died": 1711981416,
+      "sha": "284b082eb86602705519d6ca754c40f6d2f8fcc0",
+      "author": "Timmy Willison",
+      "subject": "Tests: share queue/browser handling for all worker types"
+    },
+    {
+      "path": "test/runner/browserstack/browsers.js",
+      "born": 1709667841,
+      "died": 1711981416,
+      "sha": "284b082eb86602705519d6ca754c40f6d2f8fcc0",
+      "author": "Timmy Willison",
+      "subject": "Tests: share queue/browser handling for all worker types"
+    },
+    {
+      "path": "test/data/event/asyncQuickReadyFalse.html",
+      "born": 1335210206,
+      "died": 1336139852,
+      "sha": "f925c7a1c93afd7eae1edcf540e9d4374b2aa27b",
+      "author": "Mike Sherov",
+      "subject": "remove jQuery.quickReady, save bytes, style nits in tests"
+    },
+    {
+      "path": "test/data/event/asyncQuickReadyTrue.html",
+      "born": 1335210206,
+      "died": 1336139852,
+      "sha": "f925c7a1c93afd7eae1edcf540e9d4374b2aa27b",
+      "author": "Mike Sherov",
+      "subject": "remove jQuery.quickReady, save bytes, style nits in tests"
+    },
+    {
+      "path": "test/runner/browserstack/workers.js",
+      "born": 1708958530,
+      "died": 1709667841,
+      "sha": "95a4c94b8131b737d8f160c582a4acfe2b65e0f8",
+      "author": "Timmy Willison",
+      "subject": "Tests: reuse browser workers in BrowserStack tests (#5428)"
+    },
+    {
+      "path": "test/data/offset/bug_8316.html",
+      "born": 1301010765,
+      "died": 1301554516,
+      "sha": "f9cc5597a47e8a95b13fa5599e94c20fe80903e0",
+      "author": "timmywil",
+      "subject": "Fix test cases for bug #8316 fix."
+    },
+    {
+      "path": "test/data/event/partialLoadReady.php",
+      "born": 1345412503,
+      "died": 1345758372,
+      "sha": "a9c2a9bf61af4c09e8f089b45e8986b9a5416d46",
+      "author": "Mike Sherov",
+      "subject": "Scorch the earth and retreat on readyState interactive! Close gh-907."
+    },
+    {
+      "path": "docs/gen.pl",
+      "born": 1155102245,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "docs/index.html",
+      "born": 1155102245,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "docs/jquery-docs-json.js",
+      "born": 1155102245,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "docs/jquery-docs-jsonp.js",
+      "born": 1155102245,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "docs/jsont.js",
+      "born": 1155102245,
+      "died": 1155438331,
+      "sha": "8cef646d1726729671b1889928a29ac416753236",
+      "author": "John Resig",
+      "subject": "First commit of the new doc system."
+    },
+    {
+      "path": "src/var/clearInterval.js",
+      "born": 1434302517,
+      "died": 1434538559,
+      "sha": "842958e7aecd0d75a7ee9e2aaec83457701aa2f3",
+      "author": "Michał Gołębiowski",
+      "subject": "Core: Switch from modules to just window.setTimeout etc."
+    },
+    {
+      "path": "src/var/clearTimeout.js",
+      "born": 1434302517,
+      "died": 1434538559,
+      "sha": "842958e7aecd0d75a7ee9e2aaec83457701aa2f3",
+      "author": "Michał Gołębiowski",
+      "subject": "Core: Switch from modules to just window.setTimeout etc."
+    },
+    {
+      "path": "src/var/setInterval.js",
+      "born": 1434302517,
+      "died": 1434538559,
+      "sha": "842958e7aecd0d75a7ee9e2aaec83457701aa2f3",
+      "author": "Michał Gołębiowski",
+      "subject": "Core: Switch from modules to just window.setTimeout etc."
+    },
+    {
+      "path": "src/var/setTimeout.js",
+      "born": 1434302517,
+      "died": 1434538559,
+      "sha": "842958e7aecd0d75a7ee9e2aaec83457701aa2f3",
+      "author": "Michał Gołębiowski",
+      "subject": "Core: Switch from modules to just window.setTimeout etc."
+    },
+    {
+      "path": "test/data/ajax/echo/index.php",
+      "born": 1354603167,
+      "died": 1354715654,
+      "sha": "b7ece8c6206d87e71145d1aeefc984e1649af06a",
+      "author": "jaubourg",
+      "subject": "Revert \"Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore.\""
+    },
+    {
+      "path": "test/data/ajax/headers/cache/index.php",
+      "born": 1354603167,
+      "died": 1354715654,
+      "sha": "b7ece8c6206d87e71145d1aeefc984e1649af06a",
+      "author": "jaubourg",
+      "subject": "Revert \"Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore.\""
+    },
+    {
+      "path": "test/data/ajax/headers/request/index.php",
+      "born": 1354603167,
+      "died": 1354715654,
+      "sha": "b7ece8c6206d87e71145d1aeefc984e1649af06a",
+      "author": "jaubourg",
+      "subject": "Revert \"Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore.\""
+    },
+    {
+      "path": "test/data/ajax/headers/response/index.php",
+      "born": 1354603167,
+      "died": 1354715654,
+      "sha": "b7ece8c6206d87e71145d1aeefc984e1649af06a",
+      "author": "jaubourg",
+      "subject": "Revert \"Organizes the php scripts used for testing better, so that the whole logic of a unit, server-side and client-side, is contained within the unit itself. Nearly all ajax unit tests take advantage of the new 'framework'. Lots of files got deleted because they became redundant or weren't used anymore.\""
+    },
+    {
+      "path": "test/boxModelIE.html",
+      "born": 1304927303,
+      "died": 1305023033,
+      "sha": "38de389a8e675c0c2d1172dd23339325ae82539a",
+      "author": "jaubourg",
+      "subject": "Adds unit/support.js to unit tests. Still have to test for #8763 has to be done in its own file however, since Firefox refuses to notify global errors in the iframe (attachEvent, window.onerror and script.onerror all fail)."
+    },
+    {
+      "path": "test/data/headers.request.php",
+      "born": 1291945508,
+      "died": 1292031699,
+      "sha": "974637d639a06a050e11d87677d1c1c80bed709d",
+      "author": "jaubourg",
+      "subject": "Simplified headers tests: removed multiline headers (support is far too servers & browsers dependant) and made all the tests in a single request."
+    },
+    {
+      "path": "browse/.htaccess",
+      "born": 1142998387,
+      "died": 1143043739,
+      "sha": "20c9aafecfb762d8b258c410ba6c915684a8fb5b",
+      "author": "John Resig",
+      "subject": "Nuked the browse directory - has been moved to web."
+    },
+    {
+      "path": "browse/Pack.pm",
+      "born": 1142998387,
+      "died": 1143043739,
+      "sha": "20c9aafecfb762d8b258c410ba6c915684a8fb5b",
+      "author": "John Resig",
+      "subject": "Nuked the browse directory - has been moved to web."
+    },
+    {
+      "path": "browse/ParseMaster.pm",
+      "born": 1142998387,
+      "died": 1143043739,
+      "sha": "20c9aafecfb762d8b258c410ba6c915684a8fb5b",
+      "author": "John Resig",
+      "subject": "Nuked the browse directory - has been moved to web."
+    },
+    {
+      "path": "browse/browse-new.cgi",
+      "born": 1142998387,
+      "died": 1143043739,
+      "sha": "20c9aafecfb762d8b258c410ba6c915684a8fb5b",
+      "author": "John Resig",
+      "subject": "Nuked the browse directory - has been moved to web."
+    },
+    {
+      "path": "browse/browse.cgi",
+      "born": 1142998387,
+      "died": 1143043739,
+      "sha": "20c9aafecfb762d8b258c410ba6c915684a8fb5b",
+      "author": "John Resig",
+      "subject": "Nuked the browse directory - has been moved to web."
+    },
+    {
+      "path": "browse/copyright.txt",
+      "born": 1142998387,
+      "died": 1143043739,
+      "sha": "20c9aafecfb762d8b258c410ba6c915684a8fb5b",
+      "author": "John Resig",
+      "subject": "Nuked the browse directory - has been moved to web."
+    },
+    {
+      "path": "docs/data/jquery-docs-json.js",
+      "born": 1155438331,
+      "died": 1155482915,
+      "sha": "eb1c972323188e062b3e444b5b5c5a4d5d16c8cc",
+      "author": "John Resig",
+      "subject": "Built files accidentally included."
+    },
+    {
+      "path": "docs/data/jquery-docs-jsonp.js",
+      "born": 1155438331,
+      "died": 1155482915,
+      "sha": "eb1c972323188e062b3e444b5b5c5a4d5d16c8cc",
+      "author": "John Resig",
+      "subject": "Built files accidentally included."
+    },
+    {
+      "path": "docs/data/jquery-docs-xml.xml",
+      "born": 1155438331,
+      "died": 1155482915,
+      "sha": "eb1c972323188e062b3e444b5b5c5a4d5d16c8cc",
+      "author": "John Resig",
+      "subject": "Built files accidentally included."
+    },
+    {
+      "path": "docs/index.xml",
+      "born": 1155438331,
+      "died": 1155482915,
+      "sha": "eb1c972323188e062b3e444b5b5c5a4d5d16c8cc",
+      "author": "John Resig",
+      "subject": "Built files accidentally included."
+    },
+    {
+      "path": "docs/build.sh",
+      "born": 1155438331,
+      "died": 1155481955,
+      "sha": "991390e2422d558cac2cfa5508fe3e921ac38e42",
+      "author": "John Resig",
+      "subject": "Added the inital build directory."
+    },
+    {
+      "path": "src/topic.js",
+      "born": 1315841861,
+      "died": 1315872679,
+      "sha": "25205d3f90f1bda06e7ca95c2aa8c43e535badb4",
+      "author": "timmywil",
+      "subject": "Removing topic.js as it will be a plugin"
+    },
+    {
+      "path": "test/unit/topic.js",
+      "born": 1315841861,
+      "died": 1315872679,
+      "sha": "25205d3f90f1bda06e7ca95c2aa8c43e535badb4",
+      "author": "timmywil",
+      "subject": "Removing topic.js as it will be a plugin"
+    },
+    {
+      "path": "plugins/center/center.js",
+      "born": 1155480662,
+      "died": 1155490241,
+      "sha": "c3a32e296492525c95598e4bb3a7d8e755982f88",
+      "author": "John Resig",
+      "subject": "Moved the plugins down a level."
+    },
+    {
+      "path": "plugins/compat/compat.js",
+      "born": 1155480734,
+      "died": 1155490241,
+      "sha": "c3a32e296492525c95598e4bb3a7d8e755982f88",
+      "author": "John Resig",
+      "subject": "Moved the plugins down a level."
+    },
+    {
+      "path": "test/index.built.html",
+      "born": 1304369799,
+      "died": 1304373235,
+      "sha": "ea24cd106b86dae2411e5b87c367f6ff5163aee8",
+      "author": "timmywil",
+      "subject": "Avoid changing html in two places; add minified jQuery as an option to the main test page"
+    },
+    {
+      "path": "npm-debug.log",
+      "born": 1455387286,
+      "died": 1455388631,
+      "sha": "ff96024cf087a1cc36e784372485203dae687d5e",
+      "author": "Oleg Gaidarenko",
+      "subject": "Build: remove npm-debug file"
+    },
+    {
+      "path": "test/unit/clone.html",
+      "born": 1344862015,
+      "died": 1344862541,
+      "sha": "71b299249f8b1f6c0a09b998d70b848d3f93266e",
+      "author": "Elijah Manor",
+      "subject": "Remove test file that I didn't mean to get into the previous commit"
+    },
+    {
+      "path": "test/unit/clone.js",
+      "born": 1344862015,
+      "died": 1344862541,
+      "sha": "71b299249f8b1f6c0a09b998d70b848d3f93266e",
+      "author": "Elijah Manor",
+      "subject": "Remove test file that I didn't mean to get into the previous commit"
+    },
+    {
+      "path": "dist-module/jquery.factory.module.js",
+      "born": 1794941969,
+      "died": 1794942042,
+      "sha": "effd615f0009e927dfd1f41d04fb6073478076d4",
+      "author": "Timmy Willison",
+      "subject": "Release: remove dist files from main branch"
+    },
+    {
+      "path": "dist-module/jquery.factory.slim.module.js",
+      "born": 1794941969,
+      "died": 1794942042,
+      "sha": "effd615f0009e927dfd1f41d04fb6073478076d4",
+      "author": "Timmy Willison",
+      "subject": "Release: remove dist files from main branch"
+    },
+    {
+      "path": "dist-module/jquery.module.js",
+      "born": 1794941969,
+      "died": 1794942042,
+      "sha": "effd615f0009e927dfd1f41d04fb6073478076d4",
+      "author": "Timmy Willison",
+      "subject": "Release: remove dist files from main branch"
+    },
+    {
+      "path": "dist-module/jquery.slim.module.js",
+      "born": 1794941969,
+      "died": 1794942042,
+      "sha": "effd615f0009e927dfd1f41d04fb6073478076d4",
+      "author": "Timmy Willison",
+      "subject": "Release: remove dist files from main branch"
+    },
+    {
+      "path": "test.txt",
+      "born": 1149966248,
+      "died": 1149966314,
+      "sha": "b788be7cb9741b1a287ddd785a74bab267dc959b",
+      "author": "Michael Geary",
+      "subject": "Removing test file from previous commit"
+    },
+    {
+      "path": "src/xhr.js",
+      "born": null,
+      "died": 1293299677,
+      "sha": "981d1e08eb00f4b5c29ad1f3977a45e30c93ad70",
+      "author": "jaubourg",
+      "subject": "Removed re-usability from jXHR object (no more open, send & onreadystatechange support). Streamlined the implementation and put it back into ajax.js (removed xhr.js in the process). Went back to a more simple & direct approach to options handling (keeping much room to further minification-related optimizations). Code is cleaner, smaller & faster. Removed & edited unit tests accordingly. All build files have had xhr.js removed."
+    }
+  ],
+  "extinctions": [
+    {
+      "sha": "effd615f0009e927dfd1f41d04fb6073478076d4",
+      "time": 1794942042,
+      "year": 2026,
+      "author": "Timmy Willison",
+      "subject": "Release: remove dist files from main branch",
+      "deletions": 66685,
+      "files": 17
+    },
+    {
+      "sha": "9d06c6dd6f84bb0ae49e7c7445282ebb93b7b226",
+      "time": 1754932601,
+      "year": 2025,
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Release: remove dist files from main branch",
+      "deletions": 66403,
+      "files": 17
+    },
+    {
+      "sha": "be048a027d0581746f71df7c8eb3ce1d9bd10a40",
+      "time": 1721224525,
+      "year": 2024,
+      "author": "Timmy Willison",
+      "subject": "Release: remove dist files from main branch",
+      "deletions": 66355,
+      "files": 18
+    }
+  ]
+}

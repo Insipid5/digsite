@@ -309,6 +309,8 @@ export function renderSVG(data, opts = {}) {
   push(`<g class="${animate ? 'ds-in' : ''}"><path d="M${fx} ${fy}v-54" stroke="${th.ink}" stroke-width="2.5"/><path d="M${fx} ${fy - 54}l38 9-38 9z" fill="${th.danger}"/><text x="${fx - 8}" y="${fy - 62}" font-size="12" text-anchor="end" fill="${th.ink}" opacity=".8">HEAD · ${esc(data.head.sha.slice(0, 7))}</text></g>`);
 
   // ---------- strata ----------
+  // the open pit the layers settle into (visible only while they animate in)
+  push(`<rect x="${X0 - 2}" y="${top - 10}" width="${X1 - X0 + 4}" height="${HS + 20}" fill="${mix(th.sky[0], th.rock[0], 0.35)}"/>`);
   const nLayers = n;
   const shades = bands.map((b, i) => {
     const depth = nLayers > 1 ? i / (nLayers - 1) : 0;
