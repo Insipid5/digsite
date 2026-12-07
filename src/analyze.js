@@ -3,22 +3,31 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { git, pool } from './git.js';
 
-// Files that are not "rock": generated, vendored, lockfiles, minified bundles.
-const SKIP_DIR = /(^|\/)(node_modules|vendor|vendors|third_party|third-party|bower_components|dist|build|out|coverage|\.yarn|\.pnp|Pods|Carthage)\//;
-const SKIP_FILE = /(^|\/)(digsite\.json|digsite\.html|package-lock\.json|npm-shrinkwrap\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|Cargo\.lock|poetry\.lock|Pipfile\.lock|uv\.lock|Gemfile\.lock|composer\.lock|go\.sum|flake\.lock|mix\.lock|pubspec\.lock|Podfile\.lock|packages\.lock\.json)$/;
-const SKIP_EXT = /\.(min\.js|min\.css|map|svg|snap|lock|pb\.go|pb\.cc|pb\.h|ipynb|csv|tsv|json\.gz)$/i;
+// Files that are not "rock": generated, vendored, translations, lockfiles, minified bundles.
+const VENDOR_DIRS = ['node_modules', 'vendor', 'vendors', 'third_party', 'third-party', 'bower_components', 'dist', 'build', 'out', 'coverage', '.yarn', '.pnp', 'Pods', 'Carthage'];
+// Translation catalogs are machine-synced text that would swamp the real code (git/git: a third of all lines).
+const LOCALE_DIRS = ['po', 'locale', 'locales', 'translations', 'l10n'];
+const LOCK_FILES = ['package-lock.json', 'npm-shrinkwrap.json', 'yarn.lock', 'pnpm-lock.yaml', 'bun.lock', 'bun.lockb', 'Cargo.lock', 'poetry.lock', 'Pipfile.lock', 'uv.lock', 'Gemfile.lock', 'composer.lock', 'go.sum', 'flake.lock', 'mix.lock', 'pubspec.lock', 'Podfile.lock', 'packages.lock.json', 'digsite.json', 'digsite.html'];
+const SKIP_EXTS = ['min.js', 'min.css', 'map', 'svg', 'snap', 'lock', 'pb.go', 'pb.cc', 'pb.h', 'ipynb', 'csv', 'tsv', 'json.gz', 'po', 'pot', 'mo', 'xlf', 'xliff'];
 
-// The same exclusions as pathspecs, so "mass extinction" ignores build output and lockfiles too.
-export const VENDOR_PATHSPEC = ['node_modules', 'vendor', 'vendors', 'third_party', 'third-party', 'bower_components', 'dist', 'build', 'out', 'coverage', '.yarn', '.pnp', 'Pods', 'Carthage'].map(
-  (d) => `:(glob,exclude)**/${d}/**`
-);
-export const GENERATED_PATHSPEC = ['**/package-lock.json', '**/npm-shrinkwrap.json', '**/yarn.lock', '**/pnpm-lock.yaml', '**/Cargo.lock', '**/poetry.lock', '**/Gemfile.lock', '**/composer.lock', '**/go.sum', '**/*.min.js', '**/*.min.css', '**/*.map', '**/*.svg', '**/*.snap', '**/digsite.json', '**/digsite.html'].map(
-  (g) => `:(glob,exclude)${g}`
-);
+const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const SKIP_DIR = new RegExp(`(^|/)(${VENDOR_DIRS.map(reEsc).join('|')})/`, 'i');
+const SKIP_LOCALE = new RegExp(`(^|/)(${LOCALE_DIRS.map(reEsc).join('|')})/`, 'i');
+const SKIP_FILE = new RegExp(`(^|/)(${LOCK_FILES.map(reEsc).join('|')})$`, 'i');
+const SKIP_EXT = new RegExp(`\\.(${SKIP_EXTS.map(reEsc).join('|')})$`, 'i');
+
+// The same exclusions as pathspecs, so "mass extinction" ignores the same files the layers ignore.
+export const VENDOR_PATHSPEC = VENDOR_DIRS.map((d) => `:(glob,icase,exclude)**/${d}/**`);
+export const GENERATED_PATHSPEC = [
+  ...LOCALE_DIRS.map((d) => `**/${d}/**`),
+  ...LOCK_FILES.map((f) => `**/${f}`),
+  ...SKIP_EXTS.map((e) => `**/*.${e}`),
+].map((g) => `:(glob,icase,exclude)${g}`);
 
 export function isRock(file, { includeVendor = false } = {}) {
   if (SKIP_FILE.test(file)) return false;
   if (SKIP_EXT.test(file)) return false;
+  if (SKIP_LOCALE.test(file)) return false;
   if (!includeVendor && SKIP_DIR.test(file)) return false;
   return true;
 }
@@ -60,7 +69,7 @@ export function parseIncrementalBlame(text, commits = new Map()) {
  * With -z every field is NUL separated, so paths with quotes, tabs or newlines survive.
  * Tracks file births and deaths; returns fossils (files that died and are not alive at HEAD).
  */
-export function parseLifeLog(text, aliveAtHead = new Set()) {
+export function parseLifeLog(text, aliveAtHead = new Set(), fix = (sha, t) => t) {
   const born = new Map();
   const fossils = [];
   const tok = text.split('\0');
@@ -70,7 +79,7 @@ export function parseLifeLog(text, aliveAtHead = new Set()) {
     if (!t) continue;
     const h = /^([0-9a-f]{40}|[0-9a-f]{64})\t(\d+)\t([^\t]*)\t?([\s\S]*)$/.exec(t);
     if (h) {
-      cur = { sha: h[1], time: Number(h[2]), author: h[3], subject: h[4] };
+      cur = { sha: h[1], time: fix(h[1], Number(h[2])), author: h[3], subject: h[4] };
       continue;
     }
     const st = /^\n?([ACDMRTUXB])(\d*)$/.exec(t);
@@ -125,6 +134,58 @@ export function parseShortstatLog(text) {
 
 export const yearOf = (t) => new Date(t * 1000).getUTCFullYear();
 
+const DAY = 86400;
+const YEAR = 365 * DAY;
+const EPOCH_FLOOR = Date.UTC(1971, 0, 1) / 1000;
+
+function fixTimes(fix, list) {
+  for (const x of list) x.time = fix(x.sha, x.time);
+  return list;
+}
+
+/**
+ * Build a clock corrector from `git log --format='%H %at %ct'`.
+ * A commit keeps its author date unless it is before 1971, more than a year older than the
+ * oldest real committer date, after its own committer date, or in the future; then the
+ * committer date is used (itself capped at today).
+ */
+export function makeClock(text, now = Math.floor(Date.now() / 1000)) {
+  const rows = [];
+  let minC = Infinity;
+  for (const line of text.split('\n')) {
+    const [sha, at, ct] = line.split(' ');
+    if (!sha || !ct) continue;
+    const a = Number(at);
+    const c = Number(ct);
+    rows.push([sha, a, c]);
+    if (c >= EPOCH_FLOOR && c <= now + DAY && c < minC) minC = c;
+  }
+  if (!Number.isFinite(minC)) minC = now;
+  const cap = now + DAY;
+  const committer = new Map();
+  const fixed = new Map();
+  const correct = (a, c) => {
+    let cc = c;
+    if (!(cc >= EPOCH_FLOOR)) cc = minC;
+    if (cc > cap) cc = cap;
+    if (!(a >= EPOCH_FLOOR) || a < minC - YEAR || a > cc + DAY || a > cap) return cc;
+    return a;
+  };
+  let earliest = Infinity;
+  for (const [sha, a, c] of rows) {
+    committer.set(sha, c);
+    const t = correct(a, c);
+    fixed.set(sha, t);
+    if (t < earliest) earliest = t;
+  }
+  const fix = (sha, t) => {
+    if (fixed.has(sha)) return fixed.get(sha);
+    return correct(t, committer.has(sha) ? committer.get(sha) : t);
+  };
+  fix.earliest = Number.isFinite(earliest) ? earliest : now;
+  return fix;
+}
+
 /** Deterministic sample of n items (stable across runs for the same list). */
 export function sampleStable(items, n) {
   if (items.length <= n) return items.slice();
@@ -155,9 +216,10 @@ export async function analyze(dir, opts = {}) {
   const headSha = (await git(dir, ['rev-parse', rev])).trim();
   const headTime = Number((await git(dir, ['log', '-1', '--format=%ct', headSha])).trim());
   // Broken clocks happen (1970 or far-future author dates): keep every year inside a sane window.
-  const MAX_YEAR = yearOf(Math.max(headTime, 0)) ;
-  const MIN_YEAR = 1990;
-  const clampYear = (y) => Math.min(MAX_YEAR, Math.max(MIN_YEAR, y));
+  // Broken clocks happen (1970, 1995 on a 2020 project, 2099). Every commit gets one corrected
+  // time: its author date, unless that date is impossible next to the committer dates.
+  const fix = makeClock(await git(dir, ['log', '--format=%H %at %ct', headSha]));
+  const headYear = yearOf(fix(headSha, headTime));
 
   // Text files only: git grep -I lists files containing a match that are not binary.
   let textFiles;
@@ -221,7 +283,11 @@ export async function analyze(dir, opts = {}) {
       const { chunks } = parseIncrementalBlame(text, commits);
       for (const ch of chunks) {
         const c = commits.get(ch.sha);
-        const y = clampYear(yearOf(c.time));
+        if (!c.fixed) {
+          c.time = fix(ch.sha, c.time);
+          c.fixed = true;
+        }
+        const y = yearOf(c.time);
         let b = perYear.get(y);
         if (!b) perYear.set(y, (b = { lines: 0, authors: new Map(), files: new Map() }));
         b.lines += ch.lines;
@@ -256,26 +322,28 @@ export async function analyze(dir, opts = {}) {
   onProgress('history', 0, 2);
   const fmt = '--format=%x00%H%x09%at%x09%an%x09%s';
   const lifeLog = await git(dir, ['log', '--reverse', '-M', '--name-status', '-z', '--diff-filter=ACDR', fmt, headSha]);
-  const fossils = parseLifeLog(lifeLog, aliveAtHead);
+  const fossils = parseLifeLog(lifeLog, aliveAtHead, fix);
   onProgress('history', 1, 2);
-  const stat = parseShortstatLog(await git(dir, ['log', '--no-merges', '--full-history', '--shortstat', fmt, headSha, '--', '.', ...(includeVendor ? [] : VENDOR_PATHSPEC), ...GENERATED_PATHSPEC]));
+  const stat = fixTimes(fix, parseShortstatLog(await git(dir, ['log', '--no-merges', '--full-history', '--shortstat', fmt, headSha, '--', '.', ...(includeVendor ? [] : VENDOR_PATHSPEC), ...GENERATED_PATHSPEC])));
   onProgress('history', 2, 2);
 
   const totalCommits = Number((await git(dir, ['rev-list', '--count', headSha])).trim());
   const rootLine = (await git(dir, ['log', '--max-parents=0', '--format=%H%x09%at%x09%an%x09%s', headSha])).trim().split('\n');
   const roots = rootLine.filter(Boolean).map((l) => {
     const [sha, at, author, ...s] = l.split('\t');
-    return { sha, time: Number(at), author, subject: s.join('\t') };
+    return { sha, time: fix(sha, Number(at)), author, subject: s.join('\t') };
   });
   roots.sort((a, b) => a.time - b.time);
   const bedrock = roots[0] || { sha: headSha, time: headTime, author: '', subject: '' };
 
   const authors = new Set(stat.map((s) => s.author));
   // Use earliest commit time we know (root or any commit) for the first layer.
-  let firstTime = headTime;
-  for (const t of [bedrock.time, ...stat.map((x) => x.time)]) if (t > 0 && yearOf(t) > MIN_YEAR && t < firstTime) firstTime = t;
-  const firstYear = yearOf(firstTime);
-  const lastYear = MAX_YEAR;
+  let firstYear = yearOf(fix.earliest);
+  let lastYear = headYear;
+  for (const y of perYear.keys()) {
+    if (y < firstYear) firstYear = y;
+    if (y > lastYear) lastYear = y;
+  }
   // Lines whose author clock predates the first real commit join the first layer.
   for (const [y, b] of [...perYear.entries()]) {
     if (y >= firstYear) continue;
@@ -290,7 +358,7 @@ export async function analyze(dir, opts = {}) {
   const commitsPerYear = new Map();
   const deletionsPerYear = new Map();
   for (const s of stat) {
-    const y = clampYear(yearOf(s.time));
+    const y = yearOf(s.time);
     commitsPerYear.set(y, (commitsPerYear.get(y) || 0) + 1);
     deletionsPerYear.set(y, (deletionsPerYear.get(y) || 0) + s.deletions);
   }

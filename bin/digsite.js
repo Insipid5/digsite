@@ -5,7 +5,7 @@ import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { analyze, yearOf } from '../src/analyze.js';
-import { renderSVG, THEMES, mix, compact, fmtInt, fmtDate, hashString } from '../src/render.js';
+import { renderSVG, THEMES, mix, compact, fmtInt, fmtDate, hashString, normalizeData } from '../src/render.js';
 import { renderHTML } from '../src/html.js';
 import { git } from '../src/git.js';
 
@@ -115,8 +115,10 @@ const isTTY = process.stderr.isTTY;
 function dur(sec) {
   return sec < 60 ? `${sec.toFixed(1)}s` : `${Math.floor(sec / 60)}m ${String(Math.round(sec % 60)).padStart(2, '0')}s`;
 }
+// Commit subjects and paths can contain escape bytes; never send them to the terminal raw.
+const clean = (s) => String(s ?? '').replace(/[\u0000-\u001f\u007f-\u009f]/g, ' ');
 function clip(s, n) {
-  s = String(s);
+  s = clean(s);
   return s.length > n ? s.slice(0, n - 1) + '…' : s;
 }
 export function pctText(f) {
@@ -161,7 +163,7 @@ export function terminalSection(data, width = 48) {
     const pct = l.lines ? (p < 1 ? ' <1%' : `${p.toFixed(0).padStart(3)}%`) : '    ';
     rows.push(`  ${bold(String(l.year))}  ${bar}${' '.repeat(Math.max(0, width - w))}${pct}  ${dim(l.lines ? compact(l.lines) + (l.lines === 1 ? ' line' : ' lines') : 'no survivors')}`);
   });
-  rows.push(`  ${bg('#2a2221', ' bedrock ')} ${dim(`initial commit ${data.bedrock.sha.slice(0, 7)} · ${fmtDate(data.bedrock.time)} · ${data.bedrock.author}`)}`);
+  rows.push(`  ${bg('#2a2221', ' bedrock ')} ${dim(`initial commit ${data.bedrock.sha.slice(0, 7)} · ${fmtDate(data.bedrock.time)} · ${clean(data.bedrock.author)}`)}`);
   return rows.join('\n');
 }
 
@@ -190,6 +192,7 @@ export async function main(argv = process.argv.slice(2)) {
     try {
       data = JSON.parse(fs.readFileSync(o.fromJson, 'utf8'));
       if (!data || data.version !== 1 || !Array.isArray(data.layers)) throw new Error('not a digsite.json file');
+      data = normalizeData(data);
     } catch (e) {
       console.error(`digsite: cannot read ${o.fromJson}: ${e.message}`);
       return 1;
@@ -284,12 +287,12 @@ function writeOutputs(data, o, t0, log) {
   if (!o.quiet) {
     const out = [];
     out.push('');
-    out.push(`  ${bold('⛏  digsite')} ${dim('·')} ${bold(data.repo)}`);
+    out.push(`  ${bold('⛏  digsite')} ${dim('·')} ${bold(clean(data.repo))}`);
     out.push('');
     out.push(terminalSection(data));
     out.push('');
     if (data.oldest) {
-      out.push(`  ${fg('#ffb238', '①')} oldest living line   ${data.oldest.file}:${data.oldest.line} ${dim(`(${fmtDate(data.oldest.time)}, ${data.oldest.author})`)}`);
+      out.push(`  ${fg('#ffb238', '①')} oldest living line   ${clean(data.oldest.file)}:${data.oldest.line} ${dim(`(${fmtDate(data.oldest.time)}, ${clean(data.oldest.author)})`)}`);
       if (data.oldest.text) out.push(`                         ${fg('#ffb238', clip(data.oldest.text, 60))}`);
     }
     if (data.extinctions[0]) {

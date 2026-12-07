@@ -169,3 +169,44 @@ test('a commit with a broken clock does not stretch the core sample', async () =
   assert.equal(data.totals.lines, 6);
   assert.equal(data.layers[0].lines, 5); // the 1970 lines join the first real layer
 });
+
+test('makeClock keeps honest old history and corrects impossible dates', async () => {
+  const { makeClock } = await import('../src/analyze.js');
+  const T = (y, m = 0) => Date.UTC(y, m, 1) / 1000;
+  const now = T(2026, 11);
+  const log = [
+    `a ${T(1985)} ${T(1985)}`, // an honest old project
+    `b ${T(1990)} ${T(1990)}`,
+    `c ${T(1995)} ${T(2020)}`, // older author date than its commit, but inside the project era: kept
+    `d ${0} ${T(2021)}`, // epoch zero
+    `e ${T(2099)} ${T(2099)}`, // future
+    `f ${T(2022)} ${T(2021)}`, // author after committer
+  ].join('\n');
+  const fix = makeClock(log, now);
+  const y = (sha) => new Date(fix(sha, 0) * 1000).getUTCFullYear();
+  assert.equal(y('a'), 1985);
+  assert.equal(y('b'), 1990);
+  assert.equal(y('c'), 1995);
+  assert.equal(y('d'), 2021);
+  assert.equal(y('e'), 2026);
+  assert.equal(y('f'), 2021);
+  assert.equal(new Date(fix.earliest * 1000).getUTCFullYear(), 1985);
+  // a stray 1995 author date in a project whose first commit is 2020 is corrected
+  const fix2 = makeClock([`x ${T(2020)} ${T(2020)}`, `y ${T(1995)} ${T(2021)}`].join('\n'), now);
+  assert.equal(new Date(fix2('y', 0) * 1000).getUTCFullYear(), 2021);
+  assert.equal(new Date(fix2.earliest * 1000).getUTCFullYear(), 2020);
+});
+
+test('analyze keeps a layer for every honest year of a very old project', async () => {
+  const dir = makeRepo([
+    { date: '1988-03-01T00:00:00Z', files: { 'a.c': lines('a', 2) } },
+    { date: '1990-03-01T00:00:00Z', files: { 'b.c': lines('b', 2) } },
+    { date: '1992-03-01T00:00:00Z', files: { 'c.c': lines('c', 2) } },
+  ]);
+  const data = await analyze(dir);
+  const by = Object.fromEntries(data.layers.map((l) => [l.year, l.lines]));
+  assert.equal(by[1988], 2);
+  assert.equal(by[1990], 2);
+  assert.equal(by[1992], 2);
+  assert.equal(data.bedrock.year, 1988);
+});
