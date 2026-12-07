@@ -2,9 +2,11 @@
   <img src="assets/banner.png" alt="digsite: every git repo is a dig site" width="100%">
 </p>
 
+<h1 align="center">digsite: git history visualization as rock layers</h1>
+
 <p align="center">
   <b>Turn any git repository into a geological cross-section.</b><br>
-  One rock layer per year of code that is still alive. Deleted files become fossils.<br>
+  One rock layer per year of code that is still alive, so you see your code's age at a glance. Deleted files become fossils.<br>
   The oldest living line is preserved in amber.
 </p>
 
