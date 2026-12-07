@@ -1,0 +1,18 @@
+{
+  "name": "digsite",
+  "version": "0.1.0",
+  "description": "Every git repo is a dig site. Turn any repository's history into a geological cross-section: one rock layer per year, deleted files as fossils, the oldest living line in amber.",
+  "type": "module",
+  "bin": { "digsite": "bin/digsite.js" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["git", "visualization", "git-blame", "history", "svg", "readme", "code-archaeology", "fun", "cli"],
+  "license": "MIT",
+  "author": "Insipid5",
+  "repository": { "type": "git", "url": "git+https://github.com/Insipid5/digsite.git" },
+  "homepage": "https://github.com/Insipid5/digsite#readme",
+  "bugs": "https://github.com/Insipid5/digsite/issues"
+}

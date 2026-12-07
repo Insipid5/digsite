@@ -1,0 +1,6 @@
+node_modules/
+/digsite.html
+/digsite.json
+/digsite.svg
+.forge/tmp/
+*.log

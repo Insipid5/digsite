@@ -1,0 +1,24 @@
+# Copy to .github/workflows/digsite.yml in your repository.
+# Then add this to your README:  ![dig site](./.github/digsite.svg)
+name: digsite
+on:
+  schedule:
+    - cron: '0 6 * * 1' # every Monday
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  dig:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # digsite needs the whole history
+      - uses: Insipid5/digsite@v0
+      - name: Commit the new poster
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/digsite.svg .github/digsite.json
+          git diff --cached --quiet || git commit -m "Update dig site"
+          git push

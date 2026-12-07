@@ -1,0 +1,40 @@
+name: 'digsite'
+description: 'Draw your repository as a geological cross-section (one rock layer per year) and keep the SVG in your README up to date.'
+author: 'Insipid5'
+branding:
+  icon: 'layers'
+  color: 'orange'
+inputs:
+  output:
+    description: 'Folder to write digsite.svg (and digsite.json) into, relative to the repository root'
+    default: '.github'
+  theme:
+    description: 'earth or night'
+    default: 'earth'
+  max-files:
+    description: 'Blame at most this many files (sampled evenly)'
+    default: '4000'
+  name:
+    description: 'Title on the poster (default: owner/repo)'
+    default: ''
+runs:
+  using: 'composite'
+  steps:
+    - name: Check history depth
+      shell: bash
+      run: |
+        if [ "$(git rev-parse --is-shallow-repository)" = "true" ]; then
+          echo "::error::digsite needs the full git history. Use actions/checkout with fetch-depth: 0"
+          exit 1
+        fi
+    - name: Dig
+      shell: bash
+      env:
+        DS_OUT: ${{ inputs.output }}
+        DS_THEME: ${{ inputs.theme }}
+        DS_MAX: ${{ inputs.max-files }}
+        DS_NAME: ${{ inputs.name || github.repository }}
+      run: |
+        node "$GITHUB_ACTION_PATH/bin/digsite.js" . --out "$RUNNER_TEMP/digsite" --theme "$DS_THEME" --max-files "$DS_MAX" --name "$DS_NAME"
+        mkdir -p "$DS_OUT"
+        cp "$RUNNER_TEMP/digsite/digsite.svg" "$RUNNER_TEMP/digsite/digsite.json" "$DS_OUT/"
