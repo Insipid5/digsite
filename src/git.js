@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 /** Run git and resolve with stdout (string). Rejects on non-zero exit. */
 export function git(cwd, args, { maxBuffer = 1024 * 1024 * 1024 } = {}) {
   return new Promise((resolve, reject) => {
-    const child = spawn('git', ['-c', 'core.quotepath=false', ...args], {
+    const child = spawn('git', ['-c', 'core.quotepath=false', '-c', 'protocol.ext.allow=never', ...args], {
       cwd,
       stdio: ['ignore', 'pipe', 'pipe'],
       env: { ...process.env, GIT_TERMINAL_PROMPT: '0', LC_ALL: 'C' },

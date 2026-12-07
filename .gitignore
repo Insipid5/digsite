@@ -4,3 +4,5 @@ node_modules/
 /digsite.svg
 .forge/tmp/
 *.log
+
+.forge/

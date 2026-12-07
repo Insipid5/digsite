@@ -6,8 +6,11 @@ branding:
   color: 'orange'
 inputs:
   output:
-    description: 'Folder to write digsite.svg (and digsite.json) into, relative to the repository root'
+    description: 'Folder to write digsite.svg into, relative to the repository root'
     default: '.github'
+  json:
+    description: 'Also write digsite.json next to the SVG (true/false)'
+    default: 'false'
   theme:
     description: 'earth or night'
     default: 'earth'
@@ -34,7 +37,12 @@ runs:
         DS_THEME: ${{ inputs.theme }}
         DS_MAX: ${{ inputs.max-files }}
         DS_NAME: ${{ inputs.name || github.repository }}
+        DS_JSON: ${{ inputs.json }}
       run: |
-        node "$GITHUB_ACTION_PATH/bin/digsite.js" . --out "$RUNNER_TEMP/digsite" --theme "$DS_THEME" --max-files "$DS_MAX" --name "$DS_NAME"
         mkdir -p "$DS_OUT"
-        cp "$RUNNER_TEMP/digsite/digsite.svg" "$RUNNER_TEMP/digsite/digsite.json" "$DS_OUT/"
+        # Dig at the last commit that changed something other than digsite's own output, so the
+        # bot's "Update dig site" commit does not change the next poster (no weekly commit loop).
+        REV="$(git log -1 --format=%H -- . ":(exclude)$DS_OUT/digsite.svg" ":(exclude)$DS_OUT/digsite.json")"
+        node "$GITHUB_ACTION_PATH/bin/digsite.js" . --rev "${REV:-HEAD}" --out "$RUNNER_TEMP/digsite" --theme "$DS_THEME" --max-files "$DS_MAX" --name "$DS_NAME"
+        cp "$RUNNER_TEMP/digsite/digsite.svg" "$DS_OUT/"
+        if [ "$DS_JSON" = "true" ]; then cp "$RUNNER_TEMP/digsite/digsite.json" "$DS_OUT/"; fi

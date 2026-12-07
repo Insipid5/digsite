@@ -139,3 +139,30 @@ test('renderHTML cannot be broken out of by a hostile repo name', () => {
   assert.equal(scripts.length, 1);
   assert.ok(!html.includes('</script><script>alert'));
 });
+
+test('a thin layer under 1% that still gets a label keeps the SVG well-formed', () => {
+  const t = (y) => Date.UTC(y, 5, 1) / 1000;
+  // 21 layers like jQuery: one with 0.95% of the lines is thick enough to get a label
+  const layers = Array.from({ length: 21 }, (_, i) => ({ year: 2000 + i, lines: i === 0 ? 95 : 9905 / 20, commits: 1, deletions: 0, topAuthors: [], topFiles: [] }));
+  const d = fakeData({ layers, totals: { lines: 10000, commits: 2, authors: 1, fossils: 0, years: 21 }, bedrock: { sha: 'a'.repeat(40), time: t(2000), author: 'A', subject: 's', year: 2000 } });
+  const svg = renderSVG(d);
+  assert.ok(svg.includes('&lt;1%'), 'the <1% label is escaped');
+  assert.ok(!/>\s*<[^a-zA-Z/!?]/.test(svg), 'no raw < inside text');
+  assertWellFormed(svg);
+});
+
+test('hand-edited JSON cannot inject markup through numeric fields', () => {
+  const evil = '2019</text><script>alert(1)</script>';
+  const d = fakeData();
+  d.layers[0].year = evil;
+  d.totals.years = evil;
+  d.bedrock.year = evil;
+  d.theseus = '<img src=x onerror=alert(1)>';
+  const svg = renderSVG(d);
+  const html = renderHTML(d, svg);
+  for (const out of [svg, html]) {
+    assert.ok(!out.includes('<script>alert'), 'no injected script');
+    assert.ok(!out.includes('onerror=alert'), 'no injected handler');
+  }
+  assertWellFormed(svg);
+});

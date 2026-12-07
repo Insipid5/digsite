@@ -26,6 +26,7 @@ Options
   --include-vendor        also dig vendored/build folders (node_modules, vendor, dist ...)
   --no-animate            static SVG (no deposition animation)
   --open                  open the HTML in your browser when done
+  --rev <commit>          dig at this commit instead of HEAD
   --json                  print the analysis as JSON to stdout and write nothing
   --from-json <file>      re-render a saved digsite.json (no git work)
   -q, --quiet             no progress output
@@ -56,6 +57,7 @@ export function parseArgs(argv) {
     else if (a === '--open') o.open = true;
     else if (a === '--json') o.json = true;
     else if (a === '--from-json') o.fromJson = val();
+    else if (a === '--rev') o.rev = val();
     else if (a === '-q' || a === '--quiet') o.quiet = true;
     else if (a.startsWith('-')) throw new Error(`unknown option ${a}`);
     else rest.push(a);
@@ -89,14 +91,22 @@ async function fetchRemote(url, log) {
   const dir = path.join(cache, nameFromUrl(url).replace(/[^A-Za-z0-9_.-]+/g, '__') + '-' + (hashString(url) % 1e6) + '.git');
   if (fs.existsSync(path.join(dir, 'HEAD'))) {
     log(`updating cached clone of ${url}`);
-    await git(dir, ['fetch', '--quiet', '--force', 'origin', '+HEAD:refs/heads/digsite-head']).catch(() => {});
+    await git(dir, ['fetch', '--quiet', '--force', '--no-tags', 'origin', '+HEAD:refs/heads/digsite-head']).catch(() => {
+      log(`could not update the cached clone, digging the copy in ${dir} (delete it to start fresh)`);
+    });
     try {
       await git(dir, ['rev-parse', '--verify', 'refs/heads/digsite-head']);
       await git(dir, ['symbolic-ref', 'HEAD', 'refs/heads/digsite-head']);
     } catch {}
   } else {
     log(`cloning ${url} (full history, this can take a minute)`);
-    await git(cache, ['clone', '--quiet', '--bare', '--single-branch', url, dir]);
+    try {
+      await git(cache, ['clone', '--quiet', '--bare', '--single-branch', '--no-tags', '--', url, dir]);
+    } catch (e) {
+      fs.rmSync(dir, { recursive: true, force: true });
+      const why = /not found|does not exist/i.test(e.message) ? 'repository not found (or private)' : /Could not resolve|unable to access/i.test(e.message) ? 'network error' : 'git clone failed';
+      throw new Error(`could not clone ${url}: ${why}`);
+    }
   }
   return dir;
 }
@@ -149,7 +159,7 @@ export function terminalSection(data, width = 48) {
     const bar = w ? bg(c, ' '.repeat(w)) : dim('┄'.repeat(6));
     const p = (l.lines / total) * 100;
     const pct = l.lines ? (p < 1 ? ' <1%' : `${p.toFixed(0).padStart(3)}%`) : '    ';
-    rows.push(`  ${bold(String(l.year))}  ${bar}${' '.repeat(Math.max(0, width - w))}${pct}  ${dim(l.lines ? compact(l.lines) + ' lines' : 'no survivors')}`);
+    rows.push(`  ${bold(String(l.year))}  ${bar}${' '.repeat(Math.max(0, width - w))}${pct}  ${dim(l.lines ? compact(l.lines) + (l.lines === 1 ? ' line' : ' lines') : 'no survivors')}`);
   });
   rows.push(`  ${bg('#2a2221', ' bedrock ')} ${dim(`initial commit ${data.bedrock.sha.slice(0, 7)} · ${fmtDate(data.bedrock.time)} · ${data.bedrock.author}`)}`);
   return rows.join('\n');
@@ -197,7 +207,13 @@ export async function main(argv = process.argv.slice(2)) {
       name = name || nameFromUrl(url);
     } else {
       if (!fs.existsSync(dir)) throw new Error(`no such folder: ${dir}`);
-      dir = (await git(dir, ['rev-parse', '--show-toplevel']).catch(() => git(dir, ['rev-parse', '--git-dir']))).trim();
+      dir = (
+        await git(dir, ['rev-parse', '--show-toplevel'])
+          .catch(() => git(dir, ['rev-parse', '--absolute-git-dir']))
+          .catch(() => {
+            throw new Error(`${o.repo} is not inside a git repository`);
+          })
+      ).trim();
       if (!name) {
         const remote = (await git(dir, ['config', '--get', 'remote.origin.url']).catch(() => '')).trim();
         name = remote ? nameFromUrl(remote) : path.basename(path.resolve(dir));
@@ -206,6 +222,15 @@ export async function main(argv = process.argv.slice(2)) {
     await git(dir, ['rev-parse', '--verify', 'HEAD']).catch(() => {
       throw new Error('this repository has no commits yet, nothing to dig');
     });
+    if (o.rev) {
+      await git(dir, ['rev-parse', '--verify', '--end-of-options', `${o.rev}^{commit}`]).catch(() => {
+        throw new Error(`unknown revision: ${o.rev}`);
+      });
+    }
+    const shallow = (await git(dir, ['rev-parse', '--is-shallow-repository']).catch(() => 'false')).trim();
+    if (shallow === 'true') {
+      throw new Error('this clone is shallow, so its history is cut off and the layers would be wrong. Run "git fetch --unshallow" first (in GitHub Actions: actions/checkout with fetch-depth: 0)');
+    }
   } catch (e) {
     console.error(`digsite: ${e.message.split('\n')[0]}`);
     return 1;
@@ -216,6 +241,7 @@ export async function main(argv = process.argv.slice(2)) {
   const data = await analyze(dir, {
     maxFiles: o.maxFiles,
     includeVendor: o.includeVendor,
+    rev: o.rev || 'HEAD',
     name,
     onProgress: (phase, done, total) => {
       if (o.quiet || !isTTY) return;
@@ -284,8 +310,8 @@ function writeOutputs(data, o, t0, log) {
 
 function openFile(f) {
   const abs = path.resolve(f);
-  const cmd = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'cmd' : 'xdg-open';
-  const args = process.platform === 'win32' ? ['/c', 'start', '""', abs] : [abs];
+  const cmd = process.platform === 'darwin' ? 'open' : process.platform === 'win32' ? 'explorer.exe' : 'xdg-open';
+  const args = [abs];
   try {
     spawn(cmd, args, { stdio: 'ignore', detached: true }).on('error', () => {}).unref();
   } catch {}

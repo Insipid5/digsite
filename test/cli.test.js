@@ -80,3 +80,30 @@ test('CLI fails cleanly on bad input', () => {
   assert.equal(r.status, 0);
   assert.match(r.stdout, /Usage/);
 });
+
+test('CLI refuses shallow clones instead of drawing wrong layers', () => {
+  const repo = sampleRepo();
+  const shallow = fs.mkdtempSync(path.join(os.tmpdir(), 'digsite-shallow-'));
+  execFileSync('git', ['clone', '-q', '--depth', '1', 'file://' + repo, shallow]);
+  const r = spawnSync(process.execPath, [BIN, shallow, '--json', '-q'], { encoding: 'utf8' });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /shallow/);
+});
+
+test('CLI --rev digs an older commit, and digsite output files are not counted as code', () => {
+  const repo = sampleRepo();
+  const first = execFileSync('git', ['rev-list', '--max-parents=0', 'HEAD'], { cwd: repo }).toString().trim();
+  let r = spawnSync(process.execPath, [BIN, repo, '--rev', first, '--json', '-q'], { encoding: 'utf8' });
+  assert.equal(r.status, 0, r.stderr);
+  assert.equal(JSON.parse(r.stdout).totals.lines, 18); // a.js 10 + README 3 + legacy.py 5
+  r = spawnSync(process.execPath, [BIN, repo, '--rev', 'nope', '--json', '-q'], { encoding: 'utf8' });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /unknown revision/);
+  // write outputs into the repo and commit them: the line count must not change
+  const out = path.join(repo, 'docs');
+  spawnSync(process.execPath, [BIN, repo, '--out', out, '-q']);
+  execFileSync('git', ['add', '-A'], { cwd: repo });
+  execFileSync('git', ['-c', 'user.name=T', '-c', 'user.email=t@e.x', 'commit', '-qm', 'add poster'], { cwd: repo });
+  r = spawnSync(process.execPath, [BIN, repo, '--json', '-q'], { encoding: 'utf8' });
+  assert.equal(JSON.parse(r.stdout).totals.lines, 45);
+});

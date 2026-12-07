@@ -48,13 +48,14 @@ test('parseIncrementalBlame reads chunks and reuses commit headers', () => {
 });
 
 test('parseLifeLog tracks births through renames and ignores resurrected files', () => {
+  const H = (c) => c.repeat(40);
   const log = [
-    '\0s1\t100\tAda\tadd\n\nA\tone.js\nA\ttwo.js\nA\tthree.js',
-    '\0s2\t200\tAda\trename\n\nR100\tone.js\tuno.js',
-    '\0s3\t300\tBob\tdelete\n\nD\tuno.js\nD\ttwo.js',
-    '\0s4\t400\tBob\tbring back two\n\nA\ttwo.js',
+    `\0${H('1')}\t100\tAda\tadd\0\nA\0one.js\0A\0two.js\0A\0three.js\0A\0say "hi".txt\0`,
+    `\0${H('2')}\t200\tAda\trename\0\nR100\0one.js\0uno.js\0`,
+    `\0${H('3')}\t300\tBob\tdelete\0\nD\0uno.js\0D\0two.js\0D\0say "hi".txt\0`,
+    `\0${H('4')}\t400\tBob\tbring back two\0\nA\0two.js\0A\0say "hi".txt\0`,
   ].join('');
-  const fossils = parseLifeLog(log, new Set(['two.js', 'three.js']));
+  const fossils = parseLifeLog(log, new Set(['two.js', 'three.js', 'say "hi".txt']));
   assert.equal(fossils.length, 1);
   assert.equal(fossils[0].path, 'uno.js');
   assert.equal(fossils[0].born, 100);
@@ -152,4 +153,19 @@ test('analyze respects .git-blame-ignore-revs', async () => {
   const data = await analyze(dir);
   const by = Object.fromEntries(data.layers.map((l) => [l.year, l.lines]));
   assert.equal(by[2018], 2);
+});
+
+test('a commit with a broken clock does not stretch the core sample', async () => {
+  const dir = makeRepo([
+    { date: '2020-01-01T00:00:00Z', files: { 'a.js': lines('a', 3) } },
+    { date: '1970-01-02T00:00:00Z', files: { 'b.js': lines('b', 2) } },
+    { date: '2021-01-01T00:00:00Z', files: { 'c.js': lines('c', 1) } },
+  ]);
+  const data = await analyze(dir);
+  assert.deepEqual(
+    data.layers.map((l) => l.year),
+    [2020, 2021]
+  );
+  assert.equal(data.totals.lines, 6);
+  assert.equal(data.layers[0].lines, 5); // the 1970 lines join the first real layer
 });

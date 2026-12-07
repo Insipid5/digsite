@@ -1,5 +1,54 @@
 // Renders analysis data as a geological cross-section SVG. Pure string output, no dependencies.
 
+const num = (v, d = 0) => {
+  const n = Number(v);
+  return Number.isFinite(n) ? n : d;
+};
+const str = (v) => (v == null ? '' : String(v));
+const int = (v, d = 0) => Math.round(num(v, d));
+
+/**
+ * Coerce an analysis object (possibly a hand-edited digsite.json) into the exact shape the
+ * renderers expect: numbers are numbers, strings are strings. Nothing from the input reaches
+ * the output unescaped, whatever the file contains.
+ */
+export function normalizeData(d) {
+  if (!d || typeof d !== 'object') throw new Error('not a digsite analysis');
+  const arr = (a) => (Array.isArray(a) ? a : []);
+  const who = (a) => arr(a).map((x) => ({ name: str(x && x.name), path: str(x && x.path), lines: int(x && x.lines) }));
+  return {
+    version: 1,
+    repo: str(d.repo),
+    head: { sha: str(d.head && d.head.sha), time: int(d.head && d.head.time) },
+    generatedAt: str(d.generatedAt) || new Date(0).toISOString(),
+    files: { rock: int(d.files && d.files.rock), blamed: int(d.files && d.files.blamed), sampled: !!(d.files && d.files.sampled) },
+    totals: {
+      lines: int(d.totals && d.totals.lines),
+      commits: int(d.totals && d.totals.commits),
+      authors: int(d.totals && d.totals.authors),
+      fossils: int(d.totals && d.totals.fossils),
+      years: int(d.totals && d.totals.years, 1),
+    },
+    bedrock: { sha: str(d.bedrock && d.bedrock.sha), time: int(d.bedrock && d.bedrock.time), author: str(d.bedrock && d.bedrock.author), subject: str(d.bedrock && d.bedrock.subject), year: int(d.bedrock && d.bedrock.year, 1970) },
+    layers: arr(d.layers).map((l) => ({
+      year: int(l && l.year, 1970),
+      lines: Math.max(0, int(l && l.lines)),
+      commits: int(l && l.commits),
+      deletions: int(l && l.deletions),
+      topAuthors: who(l && l.topAuthors),
+      topFiles: who(l && l.topFiles),
+    })),
+    oldest:
+      d.oldest && typeof d.oldest === 'object'
+        ? { time: int(d.oldest.time), sha: str(d.oldest.sha), file: str(d.oldest.file), line: int(d.oldest.line), author: str(d.oldest.author), summary: str(d.oldest.summary), text: str(d.oldest.text) }
+        : null,
+    medianTime: int(d.medianTime),
+    theseus: Math.min(1, Math.max(0, num(d.theseus))),
+    fossils: arr(d.fossils).map((f) => ({ path: str(f && f.path), born: f && f.born != null ? int(f.born) : null, died: int(f && f.died), sha: str(f && f.sha), author: str(f && f.author), subject: str(f && f.subject) })),
+    extinctions: arr(d.extinctions).map((e) => ({ sha: str(e && e.sha), time: int(e && e.time), year: int(e && e.year), author: str(e && e.author), subject: str(e && e.subject), deletions: int(e && e.deletions), files: int(e && e.files) })),
+  };
+}
+
 export function hashString(s) {
   let h = 2166136261;
   for (let i = 0; i < s.length; i++) {
@@ -195,6 +244,7 @@ export function layout(data, { width = 1200, strataHeight } = {}) {
  * Render the SVG. Options: theme, width, animate, maxFossils, credit
  */
 export function renderSVG(data, opts = {}) {
+  data = normalizeData(data);
   const th = THEMES[opts.theme] || THEMES.earth;
   const W = opts.width || 1200;
   const animate = opts.animate !== false;
@@ -299,7 +349,7 @@ export function renderSVG(data, opts = {}) {
   push(`<text x="40" y="74" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="${th.ink}">${esc(data.repo)}</text>`);
   const span = `${data.bedrock.year}–${data.layers.length ? data.layers[data.layers.length - 1].year : data.bedrock.year}`;
   push(
-    `<text x="42" y="108" font-size="17" fill="${th.ink}" opacity=".78">A core sample of ${data.totals.years} year${data.totals.years === 1 ? '' : 's'} of history (${span}) · ${fmtInt(totalLines)} living lines · ${fmtInt(data.totals.commits)} commits · ${fmtInt(data.totals.authors)} diggers</text>`
+    `<text x="42" y="108" font-size="17" fill="${th.ink}" opacity=".78">A core sample of ${esc(data.totals.years)} year${data.totals.years === 1 ? '' : 's'} of history (${esc(span)}) · ${fmtInt(totalLines)} living lines · ${fmtInt(data.totals.commits)} commits · ${fmtInt(data.totals.authors)} diggers</text>`
   );
   push(`</g>`);
 
@@ -327,7 +377,7 @@ export function renderSVG(data, opts = {}) {
     const botPts = boundaries[i + 1].slice().reverse();
     const d = polyline(topPts) + polyline(botPts).replace(/^M/, 'L') + 'Z';
     const tip = `${b.year} · ${fmtInt(b.lines)} living lines (${pct.toFixed(pct < 1 ? 1 : 0)}%) · ${fmtInt(b.commits)} commits${b.topAuthors[0] ? ` · top digger: ${b.topAuthors[0].name}` : ''}${b.topFiles[0] ? ` · thickest file: ${b.topFiles[0].path}` : ''}`;
-    push(`<g class="${animate ? 'ds-ly' : ''}" style="${animate ? `animation-delay:${delay(i)}s` : ''}" data-tip="${esc(tip)}" data-year="${b.year}">`);
+    push(`<g class="${animate ? 'ds-ly' : ''}" style="${animate ? `animation-delay:${delay(i)}s` : ''}" data-tip="${esc(tip)}" data-year="${esc(b.year)}">`);
     push(`<title>${esc(tip)}</title>`);
     push(`<path d="${d}" fill="${shades[i]}"/>`);
     // texture: grains & laminae
@@ -361,7 +411,7 @@ export function renderSVG(data, opts = {}) {
     // right side percentage
     if (b.t >= 18 && b.lines > 0) {
       const ty = (yAt(i, X1 - 40) + yAt(i + 1, X1 - 40)) / 2 + 5;
-      push(`<text x="${X1 - 16}" y="${ty.toFixed(1)}" text-anchor="end" font-size="${b.t > 40 ? 15 : 12}" font-weight="600" fill="#fff" opacity=".72">${pct < 1 ? '<1' : pct.toFixed(0)}%</text>`);
+      push(`<text x="${X1 - 16}" y="${ty.toFixed(1)}" text-anchor="end" font-size="${b.t > 40 ? 15 : 12}" font-weight="600" fill="#fff" opacity=".72">${pct < 1 ? '&lt;1' : pct.toFixed(0)}%</text>`);
     }
     push('</g>');
   });
@@ -391,10 +441,10 @@ export function renderSVG(data, opts = {}) {
     const y0 = Math.max(cy - h / 2, lastBottom + 3);
     if (y0 + h > top + b.y1 + 6) return; // no room: skip this label (tooltip still has it)
     if (big) {
-      push(`<text x="${X0 - 28}" y="${(y0 + 15).toFixed(1)}" text-anchor="end" font-size="18" font-weight="700" fill="${th.ink}">${b.year}</text>`);
+      push(`<text x="${X0 - 28}" y="${(y0 + 15).toFixed(1)}" text-anchor="end" font-size="18" font-weight="700" fill="${th.ink}">${esc(b.year)}</text>`);
       push(`<text x="${X0 - 28}" y="${(y0 + 31).toFixed(1)}" text-anchor="end" font-size="11.5" fill="${th.ink}" opacity=".65">${b.lines ? compact(b.lines) + ' lines' : 'no survivors'}</text>`);
     } else {
-      push(`<text x="${X0 - 28}" y="${(y0 + 11).toFixed(1)}" text-anchor="end" font-size="12" font-weight="700" fill="${th.ink}">${b.year}</text>`);
+      push(`<text x="${X0 - 28}" y="${(y0 + 11).toFixed(1)}" text-anchor="end" font-size="12" font-weight="700" fill="${th.ink}">${esc(b.year)}</text>`);
     }
     lastBottom = y0 + h;
   });

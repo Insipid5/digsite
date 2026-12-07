@@ -1,10 +1,11 @@
-import { esc, fmtInt, fmtDate, compact } from './render.js';
+import { esc, fmtInt, fmtDate, compact, normalizeData } from './render.js';
 
 // JSON that is safe inside an inline <script>
 const js = (v) => JSON.stringify(v).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 
 /** Self-contained interactive page around the SVG. */
-export function renderHTML(data, svg, { svgDark } = {}) {
+export function renderHTML(data, svg) {
+  data = normalizeData(data);
   const top = data.layers.slice().sort((a, b) => b.lines - a.lines)[0];
   const longest = data.fossils[0];
   const facts = [

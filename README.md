@@ -29,20 +29,20 @@ npx digsite facebook/react       # or any GitHub repo
 | | |
 |---|---|
 | **Layers** | Every line in the repo today was written in some year. Each year is a layer of rock, as thick as the number of lines from that year that are *still alive*. Old code that keeps surviving is the bedrock everything stands on. |
-| **Fossils** | Files that were deleted and never came back. Each one is buried in the layer of the year it died, and the longer it lived the bigger the fossil. The shape tells you the language: ammonites for JS/TS, trilobites for Python/Ruby/PHP, bones for C/C++/Rust/Go/JVM, ferns for docs. |
-| **① Amber** | The oldest line of code that still exists, with its file, line number, author and date. |
-| **② Mass extinction** | The single commit that deleted the most lines. |
+| **Fossils** | Files that were deleted and never came back. Each one is buried in the layer of the year it died, and the longer it lived the bigger the fossil. The shape tells you the language: ammonites for JS/TS, trilobites for Python/Ruby/PHP, bones for C/C++/Rust/Go/JVM, ferns for docs, shells for styles and markup, fish for everything else. |
+| **① Amber** | The oldest line that still exists (the oldest with at least a few letters in it, so not a blank line or a lone `}`), with its file, line number, author and date. |
+| **② Mass extinction** | The single commit that deleted the most lines (build output, lockfiles and vendored folders don't count). |
 | **Ship of Theseus** | How much of today's code was written in the very first year. |
 
-Hover anything in the HTML version to read it: who wrote the most of 2019, which file is the thickest part of a layer, what a fossil was and why it died.
+Hover anything in the HTML version ([live examples](https://insipid5.github.io/digsite/)) to read it: who wrote the most of 2019, which file is the thickest part of a layer, what a fossil was and why it died.
 
-## Things people dig up
+## Things digsite dug up
 
 <table>
 <tr>
-<td width="33%"><a href="docs/gallery/jquery/digsite.svg"><img src="docs/gallery/jquery/thumb.png" alt="jquery/jquery"></a></td>
-<td width="33%"><a href="docs/gallery/react/digsite.svg"><img src="docs/gallery/react/thumb.png" alt="facebook/react"></a></td>
-<td width="33%"><a href="docs/gallery/express/digsite.svg"><img src="docs/gallery/express/thumb.png" alt="expressjs/express"></a></td>
+<td width="33%"><a href="https://insipid5.github.io/digsite/gallery/jquery/digsite.html"><img src="docs/gallery/jquery/thumb.png" alt="jquery/jquery"></a></td>
+<td width="33%"><a href="https://insipid5.github.io/digsite/gallery/react/digsite.html"><img src="docs/gallery/react/thumb.png" alt="facebook/react"></a></td>
+<td width="33%"><a href="https://insipid5.github.io/digsite/gallery/express/digsite.html"><img src="docs/gallery/express/thumb.png" alt="expressjs/express"></a></td>
 </tr>
 <tr>
 <td><b>jquery/jquery</b><br>The oldest living line is <code>jQuery.fn = jQuery.prototype = {</code>, written on 2006-06-22. 21 layers deep.</td>
@@ -69,7 +69,7 @@ The SVG animates once when it loads (layers settle, fossils appear) and respects
 
 ### Keep it fresh with GitHub Actions
 
-Copy [`examples/update-readme.yml`](examples/update-readme.yml) to `.github/workflows/digsite.yml`. Every Monday it digs again and commits `.github/digsite.svg`:
+Copy [`examples/update-readme.yml`](examples/update-readme.yml) to `.github/workflows/digsite.yml`. Every Monday it digs again and commits `.github/digsite.svg` if something changed. It digs at the last commit that isn't its own, so a quiet repo doesn't get a new commit every week:
 
 ```yaml
 - uses: actions/checkout@v4
@@ -79,6 +79,7 @@ Copy [`examples/update-readme.yml`](examples/update-readme.yml) to `.github/work
   with:
     output: .github         # where digsite.svg goes
     theme: earth            # or night
+    json: false             # true also writes digsite.json
 ```
 
 ## In the terminal
@@ -114,10 +115,11 @@ repo                    a local path (default .), a git URL, or owner/name on Gi
 --no-animate            still SVG
 --open                  open the HTML when done
 --json                  print the analysis as JSON, write nothing
+--rev <commit>          dig at this commit instead of HEAD
 --from-json <file>      re-render a saved digsite.json without touching git
 ```
 
-Don't have npm? Clone this repo and run `node bin/digsite.js`. It has zero dependencies and needs only Node 18+ and git.
+Don't have npm? Clone this repo and run `node bin/digsite.js`. It has zero dependencies and needs only Node 18+ and git 2.23 or newer.
 
 ## How it works
 
@@ -126,7 +128,7 @@ Don't have npm? Clone this repo and run `node bin/digsite.js`. It has zero depen
 3. **Extinctions.** `git log --shortstat` finds the commits that deleted the most lines.
 4. **Art.** The cross-section is drawn as plain SVG. Wobbly layer edges, pebbles and fossil positions come from a random generator seeded with the repo name, so the same repo always gets the same picture, and every repo gets its own.
 
-How long it takes depends on the number of files and the length of history: express (6,000 commits) takes about 4 seconds, React (21,000 commits, 4,000 sampled files) about 3.5 minutes on a 4-core machine, most of which is `git blame`. Remote repos are cloned once into `~/.cache/digsite` and updated on the next run.
+How long it takes depends on the number of files and the length of history: express (6,000 commits) takes about 4 seconds, React (21,000 commits, 4,000 sampled files) about 3.5 minutes on a 4-core machine, most of which is `git blame`. Remote repos are cloned once into `~/.cache/digsite` and updated on the next run; delete that folder to free the space. digsite needs the full history, so it refuses shallow clones (run `git fetch --unshallow` first).
 
 Everything runs on your machine with your own git. Nothing is uploaded anywhere, so it works on private repos too.
 

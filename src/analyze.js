@@ -5,8 +5,16 @@ import { git, pool } from './git.js';
 
 // Files that are not "rock": generated, vendored, lockfiles, minified bundles.
 const SKIP_DIR = /(^|\/)(node_modules|vendor|vendors|third_party|third-party|bower_components|dist|build|out|coverage|\.yarn|\.pnp|Pods|Carthage)\//;
-const SKIP_FILE = /(^|\/)(package-lock\.json|npm-shrinkwrap\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|Cargo\.lock|poetry\.lock|Pipfile\.lock|uv\.lock|Gemfile\.lock|composer\.lock|go\.sum|flake\.lock|mix\.lock|pubspec\.lock|Podfile\.lock|packages\.lock\.json)$/;
+const SKIP_FILE = /(^|\/)(digsite\.json|digsite\.html|package-lock\.json|npm-shrinkwrap\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|Cargo\.lock|poetry\.lock|Pipfile\.lock|uv\.lock|Gemfile\.lock|composer\.lock|go\.sum|flake\.lock|mix\.lock|pubspec\.lock|Podfile\.lock|packages\.lock\.json)$/;
 const SKIP_EXT = /\.(min\.js|min\.css|map|svg|snap|lock|pb\.go|pb\.cc|pb\.h|ipynb|csv|tsv|json\.gz)$/i;
+
+// The same exclusions as pathspecs, so "mass extinction" ignores build output and lockfiles too.
+export const VENDOR_PATHSPEC = ['node_modules', 'vendor', 'vendors', 'third_party', 'third-party', 'bower_components', 'dist', 'build', 'out', 'coverage', '.yarn', '.pnp', 'Pods', 'Carthage'].map(
+  (d) => `:(glob,exclude)**/${d}/**`
+);
+export const GENERATED_PATHSPEC = ['**/package-lock.json', '**/npm-shrinkwrap.json', '**/yarn.lock', '**/pnpm-lock.yaml', '**/Cargo.lock', '**/poetry.lock', '**/Gemfile.lock', '**/composer.lock', '**/go.sum', '**/*.min.js', '**/*.min.css', '**/*.map', '**/*.svg', '**/*.snap', '**/digsite.json', '**/digsite.html'].map(
+  (g) => `:(glob,exclude)${g}`
+);
 
 export function isRock(file, { includeVendor = false } = {}) {
   if (SKIP_FILE.test(file)) return false;
@@ -48,41 +56,38 @@ export function parseIncrementalBlame(text, commits = new Map()) {
 }
 
 /**
- * Parse `git log --reverse -M --name-status --format=%x00%H%x09%at%x09%an%x09%s`.
+ * Parse `git log --reverse -M --name-status -z --format=%x00%H%x09%at%x09%an%x09%s`.
+ * With -z every field is NUL separated, so paths with quotes, tabs or newlines survive.
  * Tracks file births and deaths; returns fossils (files that died and are not alive at HEAD).
  */
 export function parseLifeLog(text, aliveAtHead = new Set()) {
   const born = new Map();
   const fossils = [];
-  const records = text.split('\0');
-  for (const rec of records) {
-    if (!rec.trim()) continue;
-    const nl = rec.indexOf('\n');
-    const header = nl === -1 ? rec : rec.slice(0, nl);
-    const [sha, at, author, ...subj] = header.split('\t');
-    const time = Number(at);
-    const body = nl === -1 ? '' : rec.slice(nl + 1);
-    for (const l of body.split('\n')) {
-      if (!l) continue;
-      const parts = l.split('\t');
-      const status = parts[0];
-      if (status === 'A') {
-        born.set(parts[1], time);
-      } else if (status.startsWith('R') || status.startsWith('C')) {
-        const from = parts[1];
-        const to = parts[2];
-        born.set(to, born.get(from) ?? time);
-        if (status.startsWith('R')) born.delete(from);
-      } else if (status === 'D') {
-        const p = parts[1];
-        fossils.push({
-          path: p,
-          born: born.has(p) ? born.get(p) : null,
-          died: time,
-          sha,
-          author,
-          subject: subj.join('\t'),
-        });
+  const tok = text.split('\0');
+  let cur = null;
+  for (let i = 0; i < tok.length; i++) {
+    const t = tok[i];
+    if (!t) continue;
+    const h = /^([0-9a-f]{40}|[0-9a-f]{64})\t(\d+)\t([^\t]*)\t?([\s\S]*)$/.exec(t);
+    if (h) {
+      cur = { sha: h[1], time: Number(h[2]), author: h[3], subject: h[4] };
+      continue;
+    }
+    const st = /^\n?([ACDMRTUXB])(\d*)$/.exec(t);
+    if (!st || !cur) continue;
+    const status = st[1];
+    if (status === 'R' || status === 'C') {
+      const from = tok[++i];
+      const to = tok[++i];
+      if (from === undefined || to === undefined) break;
+      born.set(to, born.get(from) ?? cur.time);
+      if (status === 'R') born.delete(from);
+    } else {
+      const p = tok[++i];
+      if (p === undefined) break;
+      if (status === 'A') born.set(p, cur.time);
+      else if (status === 'D') {
+        fossils.push({ path: p, born: born.has(p) ? born.get(p) : null, died: cur.time, sha: cur.sha, author: cur.author, subject: cur.subject });
         born.delete(p);
       }
     }
@@ -149,6 +154,10 @@ export async function analyze(dir, opts = {}) {
 
   const headSha = (await git(dir, ['rev-parse', rev])).trim();
   const headTime = Number((await git(dir, ['log', '-1', '--format=%ct', headSha])).trim());
+  // Broken clocks happen (1970 or far-future author dates): keep every year inside a sane window.
+  const MAX_YEAR = yearOf(Math.max(headTime, 0)) ;
+  const MIN_YEAR = 1990;
+  const clampYear = (y) => Math.min(MAX_YEAR, Math.max(MIN_YEAR, y));
 
   // Text files only: git grep -I lists files containing a match that are not binary.
   let textFiles;
@@ -168,9 +177,9 @@ export async function analyze(dir, opts = {}) {
 
   // Respect a project's own blame-ignore file (formatting commits etc).
   const extra = [];
+  let tmpDir = null;
   try {
     await git(dir, ['cat-file', '-e', `${headSha}:.git-blame-ignore-revs`]);
-    const ignoreFile = path.join(os.tmpdir(), `digsite-ignore-${process.pid}-${Date.now()}`);
     const content = await git(dir, ['show', `${headSha}:.git-blame-ignore-revs`]);
     // Only keep full SHAs that exist; unknown revs make blame fail.
     const shas = content.split('\n').map((l) => l.trim()).filter((l) => /^[0-9a-f]{40}$/.test(l));
@@ -182,6 +191,8 @@ export async function analyze(dir, opts = {}) {
       } catch {}
     }
     if (known.length) {
+      tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'digsite-'));
+      const ignoreFile = path.join(tmpDir, 'ignore-revs');
       fs.writeFileSync(ignoreFile, known.join('\n') + '\n');
       extra.push('--ignore-revs-file', ignoreFile);
     }
@@ -194,6 +205,7 @@ export async function analyze(dir, opts = {}) {
   let newestTotal = 0;
   let failed = 0;
 
+  try {
   onProgress('blame', 0, sampled.length);
   await pool(
     sampled,
@@ -209,7 +221,7 @@ export async function analyze(dir, opts = {}) {
       const { chunks } = parseIncrementalBlame(text, commits);
       for (const ch of chunks) {
         const c = commits.get(ch.sha);
-        const y = yearOf(c.time);
+        const y = clampYear(yearOf(c.time));
         let b = perYear.get(y);
         if (!b) perYear.set(y, (b = { lines: 0, authors: new Map(), files: new Map() }));
         b.lines += ch.lines;
@@ -223,12 +235,9 @@ export async function analyze(dir, opts = {}) {
     },
     (d, t) => onProgress('blame', d, t)
   );
-  if (extra.length) {
-    try {
-      fs.unlinkSync(extra[1]);
-    } catch {}
+  } finally {
+    if (tmpDir) fs.rmSync(tmpDir, { recursive: true, force: true });
   }
-
   const oldest = await pickOldest(dir, headSha, trimCands(cands), commits);
 
   // Median surviving line age
@@ -246,10 +255,10 @@ export async function analyze(dir, opts = {}) {
   // History passes
   onProgress('history', 0, 2);
   const fmt = '--format=%x00%H%x09%at%x09%an%x09%s';
-  const lifeLog = await git(dir, ['log', '--reverse', '-M', '--name-status', '--diff-filter=ACDR', fmt, headSha]);
+  const lifeLog = await git(dir, ['log', '--reverse', '-M', '--name-status', '-z', '--diff-filter=ACDR', fmt, headSha]);
   const fossils = parseLifeLog(lifeLog, aliveAtHead);
   onProgress('history', 1, 2);
-  const stat = parseShortstatLog(await git(dir, ['log', '--no-merges', '--shortstat', fmt, headSha]));
+  const stat = parseShortstatLog(await git(dir, ['log', '--no-merges', '--full-history', '--shortstat', fmt, headSha, '--', '.', ...(includeVendor ? [] : VENDOR_PATHSPEC), ...GENERATED_PATHSPEC]));
   onProgress('history', 2, 2);
 
   const totalCommits = Number((await git(dir, ['rev-list', '--count', headSha])).trim());
@@ -263,14 +272,25 @@ export async function analyze(dir, opts = {}) {
 
   const authors = new Set(stat.map((s) => s.author));
   // Use earliest commit time we know (root or any commit) for the first layer.
-  const firstTime = Math.min(bedrock.time, ...stat.map((s) => s.time).filter((t) => t > 0), headTime);
+  let firstTime = headTime;
+  for (const t of [bedrock.time, ...stat.map((x) => x.time)]) if (t > 0 && yearOf(t) > MIN_YEAR && t < firstTime) firstTime = t;
   const firstYear = yearOf(firstTime);
-  const lastYear = Math.max(yearOf(headTime), ...[...perYear.keys()]);
+  const lastYear = MAX_YEAR;
+  // Lines whose author clock predates the first real commit join the first layer.
+  for (const [y, b] of [...perYear.entries()]) {
+    if (y >= firstYear) continue;
+    perYear.delete(y);
+    let into = perYear.get(firstYear);
+    if (!into) perYear.set(firstYear, (into = { lines: 0, authors: new Map(), files: new Map() }));
+    into.lines += b.lines;
+    for (const [k, v] of b.authors) into.authors.set(k, (into.authors.get(k) || 0) + v);
+    for (const [k, v] of b.files) into.files.set(k, (into.files.get(k) || 0) + v);
+  }
 
   const commitsPerYear = new Map();
   const deletionsPerYear = new Map();
   for (const s of stat) {
-    const y = yearOf(s.time);
+    const y = clampYear(yearOf(s.time));
     commitsPerYear.set(y, (commitsPerYear.get(y) || 0) + 1);
     deletionsPerYear.set(y, (deletionsPerYear.get(y) || 0) + s.deletions);
   }
@@ -289,7 +309,7 @@ export async function analyze(dir, opts = {}) {
   }
   const totalLines = layers.reduce((a, l) => a + l.lines, 0);
 
-  // Mass extinctions: biggest deletion commits (ignore pure vendored churn by requiring a subject)
+  // Mass extinctions: biggest deletion commits (vendored/generated paths excluded by pathspec above)
   const extinctions = stat
     .filter((s) => s.deletions > 0)
     .sort((a, b) => b.deletions - a.deletions || a.time - b.time)
