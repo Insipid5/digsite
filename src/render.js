@@ -6,6 +6,8 @@ const num = (v, d = 0) => {
 };
 const str = (v) => (v == null ? '' : String(v));
 const int = (v, d = 0) => Math.round(num(v, d));
+// times in seconds, kept between 1970 and 2100 so date formatting can never throw
+const time = (v, d = 0) => Math.min(4102444800, Math.max(0, int(v, d)));
 
 /**
  * Coerce an analysis object (possibly a hand-edited digsite.json) into the exact shape the
@@ -19,8 +21,8 @@ export function normalizeData(d) {
   return {
     version: 1,
     repo: str(d.repo),
-    head: { sha: str(d.head && d.head.sha), time: int(d.head && d.head.time) },
-    generatedAt: str(d.generatedAt) || new Date(0).toISOString(),
+    head: { sha: str(d.head && d.head.sha), time: time(d.head && d.head.time) },
+    generatedAt: Number.isFinite(Date.parse(d.generatedAt)) ? new Date(Date.parse(d.generatedAt)).toISOString() : new Date(0).toISOString(),
     files: { rock: int(d.files && d.files.rock), blamed: int(d.files && d.files.blamed), sampled: !!(d.files && d.files.sampled) },
     totals: {
       lines: int(d.totals && d.totals.lines),
@@ -29,8 +31,8 @@ export function normalizeData(d) {
       fossils: int(d.totals && d.totals.fossils),
       years: int(d.totals && d.totals.years, 1),
     },
-    bedrock: { sha: str(d.bedrock && d.bedrock.sha), time: int(d.bedrock && d.bedrock.time), author: str(d.bedrock && d.bedrock.author), subject: str(d.bedrock && d.bedrock.subject), year: int(d.bedrock && d.bedrock.year, 1970) },
-    layers: arr(d.layers).map((l) => ({
+    bedrock: { sha: str(d.bedrock && d.bedrock.sha), time: time(d.bedrock && d.bedrock.time), author: str(d.bedrock && d.bedrock.author), subject: str(d.bedrock && d.bedrock.subject), year: int(d.bedrock && d.bedrock.year, 1970) },
+    layers: arr(d.layers).slice(0, 200).map((l) => ({
       year: int(l && l.year, 1970),
       lines: Math.max(0, int(l && l.lines)),
       commits: int(l && l.commits),
@@ -40,12 +42,12 @@ export function normalizeData(d) {
     })),
     oldest:
       d.oldest && typeof d.oldest === 'object'
-        ? { time: int(d.oldest.time), sha: str(d.oldest.sha), file: str(d.oldest.file), line: int(d.oldest.line), author: str(d.oldest.author), summary: str(d.oldest.summary), text: str(d.oldest.text) }
+        ? { time: time(d.oldest.time), sha: str(d.oldest.sha), file: str(d.oldest.file), line: int(d.oldest.line), author: str(d.oldest.author), summary: str(d.oldest.summary), text: str(d.oldest.text) }
         : null,
-    medianTime: int(d.medianTime),
+    medianTime: time(d.medianTime),
     theseus: Math.min(1, Math.max(0, num(d.theseus))),
-    fossils: arr(d.fossils).map((f) => ({ path: str(f && f.path), born: f && f.born != null ? int(f.born) : null, died: int(f && f.died), sha: str(f && f.sha), author: str(f && f.author), subject: str(f && f.subject) })),
-    extinctions: arr(d.extinctions).map((e) => ({ sha: str(e && e.sha), time: int(e && e.time), year: int(e && e.year), author: str(e && e.author), subject: str(e && e.subject), deletions: int(e && e.deletions), files: int(e && e.files) })),
+    fossils: arr(d.fossils).slice(0, 50000).map((f) => ({ path: str(f && f.path), born: f && f.born != null ? time(f.born) : null, died: time(f && f.died), sha: str(f && f.sha), author: str(f && f.author), subject: str(f && f.subject) })),
+    extinctions: arr(d.extinctions).slice(0, 10).map((e) => ({ sha: str(e && e.sha), time: time(e && e.time), year: int(e && e.year), author: str(e && e.author), subject: str(e && e.subject), deletions: int(e && e.deletions), files: int(e && e.files) })),
   };
 }
 
@@ -442,7 +444,7 @@ export function renderSVG(data, opts = {}) {
     if (y0 + h > top + b.y1 + 6) return; // no room: skip this label (tooltip still has it)
     if (big) {
       push(`<text x="${X0 - 28}" y="${(y0 + 15).toFixed(1)}" text-anchor="end" font-size="18" font-weight="700" fill="${th.ink}">${esc(b.year)}</text>`);
-      push(`<text x="${X0 - 28}" y="${(y0 + 31).toFixed(1)}" text-anchor="end" font-size="11.5" fill="${th.ink}" opacity=".65">${b.lines ? compact(b.lines) + ' lines' : 'no survivors'}</text>`);
+      push(`<text x="${X0 - 28}" y="${(y0 + 31).toFixed(1)}" text-anchor="end" font-size="11.5" fill="${th.ink}" opacity=".65">${b.lines ? compact(b.lines) + (b.lines === 1 ? ' line' : ' lines') : 'no survivors'}</text>`);
     } else {
       push(`<text x="${X0 - 28}" y="${(y0 + 11).toFixed(1)}" text-anchor="end" font-size="12" font-weight="700" fill="${th.ink}">${esc(b.year)}</text>`);
     }

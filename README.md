@@ -129,13 +129,13 @@ repo                    a local path (default .), a git URL, or owner/name on Gi
 --from-json <file>      re-render a saved digsite.json without touching git
 ```
 
-Don't have npm? Clone this repo and run `node bin/digsite.js`. It has zero dependencies and needs only Node 18+ and git 2.23 or newer.
+Don't have npm? Clone this repo and run `node bin/digsite.js`. It has zero dependencies and needs only Node 18+ and git 2.24 or newer.
 
 ## How it works
 
 1. **Layers.** `git blame -w` on every text file at `HEAD` tells digsite the year each living line was written. Whitespace-only changes don't count, and if the repo has a `.git-blame-ignore-revs` file (formatting commits), those commits are skipped too. Lockfiles, minified bundles, SVGs, translation catalogs (`po/`, `locale/`, `.po`, `.xlf`) and vendored folders aren't rock and are left out. On repos with more than 4,000 files it blames an even sample and scales the counts; the output says when it did.
 2. **Fossils.** One pass over `git log --name-status` with rename detection follows every file from birth to death. Renamed files keep their birthday, files that were deleted and later restored aren't fossils.
-3. **Extinctions.** `git log --shortstat` finds the commits that deleted the most lines.
+3. **Extinctions.** `git log --shortstat` finds the commits that deleted the most lines, ignoring the same files the layers ignore. Commit counts per layer are non-merge commits that touch real code.
 4. **Clocks.** Some commits carry impossible dates (1970, or a 2099 typo). A commit keeps its author date unless that date is before 1971, more than a year older than the project's first real commit, later than when it was committed, or in the future; then the commit date is used.
 5. **Art.** The cross-section is drawn as plain SVG. Wobbly layer edges, pebbles and fossil positions come from a random generator seeded with the repo name, so the same repo always gets the same picture, and every repo gets its own.
 

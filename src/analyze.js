@@ -395,7 +395,8 @@ export async function analyze(dir, opts = {}) {
     version: 1,
     repo: repoName,
     head: { sha: headSha, time: headTime },
-    generatedAt: new Date().toISOString(),
+    // the time of the dug commit, not the wall clock, so the same commit always gives the same files
+    generatedAt: new Date(fix(headSha, headTime) * 1000).toISOString(),
     files: { rock: rockFiles.length, blamed: sampled.length - failed, sampled: sampled.length < rockFiles.length },
     totals: {
       lines: totalLines,

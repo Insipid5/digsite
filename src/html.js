@@ -57,7 +57,7 @@ footer a{color:inherit}
 <body>
 <main>
 <header>
-  <h1>${esc(data.repo)}<small>Excavated ${esc(fmtDate(Date.parse(data.generatedAt) / 1000))} at ${esc(data.head.sha.slice(0, 7))}. Hover a layer or a fossil.</small></h1>
+  <h1>${esc(data.repo)}<small>Dug at commit ${esc(data.head.sha.slice(0, 7))} (${esc(fmtDate(Date.parse(data.generatedAt) / 1000))}). Hover a layer or a fossil.</small></h1>
   <div class="btns">
     <button id="dl-svg" type="button">Download SVG</button>
     <button id="dl-png" type="button">Download PNG</button>

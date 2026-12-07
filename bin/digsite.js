@@ -104,7 +104,7 @@ async function fetchRemote(url, log) {
       await git(cache, ['clone', '--quiet', '--bare', '--single-branch', '--no-tags', '--', url, dir]);
     } catch (e) {
       fs.rmSync(dir, { recursive: true, force: true });
-      const why = /not found|does not exist/i.test(e.message) ? 'repository not found (or private)' : /Could not resolve|unable to access/i.test(e.message) ? 'network error' : 'git clone failed';
+      const why = /not found|does not exist|could not read Username|Authentication failed|terminal prompts disabled/i.test(e.message) ? 'repository not found (or private)' : /Could not resolve|unable to access/i.test(e.message) ? 'network error' : 'git clone failed';
       throw new Error(`could not clone ${url}: ${why}`);
     }
   }
@@ -198,7 +198,12 @@ export async function main(argv = process.argv.slice(2)) {
       return 1;
     }
     if (o.name) data.repo = o.name;
-    return writeOutputs(data, o, Date.now(), log);
+    try {
+      return writeOutputs(data, o, Date.now(), log);
+    } catch (e) {
+      console.error(`digsite: ${e.message.split('\n')[0]}`);
+      return 1;
+    }
   }
 
   let dir = o.repo;
