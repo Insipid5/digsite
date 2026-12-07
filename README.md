@@ -85,7 +85,7 @@ Copy [`examples/update-readme.yml`](examples/update-readme.yml) to `.github/work
 - uses: actions/checkout@v4
   with:
     fetch-depth: 0          # digsite needs the whole history
-- uses: Insipid5/digsite@v0.1.0
+- uses: Insipid5/digsite@v0.1.1
   with:
     output: .github         # where digsite.svg goes
     theme: earth            # or night

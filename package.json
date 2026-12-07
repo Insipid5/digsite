@@ -1,6 +1,6 @@
 {
   "name": "digsite",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Every git repo is a dig site. Turn any repository's history into a geological cross-section: one rock layer per year, deleted files as fossils, the oldest living line in amber.",
   "type": "module",
   "bin": { "digsite": "bin/digsite.js" },
