@@ -5,7 +5,7 @@
     "sha": "3a0ae6f4539985d5140a408d2d188b0ea7b2b22d",
     "time": 1796222979
   },
-  "generatedAt": "2026-12-07T02:42:25.227Z",
+  "generatedAt": "2026-12-07T02:56:26.684Z",
   "files": {
     "rock": 321,
     "blamed": 321,
@@ -14,7 +14,7 @@
   "totals": {
     "lines": 58897,
     "commits": 6875,
-    "authors": 388,
+    "authors": 382,
     "fossils": 260,
     "years": 21
   },
@@ -29,8 +29,8 @@
     {
       "year": 2006,
       "lines": 135,
-      "commits": 495,
-      "deletions": 46314,
+      "commits": 468,
+      "deletions": 45922,
       "topAuthors": [
         {
           "name": "John Resig",
@@ -63,8 +63,8 @@
     {
       "year": 2007,
       "lines": 504,
-      "commits": 655,
-      "deletions": 21314,
+      "commits": 617,
+      "deletions": 17724,
       "topAuthors": [
         {
           "name": "Brandon Aaron",
@@ -97,8 +97,8 @@
     {
       "year": 2008,
       "lines": 350,
-      "commits": 282,
-      "deletions": 11898,
+      "commits": 278,
+      "deletions": 11891,
       "topAuthors": [
         {
           "name": "Ariel Flesler",
@@ -131,8 +131,8 @@
     {
       "year": 2009,
       "lines": 1506,
-      "commits": 681,
-      "deletions": 22632,
+      "commits": 677,
+      "deletions": 10859,
       "topAuthors": [
         {
           "name": "John Resig",
@@ -165,8 +165,8 @@
     {
       "year": 2010,
       "lines": 1597,
-      "commits": 656,
-      "deletions": 14453,
+      "commits": 654,
+      "deletions": 14450,
       "topAuthors": [
         {
           "name": "John Resig",
@@ -199,8 +199,8 @@
     {
       "year": 2011,
       "lines": 3452,
-      "commits": 1011,
-      "deletions": 37391,
+      "commits": 990,
+      "deletions": 30796,
       "topAuthors": [
         {
           "name": "Julian Aubourg",
@@ -233,8 +233,8 @@
     {
       "year": 2012,
       "lines": 5054,
-      "commits": 926,
-      "deletions": 35127,
+      "commits": 916,
+      "deletions": 27002,
       "topAuthors": [
         {
           "name": "Julian Aubourg",
@@ -267,8 +267,8 @@
     {
       "year": 2013,
       "lines": 4920,
-      "commits": 524,
-      "deletions": 39198,
+      "commits": 493,
+      "deletions": 12589,
       "topAuthors": [
         {
           "name": "Timmy Willison",
@@ -301,8 +301,8 @@
     {
       "year": 2014,
       "lines": 1349,
-      "commits": 245,
-      "deletions": 23661,
+      "commits": 230,
+      "deletions": 23378,
       "topAuthors": [
         {
           "name": "Richard Gibson",
@@ -335,8 +335,8 @@
     {
       "year": 2015,
       "lines": 8389,
-      "commits": 272,
-      "deletions": 19365,
+      "commits": 261,
+      "deletions": 18745,
       "topAuthors": [
         {
           "name": "Oleg Gaidarenko",
@@ -369,8 +369,8 @@
     {
       "year": 2016,
       "lines": 2382,
-      "commits": 184,
-      "deletions": 11138,
+      "commits": 176,
+      "deletions": 10939,
       "topAuthors": [
         {
           "name": "Richard Gibson",
@@ -403,8 +403,8 @@
     {
       "year": 2017,
       "lines": 2488,
-      "commits": 106,
-      "deletions": 12556,
+      "commits": 99,
+      "deletions": 4408,
       "topAuthors": [
         {
           "name": "Richard Gibson",
@@ -437,8 +437,8 @@
     {
       "year": 2018,
       "lines": 730,
-      "commits": 74,
-      "deletions": 763,
+      "commits": 73,
+      "deletions": 762,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -471,8 +471,8 @@
     {
       "year": 2019,
       "lines": 4599,
-      "commits": 88,
-      "deletions": 68094,
+      "commits": 84,
+      "deletions": 65396,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -505,8 +505,8 @@
     {
       "year": 2020,
       "lines": 1342,
-      "commits": 70,
-      "deletions": 1398,
+      "commits": 63,
+      "deletions": 1288,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -539,8 +539,8 @@
     {
       "year": 2021,
       "lines": 445,
-      "commits": 30,
-      "deletions": 336,
+      "commits": 28,
+      "deletions": 325,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -573,8 +573,8 @@
     {
       "year": 2022,
       "lines": 1253,
-      "commits": 43,
-      "deletions": 1079,
+      "commits": 41,
+      "deletions": 1021,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -607,8 +607,8 @@
     {
       "year": 2023,
       "lines": 3158,
-      "commits": 62,
-      "deletions": 5502,
+      "commits": 55,
+      "deletions": 3150,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -641,8 +641,8 @@
     {
       "year": 2024,
       "lines": 12188,
-      "commits": 92,
-      "deletions": 85145,
+      "commits": 81,
+      "deletions": 45583,
       "topAuthors": [
         {
           "name": "Timmy Willison",
@@ -675,8 +675,8 @@
     {
       "year": 2025,
       "lines": 799,
-      "commits": 53,
-      "deletions": 76464,
+      "commits": 48,
+      "deletions": 35942,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -709,8 +709,8 @@
     {
       "year": 2026,
       "lines": 2257,
-      "commits": 76,
-      "deletions": 206102,
+      "commits": 68,
+      "deletions": 100394,
       "topAuthors": [
         {
           "name": "Michał Gołębiowski-Owczarek",
@@ -2836,13 +2836,22 @@
   ],
   "extinctions": [
     {
+      "sha": "d7e64190efc411e3973a79fd027bf1afe359f429",
+      "time": 1566838434,
+      "year": 2019,
+      "author": "Michał Gołębiowski-Owczarek",
+      "subject": "Build: Remove the external directory, read from node_modules directly",
+      "deletions": 41508,
+      "files": 12
+    },
+    {
       "sha": "effd615f0009e927dfd1f41d04fb6073478076d4",
       "time": 1794942042,
       "year": 2026,
       "author": "Timmy Willison",
       "subject": "Release: remove dist files from main branch",
-      "deletions": 66685,
-      "files": 17
+      "deletions": 33321,
+      "files": 5
     },
     {
       "sha": "9d06c6dd6f84bb0ae49e7c7445282ebb93b7b226",
@@ -2850,17 +2859,8 @@
       "year": 2025,
       "author": "Michał Gołębiowski-Owczarek",
       "subject": "Release: remove dist files from main branch",
-      "deletions": 66403,
-      "files": 17
-    },
-    {
-      "sha": "be048a027d0581746f71df7c8eb3ce1d9bd10a40",
-      "time": 1721224525,
-      "year": 2024,
-      "author": "Timmy Willison",
-      "subject": "Release: remove dist files from main branch",
-      "deletions": 66355,
-      "files": 18
+      "deletions": 33183,
+      "files": 5
     }
   ]
 }

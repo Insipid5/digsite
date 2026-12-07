@@ -1,0 +1,6180 @@
+{
+  "version": 1,
+  "repo": "git/git",
+  "head": {
+    "sha": "2fbb48669fb5d142124e5f71cb194163dfd392c6",
+    "time": 1796600460
+  },
+  "generatedAt": "2026-12-07T03:19:12.934Z",
+  "files": {
+    "rock": 4837,
+    "blamed": 4000,
+    "sampled": true
+  },
+  "totals": {
+    "lines": 1671201,
+    "commits": 83214,
+    "authors": 2511,
+    "fossils": 670,
+    "years": 22
+  },
+  "bedrock": {
+    "sha": "e83c5163316f89bfbde7d9ab23ca2e25604af290",
+    "time": 1112911993,
+    "author": "Linus Torvalds",
+    "subject": "Initial revision of \"git\", the information manager from hell",
+    "year": 2005
+  },
+  "layers": [
+    {
+      "year": 2005,
+      "lines": 23140,
+      "commits": 2952,
+      "deletions": 49697,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 9996
+        },
+        {
+          "name": "Linus Torvalds",
+          "lines": 2801
+        },
+        {
+          "name": "Paul Mackerras",
+          "lines": 1658
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "gitk-git/gitk",
+          "lines": 1723
+        },
+        {
+          "path": "git-archimport.perl",
+          "lines": 1233
+        },
+        {
+          "path": "t/t4100/t-apply-5.patch",
+          "lines": 736
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "lines": 41087,
+      "commits": 3604,
+      "deletions": 62727,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 12472
+        },
+        {
+          "name": "Jakub Narębski",
+          "lines": 3244
+        },
+        {
+          "name": "Paul Mackerras",
+          "lines": 2902
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "gitweb/gitweb.perl",
+          "lines": 3242
+        },
+        {
+          "path": "gitk-git/gitk",
+          "lines": 3003
+        },
+        {
+          "path": "git-cvsserver.perl",
+          "lines": 2639
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "lines": 58662,
+      "commits": 4761,
+      "deletions": 74032,
+      "topAuthors": [
+        {
+          "name": "Shawn O. Pearce",
+          "lines": 12765
+        },
+        {
+          "name": "Junio C Hamano",
+          "lines": 10559
+        },
+        {
+          "name": "Paul Mackerras",
+          "lines": 4353
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "gitk-git/gitk",
+          "lines": 4658
+        },
+        {
+          "path": "git-gui/po/hu.po",
+          "lines": 1868
+        },
+        {
+          "path": "git-gui/po/it.po",
+          "lines": 1803
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "lines": 50697,
+      "commits": 3266,
+      "deletions": 45656,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 8110
+        },
+        {
+          "name": "Alexander Gavrilov",
+          "lines": 3729
+        },
+        {
+          "name": "Christian Couder",
+          "lines": 3269
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "git-gui/po/nb.po",
+          "lines": 2989
+        },
+        {
+          "path": "gitk-git/gitk",
+          "lines": 2683
+        },
+        {
+          "path": "git-gui/po/fr.po",
+          "lines": 2618
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "lines": 46711,
+      "commits": 2760,
+      "deletions": 27501,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 5276
+        },
+        {
+          "name": "Christian Couder",
+          "lines": 3321
+        },
+        {
+          "name": "Jimmy Angelakos",
+          "lines": 2631
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "git-gui/po/el.po",
+          "lines": 2425
+        },
+        {
+          "path": "t/t9151/svn-mergeinfo.dump",
+          "lines": 1775
+        },
+        {
+          "path": "Documentation/git-bisect-lk2009.adoc",
+          "lines": 1601
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "lines": 56841,
+      "commits": 2717,
+      "deletions": 35502,
+      "topAuthors": [
+        {
+          "name": "Ævar Arnfjörð Bjarmason",
+          "lines": 13137
+        },
+        {
+          "name": "Alexandre Erwin Ittner",
+          "lines": 5008
+        },
+        {
+          "name": "Jonathan Nieder",
+          "lines": 4625
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "compat/regex/regexec.c",
+          "lines": 5259
+        },
+        {
+          "path": "compat/regex/regcomp.c",
+          "lines": 4669
+        },
+        {
+          "path": "git-gui/po/pt_br.po",
+          "lines": 3104
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "lines": 35189,
+      "commits": 2296,
+      "deletions": 30867,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 5541
+        },
+        {
+          "name": "Jeff King",
+          "lines": 4997
+        },
+        {
+          "name": "Jonathan Nieder",
+          "lines": 3073
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "gitweb/gitweb.perl",
+          "lines": 1120
+        },
+        {
+          "path": "Documentation/gitweb.conf.adoc",
+          "lines": 995
+        },
+        {
+          "path": "t/t1510-repo-setup.sh",
+          "lines": 801
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "lines": 48242,
+      "commits": 2473,
+      "deletions": 61489,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 4734
+        },
+        {
+          "name": "Nguyễn Thái Ngọc Duy",
+          "lines": 3899
+        },
+        {
+          "name": "Michael G. Schwern",
+          "lines": 3818
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "perl/Git/SVN.pm",
+          "lines": 2726
+        },
+        {
+          "path": "git-cvsserver.perl",
+          "lines": 2221
+        },
+        {
+          "path": "po/zh_CN.po",
+          "lines": 1813
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "lines": 44831,
+      "commits": 2871,
+      "deletions": 68263,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 5778
+        },
+        {
+          "name": "Thomas Rast",
+          "lines": 3585
+        },
+        {
+          "name": "Jeff King",
+          "lines": 3579
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/fr.po",
+          "lines": 1955
+        },
+        {
+          "path": "line-log.c",
+          "lines": 1123
+        },
+        {
+          "path": "t/t0008-ignores.sh",
+          "lines": 903
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "lines": 27630,
+      "commits": 2070,
+      "deletions": 75578,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 3951
+        },
+        {
+          "name": "Jeff King",
+          "lines": 3604
+        },
+        {
+          "name": "Nguyễn Thái Ngọc Duy",
+          "lines": 2131
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/ca.po",
+          "lines": 2030
+        },
+        {
+          "path": "gitk-git/po/vi.po",
+          "lines": 1204
+        },
+        {
+          "path": "gitk-git/po/bg.po",
+          "lines": 1131
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "lines": 40328,
+      "commits": 2113,
+      "deletions": 97815,
+      "topAuthors": [
+        {
+          "name": "Junio C Hamano",
+          "lines": 10236
+        },
+        {
+          "name": "Jeff King",
+          "lines": 3685
+        },
+        {
+          "name": "Paul Tan",
+          "lines": 3538
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "git-gui/po/vi.po",
+          "lines": 3253
+        },
+        {
+          "path": "po/ru.po",
+          "lines": 2383
+        },
+        {
+          "path": "builtin/am.c",
+          "lines": 2191
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "lines": 66165,
+      "commits": 2480,
+      "deletions": 129379,
+      "topAuthors": [
+        {
+          "name": "Changwoo Ryu",
+          "lines": 12778
+        },
+        {
+          "name": "Vasco Almeida",
+          "lines": 7931
+        },
+        {
+          "name": "Christian Couder",
+          "lines": 5327
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/ko.po",
+          "lines": 12816
+        },
+        {
+          "path": "apply.c",
+          "lines": 5075
+        },
+        {
+          "path": "git-gui/po/pt_pt.po",
+          "lines": 3284
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "lines": 66782,
+      "commits": 3040,
+      "deletions": 142520,
+      "topAuthors": [
+        {
+          "name": "Jeff King",
+          "lines": 7173
+        },
+        {
+          "name": "Junio C Hamano",
+          "lines": 4960
+        },
+        {
+          "name": "Brandon Williams",
+          "lines": 4818
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/es.po",
+          "lines": 4714
+        },
+        {
+          "path": "po/ko.po",
+          "lines": 2797
+        },
+        {
+          "path": "sha1dc/sha1.c",
+          "lines": 2292
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "lines": 81725,
+      "commits": 3357,
+      "deletions": 183013,
+      "topAuthors": [
+        {
+          "name": "Nguyễn Thái Ngọc Duy",
+          "lines": 9487
+        },
+        {
+          "name": "Elijah Newren",
+          "lines": 7865
+        },
+        {
+          "name": "Changwoo Ryu",
+          "lines": 6144
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/ko.po",
+          "lines": 6142
+        },
+        {
+          "path": "t/t6423-merge-rename-directories.sh",
+          "lines": 4173
+        },
+        {
+          "path": "sequencer.c",
+          "lines": 1590
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "lines": 120944,
+      "commits": 2720,
+      "deletions": 176899,
+      "topAuthors": [
+        {
+          "name": "Jimmy Angelakos",
+          "lines": 25964
+        },
+        {
+          "name": "Alessandro Menti",
+          "lines": 22300
+        },
+        {
+          "name": "Jeff Hostetler",
+          "lines": 7051
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/el.po",
+          "lines": 25960
+        },
+        {
+          "path": "po/it.po",
+          "lines": 22299
+        },
+        {
+          "path": "po/zh_TW.po",
+          "lines": 5789
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "lines": 85212,
+      "commits": 2578,
+      "deletions": 234009,
+      "topAuthors": [
+        {
+          "name": "Daniel Santos",
+          "lines": 12496
+        },
+        {
+          "name": "Alessandro Menti",
+          "lines": 8228
+        },
+        {
+          "name": "Johannes Schindelin",
+          "lines": 7207
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/pt_PT.po",
+          "lines": 12496
+        },
+        {
+          "path": "po/it.po",
+          "lines": 8228
+        },
+        {
+          "path": "merge-ort.c",
+          "lines": 2027
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "lines": 85298,
+      "commits": 2873,
+      "deletions": 249186,
+      "topAuthors": [
+        {
+          "name": "Bagas Sanjaya",
+          "lines": 8158
+        },
+        {
+          "name": "Elijah Newren",
+          "lines": 7482
+        },
+        {
+          "name": "Ævar Arnfjörð Bjarmason",
+          "lines": 7287
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/id.po",
+          "lines": 8033
+        },
+        {
+          "path": "po/pt_PT.po",
+          "lines": 6860
+        },
+        {
+          "path": "merge-ort.c",
+          "lines": 3207
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "lines": 235598,
+      "commits": 2516,
+      "deletions": 378060,
+      "topAuthors": [
+        {
+          "name": "Bagas Sanjaya",
+          "lines": 21343
+        },
+        {
+          "name": "Yi-Jyun Pan",
+          "lines": 20332
+        },
+        {
+          "name": "Fangyi Zhou",
+          "lines": 20103
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/id.po",
+          "lines": 21353
+        },
+        {
+          "path": "po/zh_TW.po",
+          "lines": 20332
+        },
+        {
+          "path": "po/zh_CN.po",
+          "lines": 20100
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "lines": 80999,
+      "commits": 2047,
+      "deletions": 50936,
+      "topAuthors": [
+        {
+          "name": "Arkadii Yakovets",
+          "lines": 25060
+        },
+        {
+          "name": "Elijah Newren",
+          "lines": 5607
+        },
+        {
+          "name": "Junio C Hamano",
+          "lines": 3854
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/uk.po",
+          "lines": 25054
+        },
+        {
+          "path": "po/sv.po",
+          "lines": 2730
+        },
+        {
+          "path": "po/ru.po",
+          "lines": 2035
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "lines": 96843,
+      "commits": 2837,
+      "deletions": 58849,
+      "topAuthors": [
+        {
+          "name": "Patrick Steinhardt",
+          "lines": 27532
+        },
+        {
+          "name": "Jordi Mas",
+          "lines": 8196
+        },
+        {
+          "name": "Vũ Tiến Hưng",
+          "lines": 6988
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/ca.po",
+          "lines": 8194
+        },
+        {
+          "path": "po/vi.po",
+          "lines": 6983
+        },
+        {
+          "path": "refs/reftable-backend.c",
+          "lines": 2729
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "lines": 90136,
+      "commits": 2533,
+      "deletions": 83583,
+      "topAuthors": [
+        {
+          "name": "Patrick Steinhardt",
+          "lines": 16049
+        },
+        {
+          "name": "Jean-Noël Avila",
+          "lines": 5352
+        },
+        {
+          "name": "Junio C Hamano",
+          "lines": 5341
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/vi.po",
+          "lines": 3202
+        },
+        {
+          "path": "po/zh_TW.po",
+          "lines": 3113
+        },
+        {
+          "path": "po/zh_CN.po",
+          "lines": 3052
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "lines": 188141,
+      "commits": 2784,
+      "deletions": 66966,
+      "topAuthors": [
+        {
+          "name": "Daniel Pereira",
+          "lines": 32162
+        },
+        {
+          "name": "Stéfan Driaan Turvey",
+          "lines": 31872
+        },
+        {
+          "name": "Patrick Steinhardt",
+          "lines": 22478
+        }
+      ],
+      "topFiles": [
+        {
+          "path": "po/pt_BR.po",
+          "lines": 32158
+        },
+        {
+          "path": "po/af.po",
+          "lines": 31867
+        },
+        {
+          "path": "po/ca.po",
+          "lines": 6477
+        }
+      ]
+    }
+  ],
+  "oldest": {
+    "time": 1112911993,
+    "sha": "e83c5163316f89bfbde7d9ab23ca2e25604af290",
+    "file": "builtin/read-tree.c",
+    "line": 294,
+    "author": "Linus Torvalds",
+    "summary": "Initial revision of \"git\", the information manager from hell",
+    "text": "return 0;"
+  },
+  "medianTime": 1589521896,
+  "theseus": 0.013846329675484876,
+  "fossils": [
+    {
+      "path": "contrib/emacs/git.el",
+      "born": 1140281449,
+      "died": 1747041599,
+      "sha": "95bc4474190515ca03ebe8719951949ecef73a6c",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"emacs\" directory"
+    },
+    {
+      "path": "t/t4013/diff.diff-tree_-p_master",
+      "born": 1151354812,
+      "died": 1757518141,
+      "sha": "877176e0b01ea6aff551fa80734116a45748c6a3",
+      "author": "Phillip Wood",
+      "subject": "t4013: switch default branch name to main"
+    },
+    {
+      "path": "t/t4013/diff.diff-tree_master",
+      "born": 1151354812,
+      "died": 1757518141,
+      "sha": "877176e0b01ea6aff551fa80734116a45748c6a3",
+      "author": "Phillip Wood",
+      "subject": "t4013: switch default branch name to main"
+    },
+    {
+      "path": "contrib/remotes2config.sh",
+      "born": 1146662846,
+      "died": 1747041591,
+      "sha": "a8f959cbf6581a6b124a502139c8d750a2fa6a0e",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"remotes2config.sh\""
+    },
+    {
+      "path": "contrib/emacs/git-blame.el",
+      "born": 1170714148,
+      "died": 1747041599,
+      "sha": "95bc4474190515ca03ebe8719951949ecef73a6c",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"emacs\" directory"
+    },
+    {
+      "path": "Documentation/cmd-list.perl",
+      "born": 1169164933,
+      "died": 1744805770,
+      "sha": "a7fa5b2f0ccb567a5a6afedece113f207902fa6f",
+      "author": "Patrick Steinhardt",
+      "subject": "Documentation: stop depending on Perl to generate command list"
+    },
+    {
+      "path": "compat/mkdtemp.c",
+      "born": 1192910629,
+      "died": 1765028139,
+      "sha": "10bba537c4c23e713af05be700748c6a3c25bf68",
+      "author": "René Scharfe",
+      "subject": "compat: remove gitmkdtemp()"
+    },
+    {
+      "path": "contrib/workdir/git-new-workdir",
+      "born": 1174950932,
+      "died": 1747041600,
+      "sha": "15405cd325be6f51bea1115be6cc842d5b06f59d",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"git-new-workdir\""
+    },
+    {
+      "path": "contrib/hooks/post-receive-email",
+      "born": 1175282186,
+      "died": 1747041595,
+      "sha": "9a19b79e7599432754cab22b29a0ad3291b3d455",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"hooks\" directory"
+    },
+    {
+      "path": "cache.h",
+      "born": 1112911993,
+      "died": 1684218837,
+      "sha": "bc5c5ec0446895f5c4139cd470066beb3c4ac6d5",
+      "author": "Elijah Newren",
+      "subject": "cache.h: remove this no-longer-used header"
+    },
+    {
+      "path": "contrib/hooks/update-paranoid",
+      "born": 1177049327,
+      "died": 1747041595,
+      "sha": "9a19b79e7599432754cab22b29a0ad3291b3d455",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"hooks\" directory"
+    },
+    {
+      "path": "Documentation/user-manual.conf",
+      "born": 1168215829,
+      "died": 1735307973,
+      "sha": "851ecc4290cbdb57f36f10b77da9c1ae13c10469",
+      "author": "Patrick Steinhardt",
+      "subject": "Documentation: inline user-manual.conf"
+    },
+    {
+      "path": "macosx/AppMain.tcl",
+      "born": 1190874651,
+      "died": 1753949186,
+      "sha": "df41037be019863d1de86e5bacce91d7218758b1",
+      "author": "Carlo Marcelo Arenas Belón",
+      "subject": "git-gui: retire Git Gui.app"
+    },
+    {
+      "path": "macosx/Info.plist",
+      "born": 1190874651,
+      "died": 1753949186,
+      "sha": "df41037be019863d1de86e5bacce91d7218758b1",
+      "author": "Carlo Marcelo Arenas Belón",
+      "subject": "git-gui: retire Git Gui.app"
+    },
+    {
+      "path": "macosx/git-gui.icns",
+      "born": 1190874651,
+      "died": 1753949186,
+      "sha": "df41037be019863d1de86e5bacce91d7218758b1",
+      "author": "Carlo Marcelo Arenas Belón",
+      "subject": "git-gui: retire Git Gui.app"
+    },
+    {
+      "path": "contrib/stats/git-common-hash",
+      "born": 1184226018,
+      "died": 1747041601,
+      "sha": "af2a4b3eb75ca794514dd1e65f90f5d3417c34a0",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove some scripts in \"stats\" directory"
+    },
+    {
+      "path": "contrib/stats/mailmap.pl",
+      "born": 1184445789,
+      "died": 1747041601,
+      "sha": "af2a4b3eb75ca794514dd1e65f90f5d3417c34a0",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove some scripts in \"stats\" directory"
+    },
+    {
+      "path": "Documentation/fix-texi.perl",
+      "born": 1186395777,
+      "died": 1744805769,
+      "sha": "521c98840b6ce5503f771600493f522be3677232",
+      "author": "Patrick Steinhardt",
+      "subject": "Documentation: stop depending on Perl to massage user manual"
+    },
+    {
+      "path": "contrib/hooks/setgitperms.perl",
+      "born": 1189529944,
+      "died": 1747041595,
+      "sha": "9a19b79e7599432754cab22b29a0ad3291b3d455",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"hooks\" directory"
+    },
+    {
+      "path": "po/git-gui.pot",
+      "born": 1185066738,
+      "died": 1735048028,
+      "sha": "295de106db0315f230a560c47555e79989cd5b6f",
+      "author": "Johannes Sixt",
+      "subject": "git-gui: treat the message template file as a built file"
+    },
+    {
+      "path": "ppc/sha1.c",
+      "born": 1114236523,
+      "died": 1661937523,
+      "sha": "9dc523aa0e20271cfe1474bef9fafbe62b7ff603",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Makefile + hash.h: remove PPC_SHA1 implementation"
+    },
+    {
+      "path": "ppc/sha1.h",
+      "born": 1114236523,
+      "died": 1661937523,
+      "sha": "9dc523aa0e20271cfe1474bef9fafbe62b7ff603",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Makefile + hash.h: remove PPC_SHA1 implementation"
+    },
+    {
+      "path": "ppc/sha1ppc.S",
+      "born": 1114236523,
+      "died": 1661937523,
+      "sha": "9dc523aa0e20271cfe1474bef9fafbe62b7ff603",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Makefile + hash.h: remove PPC_SHA1 implementation"
+    },
+    {
+      "path": "git-bisect.sh",
+      "born": 1122743300,
+      "died": 1668504762,
+      "sha": "049141dce971bdbb85b3c6d12aae7254e7ddbe68",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "bisect; remove unused \"git-bisect.sh\" and \".gitignore\" entry"
+    },
+    {
+      "path": "contrib/hg-to-git/hg-to-git.py",
+      "born": 1168639023,
+      "died": 1710928104,
+      "sha": "ba155b5cb7cdad1c2cdaf5aa9ff01adb4226aa3f",
+      "author": "Jeff King",
+      "subject": "contrib: drop hg-to-git script"
+    },
+    {
+      "path": "contrib/hg-to-git/hg-to-git.txt",
+      "born": 1168639023,
+      "died": 1710928104,
+      "sha": "ba155b5cb7cdad1c2cdaf5aa9ff01adb4226aa3f",
+      "author": "Jeff King",
+      "subject": "contrib: drop hg-to-git script"
+    },
+    {
+      "path": "merge-recursive.h",
+      "born": 1202402405,
+      "died": 1744127320,
+      "sha": "ad45b327c0a13718ed5955319d1e735025676cc8",
+      "author": "Elijah Newren",
+      "subject": "merge-recursive.[ch]: thoroughly debug these"
+    },
+    {
+      "path": "contrib/hooks/pre-auto-gc-battery",
+      "born": 1207164911,
+      "died": 1747041595,
+      "sha": "9a19b79e7599432754cab22b29a0ad3291b3d455",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"hooks\" directory"
+    },
+    {
+      "path": "Documentation/.gitattributes",
+      "born": 1202700874,
+      "died": 1741034641,
+      "sha": "7d90a272ac4f9a2755d7b4f5807d670e0212e70f",
+      "author": "Todd Zullinger",
+      "subject": "doc: remove unneeded .gitattributes"
+    },
+    {
+      "path": "compat/nedmalloc/License.txt",
+      "born": 1243786523,
+      "died": 1778244658,
+      "sha": "0b725501100547a8b9a4b8407bce479663af476a",
+      "author": "Johannes Schindelin",
+      "subject": "mingw: remove the vendored compat/nedmalloc/ subtree"
+    },
+    {
+      "path": "compat/nedmalloc/Readme.txt",
+      "born": 1243786523,
+      "died": 1778244658,
+      "sha": "0b725501100547a8b9a4b8407bce479663af476a",
+      "author": "Johannes Schindelin",
+      "subject": "mingw: remove the vendored compat/nedmalloc/ subtree"
+    },
+    {
+      "path": "compat/nedmalloc/malloc.c.h",
+      "born": 1243786523,
+      "died": 1778244658,
+      "sha": "0b725501100547a8b9a4b8407bce479663af476a",
+      "author": "Johannes Schindelin",
+      "subject": "mingw: remove the vendored compat/nedmalloc/ subtree"
+    },
+    {
+      "path": "compat/nedmalloc/nedmalloc.c",
+      "born": 1243786523,
+      "died": 1778244658,
+      "sha": "0b725501100547a8b9a4b8407bce479663af476a",
+      "author": "Johannes Schindelin",
+      "subject": "mingw: remove the vendored compat/nedmalloc/ subtree"
+    },
+    {
+      "path": "compat/nedmalloc/nedmalloc.h",
+      "born": 1243786523,
+      "died": 1778244658,
+      "sha": "0b725501100547a8b9a4b8407bce479663af476a",
+      "author": "Johannes Schindelin",
+      "subject": "mingw: remove the vendored compat/nedmalloc/ subtree"
+    },
+    {
+      "path": "contrib/thunderbird-patch-inline/README",
+      "born": 1213917693,
+      "died": 1747041594,
+      "sha": "5e16d46ba49a28bb125f146251d707419825d6ea",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"thunderbird-patch-inline\""
+    },
+    {
+      "path": "contrib/thunderbird-patch-inline/appp.sh",
+      "born": 1213917693,
+      "died": 1747041594,
+      "sha": "5e16d46ba49a28bb125f146251d707419825d6ea",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"thunderbird-patch-inline\""
+    },
+    {
+      "path": "merge-recursive.c",
+      "born": 1218559514,
+      "died": 1744127320,
+      "sha": "ad45b327c0a13718ed5955319d1e735025676cc8",
+      "author": "Elijah Newren",
+      "subject": "merge-recursive.[ch]: thoroughly debug these"
+    },
+    {
+      "path": "t/t4013/diff.diff_--dirstat_master~1_master~2",
+      "born": 1235042017,
+      "died": 1757518141,
+      "sha": "877176e0b01ea6aff551fa80734116a45748c6a3",
+      "author": "Phillip Wood",
+      "subject": "t4013: switch default branch name to main"
+    },
+    {
+      "path": "contrib/examples/README",
+      "born": 1231809582,
+      "died": 1747041592,
+      "sha": "6672b90ecec88f9f68532839731983a9bad0f260",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"examples\" directory"
+    },
+    {
+      "path": "contrib/git-resurrect.sh",
+      "born": 1233741858,
+      "died": 1747041598,
+      "sha": "bb9a9297d708827151442cba4d9f39eeede245a4",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"git-resurrect.sh\""
+    },
+    {
+      "path": "contrib/emacs/README",
+      "born": 1234780829,
+      "died": 1747041599,
+      "sha": "95bc4474190515ca03ebe8719951949ecef73a6c",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"emacs\" directory"
+    },
+    {
+      "path": "git-add--interactive.perl",
+      "born": 1165812950,
+      "died": 1675724336,
+      "sha": "20b813d7d3dc576aa58de22da2450b49116945bf",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "add: remove \"add.interactive.useBuiltin\" & Perl \"git add--interactive\""
+    },
+    {
+      "path": "contrib/buildsystems/Generators.pm",
+      "born": 1253089230,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "contrib/buildsystems/Generators/QMake.pm",
+      "born": 1253089230,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "contrib/buildsystems/Generators/Vcproj.pm",
+      "born": 1253089230,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "contrib/buildsystems/engine.pl",
+      "born": 1253089230,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "contrib/buildsystems/generate",
+      "born": 1253089230,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "contrib/buildsystems/parse.pl",
+      "born": 1253089230,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "git-parse-remote.sh",
+      "born": 1124531544,
+      "died": 1605356492,
+      "sha": "a89a2fbfccd88bc8a3c8cce8d7bc03de3830ea25",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "parse-remote: remove this now-unused library"
+    },
+    {
+      "path": "Documentation/git-parse-remote.txt",
+      "born": 1126127318,
+      "died": 1605356492,
+      "sha": "a89a2fbfccd88bc8a3c8cce8d7bc03de3830ea25",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "parse-remote: remove this now-unused library"
+    },
+    {
+      "path": "templates/branches--",
+      "born": 1257013010,
+      "died": 1733491492,
+      "sha": "ed060aa0a35f5d0e201af45c6a32c405db4c2654",
+      "author": "Patrick Steinhardt",
+      "subject": "Makefile: simplify building of templates"
+    },
+    {
+      "path": "t/helper/test-ctype.c",
+      "born": 1232207413,
+      "died": 1705055263,
+      "sha": "e875d4511c34eed952f1123401a1727b4bd583fa",
+      "author": "Achu Luma",
+      "subject": "unit-tests: rewrite t/helper/test-ctype.c as a unit test"
+    },
+    {
+      "path": "t/t4013/diff.log_-SF_master_--max-count=0",
+      "born": 1299703935,
+      "died": 1757518141,
+      "sha": "877176e0b01ea6aff551fa80734116a45748c6a3",
+      "author": "Phillip Wood",
+      "subject": "t4013: switch default branch name to main"
+    },
+    {
+      "path": "t/t4013/diff.log_-SF_master_--max-count=1",
+      "born": 1299703935,
+      "died": 1757518141,
+      "sha": "877176e0b01ea6aff551fa80734116a45748c6a3",
+      "author": "Phillip Wood",
+      "subject": "t4013: switch default branch name to main"
+    },
+    {
+      "path": "t/t1021-rerere-in-workdir.sh",
+      "born": 1299801770,
+      "died": 1747041600,
+      "sha": "15405cd325be6f51bea1115be6cc842d5b06f59d",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"git-new-workdir\""
+    },
+    {
+      "path": "t/helper/test-index-version.c",
+      "born": 1250776016,
+      "died": 1694547155,
+      "sha": "83708f80fc5fc7202df0bf3c0951f85d31249fe3",
+      "author": "Junio C Hamano",
+      "subject": "test-tool: retire \"index-version\""
+    },
+    {
+      "path": "Documentation/manpage-base.xsl",
+      "born": 1146230106,
+      "died": 1585487889,
+      "sha": "f7421a14387e4d4e45e2ce579dc941f33e4ff8d9",
+      "author": "Martin Ågren",
+      "subject": "manpage-normal.xsl: fold in manpage-base.xsl"
+    },
+    {
+      "path": "bulk-checkin.c",
+      "born": 1319838520,
+      "died": 1758047376,
+      "sha": "78839e9cdead363d10190a009783c2d18149cc54",
+      "author": "Justin Tobler",
+      "subject": "object-file: relocate ODB transaction code"
+    },
+    {
+      "path": "bulk-checkin.h",
+      "born": 1319838520,
+      "died": 1758047376,
+      "sha": "78839e9cdead363d10190a009783c2d18149cc54",
+      "author": "Justin Tobler",
+      "subject": "object-file: relocate ODB transaction code"
+    },
+    {
+      "path": "check_bindir",
+      "born": 1196266917,
+      "died": 1630914933,
+      "sha": "72b113e5621febe5d5138f73e464a4962b3b7851",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Makefile: remove the check_bindir script"
+    },
+    {
+      "path": "git-legacy-rebase.sh",
+      "born": 1119691423,
+      "died": 1552906912,
+      "sha": "d03ebd411c651641eab823f0807705f4af65c9b1",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "rebase: remove the rebase.useBuiltin setting"
+    },
+    {
+      "path": "contrib/mw-to-git/git-remote-mediawiki.perl",
+      "born": 1314896095,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/git-remote-mediawiki.txt",
+      "born": 1314896095,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "t/t5515/fetch.master_remote-glob",
+      "born": 1173082179,
+      "died": 1604361305,
+      "sha": "384e08ddf32700060d90a8b720b4a9088d9546de",
+      "author": "Johannes Schindelin",
+      "subject": "t5515: use `main` as the name of the main branch for testing (part 2)"
+    },
+    {
+      "path": "t/t2000-checkout-cache-clash.sh",
+      "born": 1116049962,
+      "died": 1540266817,
+      "sha": "b684062f889ae71f5887d04788b7c5d2afba720e",
+      "author": "Stephen P. Smith",
+      "subject": "t2000: rename and combine checkout clash tests"
+    },
+    {
+      "path": "t/t2001-checkout-cache-clash.sh",
+      "born": 1116049962,
+      "died": 1540266817,
+      "sha": "b684062f889ae71f5887d04788b7c5d2afba720e",
+      "author": "Stephen P. Smith",
+      "subject": "t2000: rename and combine checkout clash tests"
+    },
+    {
+      "path": "Documentation/manpage-quote-apos.xsl",
+      "born": 1256199546,
+      "died": 1679338847,
+      "sha": "ee6ad78260e75bd803f87c371db5912490a0d788",
+      "author": "Felipe Contreras",
+      "subject": "doc: remove GNU troff workaround"
+    },
+    {
+      "path": "Documentation/manpage-base-url.xsl.in",
+      "born": 1259949201,
+      "died": 1679443695,
+      "sha": "092df21dfca2b53e459947931245cb0e06d35ca8",
+      "author": "Felipe Contreras",
+      "subject": "doc: remove manpage-base-url workaround"
+    },
+    {
+      "path": "contrib/persistent-https/LICENSE",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "contrib/persistent-https/Makefile",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "contrib/persistent-https/README",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "contrib/persistent-https/client.go",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "contrib/persistent-https/main.go",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "contrib/persistent-https/proxy.go",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "contrib/persistent-https/socket.go",
+      "born": 1338328320,
+      "died": 1747041597,
+      "sha": "1248fb08d7e87911487fefb9f514d39eb5f4ddcb",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"persistent-https\" remote helper"
+    },
+    {
+      "path": "t/t3409-rebase-preserve-merges.sh",
+      "born": 1222720137,
+      "died": 1631048704,
+      "sha": "aa4df107e72a7a8bd2f149ecb58edfe9dde8576b",
+      "author": "Johannes Schindelin",
+      "subject": "tests: stop testing `git rebase --preserve-merges`"
+    },
+    {
+      "path": "contrib/examples/git-pull.sh",
+      "born": 1113851710,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "t/t3410-rebase-preserve-dropped-merges.sh",
+      "born": 1223267212,
+      "died": 1631048704,
+      "sha": "aa4df107e72a7a8bd2f149ecb58edfe9dde8576b",
+      "author": "Johannes Schindelin",
+      "subject": "tests: stop testing `git rebase --preserve-merges`"
+    },
+    {
+      "path": "contrib/examples/git-tag.sh",
+      "born": 1114467833,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "t/t3411-rebase-preserve-around-merges.sh",
+      "born": 1224056674,
+      "died": 1631048704,
+      "sha": "aa4df107e72a7a8bd2f149ecb58edfe9dde8576b",
+      "author": "Johannes Schindelin",
+      "subject": "tests: stop testing `git rebase --preserve-merges`"
+    },
+    {
+      "path": "contrib/examples/git-resolve.sh",
+      "born": 1115318610,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/mw-to-git/t/.gitignore",
+      "born": 1341568984,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/install-wiki.sh",
+      "born": 1341568984,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/test-gitmw-lib.sh",
+      "born": 1341568984,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/test.config",
+      "born": 1341568984,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/Makefile",
+      "born": 1341568985,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/Makefile",
+      "born": 1341568985,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/README",
+      "born": 1341568985,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/test-gitmw.pl",
+      "born": 1341568985,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/t9360-mw-to-git-clone.sh",
+      "born": 1341568986,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/push-pull-tests.sh",
+      "born": 1341568987,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/t9361-mw-to-git-push-pull.sh",
+      "born": 1341568987,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/t9362-mw-to-git-utf8.sh",
+      "born": 1341568988,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/t9363-mw-to-git-export-import.sh",
+      "born": 1341568990,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/t/t9364-pull-by-rev.sh",
+      "born": 1341568994,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/examples/git-fetch.sh",
+      "born": 1116785004,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-commit.sh",
+      "born": 1117482660,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "t/t0063-string-list.sh",
+      "born": 1347458683,
+      "died": 1751171321,
+      "sha": "6e5b26c3ff639211147ccb2b1ca681c768b8db11",
+      "author": "shejialuo",
+      "subject": "u-string-list: move \"remove duplicates\" test to \"u-string-list.c\""
+    },
+    {
+      "path": "contrib/examples/git-reset.sh",
+      "born": 1118800565,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-checkout.sh",
+      "born": 1119372457,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-clone.sh",
+      "born": 1119491383,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-verify-tag.sh",
+      "born": 1119832727,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-repack.sh",
+      "born": 1120423081,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-ls-remote.sh",
+      "born": 1122166466,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "t/t5515/refs.master_.._.git_tag_tag-one_tag_tag-three",
+      "born": 1206519427,
+      "died": 1604361306,
+      "sha": "70bc132c96846a2fe96b9674055338892d71bbb5",
+      "author": "Johannes Schindelin",
+      "subject": "t5515: use `main` as the name of the main branch for testing (part 3)"
+    },
+    {
+      "path": "contrib/examples/git-merge.sh",
+      "born": 1126212432,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "check-racy.c",
+      "born": 1155703087,
+      "died": 1550834877,
+      "sha": "c271dc28fd718655be8609c931b92833cc8f8c79",
+      "author": "Nguyễn Thái Ngọc Duy",
+      "subject": "Delete check-racy.c"
+    },
+    {
+      "path": "contrib/remote-helpers/git-remote-hg",
+      "born": 1351995203,
+      "died": 1747041593,
+      "sha": "9a5e587d47c8d973d34842c24b57aae0585520bf",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove remote-helper stubs"
+    },
+    {
+      "path": "contrib/remote-helpers/git-remote-bzr",
+      "born": 1352643592,
+      "died": 1747041593,
+      "sha": "9a5e587d47c8d973d34842c24b57aae0585520bf",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove remote-helper stubs"
+    },
+    {
+      "path": "contrib/examples/git-am.sh",
+      "born": 1128681858,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-svnimport.perl",
+      "born": 1128937243,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-svnimport.txt",
+      "born": 1128937243,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-merge-ours.sh",
+      "born": 1130902489,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/mw-to-git/.gitignore",
+      "born": 1360344677,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "Documentation/manpage-1.72.xsl",
+      "born": 1202162480,
+      "died": 1585487887,
+      "sha": "388f5b52b0093f83957f1b4f42718d3adb0e6f72",
+      "author": "Martin Ågren",
+      "subject": "Doc: drop support for docbook-xsl before 1.73.0"
+    },
+    {
+      "path": "t/t3414-rebase-preserve-onto.sh",
+      "born": 1248280738,
+      "died": 1631048704,
+      "sha": "aa4df107e72a7a8bd2f149ecb58edfe9dde8576b",
+      "author": "Johannes Schindelin",
+      "subject": "tests: stop testing `git rebase --preserve-merges`"
+    },
+    {
+      "path": "contrib/emacs/.gitignore",
+      "born": 1141575271,
+      "died": 1523479325,
+      "sha": "6d5ed4836db94c07498e34ddebc31abbe532c8e1",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "git{,-blame}.el: remove old bitrotting Emacs code"
+    },
+    {
+      "path": "contrib/emacs/Makefile",
+      "born": 1141575271,
+      "died": 1523479325,
+      "sha": "6d5ed4836db94c07498e34ddebc31abbe532c8e1",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "git{,-blame}.el: remove old bitrotting Emacs code"
+    },
+    {
+      "path": "Documentation/technical/api-tree-walking.txt",
+      "born": 1195976884,
+      "died": 1574024697,
+      "sha": "bbcfa3002a6534613d8b74ecac0e19876dbfc2d3",
+      "author": "Heba Waly",
+      "subject": "tree-walk: move doc to tree-walk.h"
+    },
+    {
+      "path": "Documentation/technical/api-run-command.txt",
+      "born": 1195976884,
+      "died": 1574024695,
+      "sha": "4c4066d95d861808f655cd29bf68aa45c0f02d19",
+      "author": "Heba Waly",
+      "subject": "run-command: move doc to run-command.h"
+    },
+    {
+      "path": "Documentation/technical/api-allocation-growing.txt",
+      "born": 1195976884,
+      "died": 1574024691,
+      "sha": "13aa9c8b708dd65f32ac12f8b2faa48f5a89f07d",
+      "author": "Heba Waly",
+      "subject": "cache: move doc to cache.h"
+    },
+    {
+      "path": "Documentation/technical/api-setup.txt",
+      "born": 1195976884,
+      "died": 1574024689,
+      "sha": "19ef3ddd36cdd426c35523a420c78e13a36b6f99",
+      "author": "Heba Waly",
+      "subject": "pathspec: move doc to pathspec.h"
+    },
+    {
+      "path": "Documentation/technical/api-revision-walking.txt",
+      "born": 1195976884,
+      "died": 1574024688,
+      "sha": "301d595e7271662d2e8456d1ef68ede09b5b99a6",
+      "author": "Heba Waly",
+      "subject": "revision: move doc to revision.h"
+    },
+    {
+      "path": "Documentation/technical/api-gitattributes.txt",
+      "born": 1195976884,
+      "died": 1574024687,
+      "sha": "3a1b3415d9330cbe3d3cce125b971dff96d0aa4c",
+      "author": "Heba Waly",
+      "subject": "attr: move doc to attr.h"
+    },
+    {
+      "path": "Documentation/technical/api-directory-listing.txt",
+      "born": 1195976884,
+      "died": 1574024681,
+      "sha": "266f03eccd36b84c88206aa6d18b163223294229",
+      "author": "Heba Waly",
+      "subject": "dir: move doc to dir.h"
+    },
+    {
+      "path": "Documentation/technical/api-diff.txt",
+      "born": 1195976884,
+      "died": 1574024680,
+      "sha": "13c4d7eb228ea29dba77f8800daf2bd0ac54755a",
+      "author": "Heba Waly",
+      "subject": "diff: move doc to diff.h and diffcore.h"
+    },
+    {
+      "path": "contrib/examples/git-clean.sh",
+      "born": 1144216848,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "Documentation/technical/api-grep.txt",
+      "born": 1195976884,
+      "died": 1571916551,
+      "sha": "7b4fb434b410358b7a70ef772463292e18bf6c30",
+      "author": "Heba Waly",
+      "subject": "documentation: remove empty doc files"
+    },
+    {
+      "path": "Documentation/technical/api-object-access.txt",
+      "born": 1195976884,
+      "died": 1571916551,
+      "sha": "7b4fb434b410358b7a70ef772463292e18bf6c30",
+      "author": "Heba Waly",
+      "subject": "documentation: remove empty doc files"
+    },
+    {
+      "path": "Documentation/technical/api-quote.txt",
+      "born": 1195976884,
+      "died": 1571916551,
+      "sha": "7b4fb434b410358b7a70ef772463292e18bf6c30",
+      "author": "Heba Waly",
+      "subject": "documentation: remove empty doc files"
+    },
+    {
+      "path": "Documentation/technical/api-xdiff-interface.txt",
+      "born": 1195976884,
+      "died": 1571916551,
+      "sha": "7b4fb434b410358b7a70ef772463292e18bf6c30",
+      "author": "Heba Waly",
+      "subject": "documentation: remove empty doc files"
+    },
+    {
+      "path": "contrib/mw-to-git/.perlcriticrc",
+      "born": 1371217837,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/Git/Mediawiki.pm",
+      "born": 1372970334,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/bin-wrapper/git",
+      "born": 1372970336,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/mw-to-git/git-mw.perl",
+      "born": 1372970339,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/hooks/multimail/README.Git",
+      "born": 1373789342,
+      "died": 1747041595,
+      "sha": "9a19b79e7599432754cab22b29a0ad3291b3d455",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"hooks\" directory"
+    },
+    {
+      "path": "contrib/convert-objects/convert-objects.c",
+      "born": 1113984646,
+      "died": 1484857781,
+      "sha": "c9a98ddc26175b29a4081ff3a55dcf054b76245b",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove git-convert-objects"
+    },
+    {
+      "path": "Documentation/technical/api-remote.txt",
+      "born": 1203407531,
+      "died": 1574024685,
+      "sha": "d27eb356bf253be763ab08733fae723adda27e1c",
+      "author": "Heba Waly",
+      "subject": "remote: move doc to remote.h and refspec.h"
+    },
+    {
+      "path": "contrib/convert-objects/git-convert-objects.txt",
+      "born": 1115760750,
+      "died": 1484857781,
+      "sha": "c9a98ddc26175b29a4081ff3a55dcf054b76245b",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove git-convert-objects"
+    },
+    {
+      "path": "git-stash.sh",
+      "born": 1183181829,
+      "died": 1551136588,
+      "sha": "40af14683432285b94407e8488eab6942d0779dc",
+      "author": "Paul-Sebastian Ungureanu",
+      "subject": "stash: convert `stash--helper.c` into `stash.c`"
+    },
+    {
+      "path": "contrib/mw-to-git/t/t9365-continuing-queries.sh",
+      "born": 1380051150,
+      "died": 1747041596,
+      "sha": "21b4f9009dd5a03e8c16d2c9473c896cff791001",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"mw-to-git\""
+    },
+    {
+      "path": "contrib/examples/git-relink.perl",
+      "born": 1119809716,
+      "died": 1485384203,
+      "sha": "e0ae5b67a804463277ab7398f8d7557133e2c3db",
+      "author": "Junio C Hamano",
+      "subject": "relink: really remove the command"
+    },
+    {
+      "path": "Documentation/technical/api-history-graph.txt",
+      "born": 1209897413,
+      "died": 1574024682,
+      "sha": "3f1480b745b70e9f7c0629b58a98ddcb516490bb",
+      "author": "Heba Waly",
+      "subject": "graph: move doc to graph.h and graph.c"
+    },
+    {
+      "path": "perl/Makefile.PL",
+      "born": 1151116469,
+      "died": 1512940413,
+      "sha": "20d2a30f8ffe14deb09b4e6fc7b70ead53b315f0",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Makefile: replace perl/Makefile.PL with simple make rules"
+    },
+    {
+      "path": "contrib/examples/git-relink.txt",
+      "born": 1124786987,
+      "died": 1485384203,
+      "sha": "e0ae5b67a804463277ab7398f8d7557133e2c3db",
+      "author": "Junio C Hamano",
+      "subject": "relink: really remove the command"
+    },
+    {
+      "path": "git-rebase--interactive.sh",
+      "born": 1182730274,
+      "died": 1538085369,
+      "sha": "cf808208ec09727d993d670619c517bdcb00ca2b",
+      "author": "Alban Gruin",
+      "subject": "rebase -i: remove git-rebase--interactive.sh"
+    },
+    {
+      "path": "contrib/examples/git-gc.sh",
+      "born": 1167203879,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-remote.perl",
+      "born": 1167855184,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/builtin-fetch--tool.c",
+      "born": 1168935804,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "t/helper/test-urlmatch-normalization.c",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110-urlmatch-normalization.sh",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/README",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-1",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-10",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-11",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-2",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-3",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-4",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-5",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-6",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-7",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-8",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "t/t0110/url-9",
+      "born": 1375734036,
+      "died": 1724167187,
+      "sha": "05026637f3ed0787f15c27da9142896596cc6873",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate t0110-urlmatch-normalization to the new framework"
+    },
+    {
+      "path": "perl/Makefile",
+      "born": 1165225804,
+      "died": 1512940413,
+      "sha": "20d2a30f8ffe14deb09b4e6fc7b70ead53b315f0",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Makefile: replace perl/Makefile.PL with simple make rules"
+    },
+    {
+      "path": "Documentation/manpage-suppress-sp.xsl",
+      "born": 1238575834,
+      "died": 1585487885,
+      "sha": "def3ce00aebc3d30df34393518a38f334875a4c3",
+      "author": "Martin Ågren",
+      "subject": "Doc: drop support for docbook-xsl before 1.71.1"
+    },
+    {
+      "path": "contrib/remote-helpers/README",
+      "born": 1400191096,
+      "died": 1747041593,
+      "sha": "9a5e587d47c8d973d34842c24b57aae0585520bf",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove remote-helper stubs"
+    },
+    {
+      "path": "contrib/gitview/gitview",
+      "born": 1140171031,
+      "died": 1482946117,
+      "sha": "3c87878490613c0bb8bd5a49fdafd57d388bf6a6",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove gitview"
+    },
+    {
+      "path": "contrib/gitview/gitview.txt",
+      "born": 1140180516,
+      "died": 1482946117,
+      "sha": "3c87878490613c0bb8bd5a49fdafd57d388bf6a6",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove gitview"
+    },
+    {
+      "path": "t/t0011-hashmap.sh",
+      "born": 1384456674,
+      "died": 1722692089,
+      "sha": "3469a23659d8197190d2765cf9f31dec5ab602fa",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: port helper/test-hashmap.c to unit-tests/t-hashmap.c"
+    },
+    {
+      "path": "contrib/credential/gnome-keyring/.gitignore",
+      "born": 1345741065,
+      "died": 1682956437,
+      "sha": "048b673d7279d71dfdda486cf97893a3ec082dfe",
+      "author": "Taylor Blau",
+      "subject": "contrib/credential: remove 'gnome-keyring' credential helper"
+    },
+    {
+      "path": "contrib/credential/gnome-keyring/Makefile",
+      "born": 1345741065,
+      "died": 1682956437,
+      "sha": "048b673d7279d71dfdda486cf97893a3ec082dfe",
+      "author": "Taylor Blau",
+      "subject": "contrib/credential: remove 'gnome-keyring' credential helper"
+    },
+    {
+      "path": "contrib/credential/gnome-keyring/git-credential-gnome-keyring.c",
+      "born": 1345741065,
+      "died": 1682956437,
+      "sha": "048b673d7279d71dfdda486cf97893a3ec082dfe",
+      "author": "Taylor Blau",
+      "subject": "contrib/credential: remove 'gnome-keyring' credential helper"
+    },
+    {
+      "path": "t/helper/test-prio-queue.c",
+      "born": 1370571230,
+      "died": 1705865325,
+      "sha": "808b77e5d47094ac8178b08d4c20e4893485bfca",
+      "author": "Chandra Pratap",
+      "subject": "tests: move t0009-prio-queue.sh to the new unit testing framework"
+    },
+    {
+      "path": "t/t0009-prio-queue.sh",
+      "born": 1370571230,
+      "died": 1705865325,
+      "sha": "808b77e5d47094ac8178b08d4c20e4893485bfca",
+      "author": "Chandra Pratap",
+      "subject": "tests: move t0009-prio-queue.sh to the new unit testing framework"
+    },
+    {
+      "path": "vcs-svn/line_buffer.h",
+      "born": 1281393583,
+      "died": 1615732659,
+      "sha": "8588aa86574dce01d26e7706c9a1152aaf4a1acb",
+      "author": "René Scharfe",
+      "subject": "vcs-svn: remove header files as well"
+    },
+    {
+      "path": "vcs-svn/fast_export.h",
+      "born": 1281394090,
+      "died": 1615732659,
+      "sha": "8588aa86574dce01d26e7706c9a1152aaf4a1acb",
+      "author": "René Scharfe",
+      "subject": "vcs-svn: remove header files as well"
+    },
+    {
+      "path": "vcs-svn/svndump.h",
+      "born": 1281394500,
+      "died": 1615732659,
+      "sha": "8588aa86574dce01d26e7706c9a1152aaf4a1acb",
+      "author": "René Scharfe",
+      "subject": "vcs-svn: remove header files as well"
+    },
+    {
+      "path": "git.spec.in",
+      "born": 1132205564,
+      "died": 1459838561,
+      "sha": "ab214331cf8c73f8f77540aa996eb8b4938237f2",
+      "author": "Junio C Hamano",
+      "subject": "Makefile: stop pretending to support rpmbuild"
+    },
+    {
+      "path": "mergesort.c",
+      "born": 1333231811,
+      "died": 1657990958,
+      "sha": "0f1eb7d6e976c64c0016d4355200660ce2fdf1ec",
+      "author": "René Scharfe",
+      "subject": "mergesort: remove llist_mergesort()"
+    },
+    {
+      "path": "po/git.pot",
+      "born": 1329115079,
+      "died": 1653576631,
+      "sha": "e448263716f1c89ddcd6e5423c2c119d767b5518",
+      "author": "Jiang Xin",
+      "subject": "po/git.pot: this is now a generated file"
+    },
+    {
+      "path": "contrib/examples/git-revert.sh",
+      "born": 1198719480,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "vcs-svn/svndiff.h",
+      "born": 1293275492,
+      "died": 1615732659,
+      "sha": "8588aa86574dce01d26e7706c9a1152aaf4a1acb",
+      "author": "René Scharfe",
+      "subject": "vcs-svn: remove header files as well"
+    },
+    {
+      "path": "vcs-svn/sliding_window.h",
+      "born": 1294026898,
+      "died": 1615732659,
+      "sha": "8588aa86574dce01d26e7706c9a1152aaf4a1acb",
+      "author": "René Scharfe",
+      "subject": "vcs-svn: remove header files as well"
+    },
+    {
+      "path": "contrib/svn-fe/.gitignore",
+      "born": 1279211139,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "contrib/svn-fe/Makefile",
+      "born": 1279211139,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "contrib/svn-fe/svn-fe.c",
+      "born": 1279211139,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "contrib/svn-fe/svn-fe.txt",
+      "born": 1279211139,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "Documentation/technical/api-decorate.txt",
+      "born": 1195976884,
+      "died": 1512692064,
+      "sha": "ddd3e3124276133d0c7e902287ab4113f660f6d7",
+      "author": "Jonathan Tan",
+      "subject": "decorate: clean up and document API"
+    },
+    {
+      "path": "contrib/examples/git-rerere.perl",
+      "born": 1205650690,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "vcs-svn/LICENSE",
+      "born": 1281391469,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "t/helper/test-line-buffer.c",
+      "born": 1281393583,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "vcs-svn/line_buffer.c",
+      "born": 1281393583,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "vcs-svn/line_buffer.txt",
+      "born": 1281393583,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "vcs-svn/fast_export.c",
+      "born": 1281394090,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "t/helper/test-svn-fe.c",
+      "born": 1281394500,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "t/t9010-svn-fe.sh",
+      "born": 1281394500,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "vcs-svn/svndump.c",
+      "born": 1281394500,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "t/helper/test-oid-array.c",
+      "born": 1412175633,
+      "died": 1725225989,
+      "sha": "a680635e05848f4428b4867b7e7ad0e07c94ae8b",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: port helper/test-oid-array.c to unit-tests/t-oid-array.c"
+    },
+    {
+      "path": "t/t0064-oid-array.sh",
+      "born": 1412175633,
+      "died": 1725225989,
+      "sha": "a680635e05848f4428b4867b7e7ad0e07c94ae8b",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: port helper/test-oid-array.c to unit-tests/t-oid-array.c"
+    },
+    {
+      "path": "Documentation/technical/api-builtin.txt",
+      "born": 1195976884,
+      "died": 1501702849,
+      "sha": "ec14d4ecb5507550e31ba0a0016eb83fcde48f3f",
+      "author": "Martin Ågren",
+      "subject": "builtin.h: take over documentation from api-builtin.txt"
+    },
+    {
+      "path": "t/t9011-svn-da.sh",
+      "born": 1293275492,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "vcs-svn/svndiff.c",
+      "born": 1293275492,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "t/t0081-line-buffer.sh",
+      "born": 1294015867,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "vcs-svn/sliding_window.c",
+      "born": 1294026898,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "generate-cmdlist.sh",
+      "born": 1141921459,
+      "died": 1432229960,
+      "sha": "527ec3980bcf9868e2b726664f13532ac73d3c3f",
+      "author": "Eric Sunshine",
+      "subject": "generate-cmdlist: parse common group commands"
+    },
+    {
+      "path": "contrib/examples/git-difftool.perl",
+      "born": 1232092802,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "Documentation/technical/api-string-list.txt",
+      "born": 1216663429,
+      "died": 1506424910,
+      "sha": "4f665f2cf3374db615bd094269e5dd6eb0811006",
+      "author": "Han-Wen Nienhuys",
+      "subject": "string-list.h: move documentation from Documentation/api/ into header"
+    },
+    {
+      "path": "t/t0205-gettext-poison.sh",
+      "born": 1321571682,
+      "died": 1611167278,
+      "sha": "d162b25f9568c0e874570dfdbdae74f767b6836b",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "tests: remove support for GIT_TEST_GETTEXT_POISON"
+    },
+    {
+      "path": "Documentation/technical/api-in-core-index.txt",
+      "born": 1195976884,
+      "died": 1484795934,
+      "sha": "830c912a0ed5d0771e9043cd51b87322230c8b6f",
+      "author": "Stefan Beller",
+      "subject": "documentation: retire unfinished documentation"
+    },
+    {
+      "path": "Documentation/technical/api-sigchain.txt",
+      "born": 1289535896,
+      "died": 1574024690,
+      "sha": "c0be43f8986b1653cb4c401e288f38b1b5d595de",
+      "author": "Heba Waly",
+      "subject": "sigchain: move doc to sigchain.h"
+    },
+    {
+      "path": "mergetools/bc3",
+      "born": 1313652226,
+      "died": 1596058272,
+      "sha": "83bbf9b92ea8a10a60f44369a200b39ce5db78cd",
+      "author": "pudinha",
+      "subject": "mergetool--lib: improve support for vimdiff-style tool variants"
+    },
+    {
+      "path": "t/t6015-rev-list-show-all-parents.sh",
+      "born": 1250649273,
+      "died": 1519255644,
+      "sha": "f74bbc8dd2637498bc07132ae6bfa6d1b88dafb0",
+      "author": "Jeff King",
+      "subject": "revision: drop --show-all option"
+    },
+    {
+      "path": "Documentation/git-tar-tree.txt",
+      "born": 1115760750,
+      "died": 1384098449,
+      "sha": "925ceccf050e2998c2b805476b529bdf5352cf74",
+      "author": "John Keeping",
+      "subject": "tar-tree: remove deprecated command"
+    },
+    {
+      "path": "contrib/examples/git-notes.sh",
+      "born": 1255083718,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "Documentation/git-peek-remote.txt",
+      "born": 1122166455,
+      "died": 1384098451,
+      "sha": "816b2c04c90ef7115581412f7b9552b848ebb6a9",
+      "author": "John Keeping",
+      "subject": "peek-remote: remove deprecated alias of ls-remote"
+    },
+    {
+      "path": "Documentation/technical/api-ref-iteration.txt",
+      "born": 1314045405,
+      "died": 1574024686,
+      "sha": "126c1ccefbeec2b3ba368146f057054352484ef4",
+      "author": "Heba Waly",
+      "subject": "refs: move doc to refs.h"
+    },
+    {
+      "path": "contrib/mw-to-git/t/install-wiki/.gitignore",
+      "born": 1341568984,
+      "died": 1600684794,
+      "sha": "1d42b4d01c95cae37e9c0ebe0ed7c9418f2d6c25",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "remote-mediawiki tests: use CLI installer"
+    },
+    {
+      "path": "contrib/mw-to-git/t/install-wiki/LocalSettings.php",
+      "born": 1341568984,
+      "died": 1600684794,
+      "sha": "1d42b4d01c95cae37e9c0ebe0ed7c9418f2d6c25",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "remote-mediawiki tests: use CLI installer"
+    },
+    {
+      "path": "contrib/mw-to-git/t/install-wiki/db_install.php",
+      "born": 1341568984,
+      "died": 1600684794,
+      "sha": "1d42b4d01c95cae37e9c0ebe0ed7c9418f2d6c25",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "remote-mediawiki tests: use CLI installer"
+    },
+    {
+      "path": "Documentation/technical/api-oid-array.txt",
+      "born": 1315951054,
+      "died": 1574024684,
+      "sha": "405c6b1fbc699a9651e3a555612fd7a31590a509",
+      "author": "Heba Waly",
+      "subject": "sha1-array: move doc to sha1-array.h"
+    },
+    {
+      "path": "Documentation/technical/api-argv-array.txt",
+      "born": 1315951077,
+      "died": 1574024692,
+      "sha": "971b1f24a2190ebe288fc6544378941a0624bb95",
+      "author": "Heba Waly",
+      "subject": "argv-array: move doc to argv-array.h"
+    },
+    {
+      "path": "contrib/workdir/.gitattributes",
+      "born": 1494334405,
+      "died": 1747041600,
+      "sha": "15405cd325be6f51bea1115be6cc842d5b06f59d",
+      "author": "Patrick Steinhardt",
+      "subject": "contrib: remove \"git-new-workdir\""
+    },
+    {
+      "path": "Documentation/git-lost-found.txt",
+      "born": 1131405334,
+      "died": 1384098450,
+      "sha": "7c4012812aa87a0cceb13b695e95e66d628516ec",
+      "author": "John Keeping",
+      "subject": "lost-found: remove deprecated command"
+    },
+    {
+      "path": "git-lost-found.sh",
+      "born": 1131405334,
+      "died": 1384098450,
+      "sha": "7c4012812aa87a0cceb13b695e95e66d628516ec",
+      "author": "John Keeping",
+      "subject": "lost-found: remove deprecated command"
+    },
+    {
+      "path": "Documentation/git-repo-config.txt",
+      "born": 1132264159,
+      "died": 1384098448,
+      "sha": "eb8e7e1d9a946f439e0e35f2ada9efb434ea8b60",
+      "author": "John Keeping",
+      "subject": "repo-config: remove deprecated alias for \"git config\""
+    },
+    {
+      "path": "Documentation/technical/api-credentials.txt",
+      "born": 1323513071,
+      "died": 1574024693,
+      "sha": "f3b9055624cb797b1956f100a40104c9aceb4835",
+      "author": "Heba Waly",
+      "subject": "credential: move doc to credential.h"
+    },
+    {
+      "path": "contrib/hooks/multimail/README.migrate-from-post-receive-email",
+      "born": 1373789342,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/README.rst",
+      "born": 1373789342,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/git_multimail.py",
+      "born": 1373789342,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/migrate-mailhook-config",
+      "born": 1373789342,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/post-receive.example",
+      "born": 1373789342,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "remote-testsvn.c",
+      "born": 1348068075,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "contrib/svn-fe/svnrdump_sim.py",
+      "born": 1348068088,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "t/t9020-remote-svn.sh",
+      "born": 1348068090,
+      "died": 1597330817,
+      "sha": "fc47391e2478b26d33cae033f13405b6ee6af97b",
+      "author": "Jeff King",
+      "subject": "drop vcs-svn experiment"
+    },
+    {
+      "path": "git-rebase--merge.sh",
+      "born": 1297017827,
+      "died": 1544544699,
+      "sha": "68aa495b590d417e88562ab1e5da7d84d0531f21",
+      "author": "Elijah Newren",
+      "subject": "rebase: implement --merge via the interactive machinery"
+    },
+    {
+      "path": "Documentation/technical/api-config.txt",
+      "born": 1328522026,
+      "died": 1571808652,
+      "sha": "6c96630cb0900446f7069f64d3d58bac539c0a58",
+      "author": "Heba Waly",
+      "subject": "config: move documentation to config.h"
+    },
+    {
+      "path": "Documentation/technical/api-lockfile.txt",
+      "born": 1195976884,
+      "died": 1439200056,
+      "sha": "2db69de81deea4682579d0b9e6da40b4e9558c05",
+      "author": "Michael Haggerty",
+      "subject": "lockfile: move documentation to lockfile.h and lockfile.c"
+    },
+    {
+      "path": "contrib/vim/README",
+      "born": 1158016969,
+      "died": 1399602230,
+      "sha": "7d445f518ef3b38a26166d1ee5a4074f15bc7cd1",
+      "author": "Jonathan Nieder",
+      "subject": "contrib: remove vim support instructions"
+    },
+    {
+      "path": "t/t6031-merge-recursive.sh",
+      "born": 1205448461,
+      "died": 1445895438,
+      "sha": "f78d1fe208d3db36afecbd8b8a84d6c35391bd0b",
+      "author": "Jeff King",
+      "subject": "t6031: generalize for recursive and resolve strategies"
+    },
+    {
+      "path": "Documentation/git-remote-testgit.txt",
+      "born": 1314895778,
+      "died": 1553550097,
+      "sha": "c3eaa0cb9d69988d69253ea4c42fe6f03d291da6",
+      "author": "Johannes Schindelin",
+      "subject": "docs: do not document the `git remote-testgit` command"
+    },
+    {
+      "path": "ci/run-docker-build.sh",
+      "born": 1488738319,
+      "died": 1726134216,
+      "sha": "48c55943c5c7d1ab35fe8af62f656f8e40fe18e5",
+      "author": "Jeff King",
+      "subject": "ci: drop run-docker scripts"
+    },
+    {
+      "path": "contrib/p4import/git-p4import.py",
+      "born": 1148508278,
+      "died": 1385413128,
+      "sha": "30a3318ac06c639f0ccb25b3abf627b3120c4dc9",
+      "author": "Jonathan Nieder",
+      "subject": "contrib: remove git-p4import"
+    },
+    {
+      "path": "contrib/p4import/git-p4import.txt",
+      "born": 1148508278,
+      "died": 1385413128,
+      "sha": "30a3318ac06c639f0ccb25b3abf627b3120c4dc9",
+      "author": "Jonathan Nieder",
+      "subject": "contrib: remove git-p4import"
+    },
+    {
+      "path": "mergetools/gvimdiff2",
+      "born": 1359247572,
+      "died": 1596058272,
+      "sha": "83bbf9b92ea8a10a60f44369a200b39ce5db78cd",
+      "author": "pudinha",
+      "subject": "mergetool--lib: improve support for vimdiff-style tool variants"
+    },
+    {
+      "path": "mergetools/vimdiff2",
+      "born": 1359247572,
+      "died": 1596058272,
+      "sha": "83bbf9b92ea8a10a60f44369a200b39ce5db78cd",
+      "author": "pudinha",
+      "subject": "mergetool--lib: improve support for vimdiff-style tool variants"
+    },
+    {
+      "path": "t/lib-gpg/pubring.gpg",
+      "born": 1183061352,
+      "died": 1418374214,
+      "sha": "1e3eefbc8d942f94d59d745bbfe91d28d39e680d",
+      "author": "Christian Hesse",
+      "subject": "tests: replace binary GPG keyrings with ASCII-armored keys"
+    },
+    {
+      "path": "t/lib-gpg/secring.gpg",
+      "born": 1183061352,
+      "died": 1418374214,
+      "sha": "1e3eefbc8d942f94d59d745bbfe91d28d39e680d",
+      "author": "Christian Hesse",
+      "subject": "tests: replace binary GPG keyrings with ASCII-armored keys"
+    },
+    {
+      "path": "t/lib-gpg/random_seed",
+      "born": 1183061352,
+      "died": 1418374212,
+      "sha": "b41a36e635803f1dc011007e836ae244f9ae04c1",
+      "author": "Christian Hesse",
+      "subject": "tests: create gpg homedir on the fly"
+    },
+    {
+      "path": "t/lib-gpg/trustdb.gpg",
+      "born": 1183259641,
+      "died": 1418374212,
+      "sha": "b41a36e635803f1dc011007e836ae244f9ae04c1",
+      "author": "Christian Hesse",
+      "subject": "tests: create gpg homedir on the fly"
+    },
+    {
+      "path": "t/t3401-rebase-partial.sh",
+      "born": 1136680788,
+      "died": 1370585501,
+      "sha": "3f213981e44a9109d053550855dc0ae91d0287c6",
+      "author": "Martin von Zweigbergk",
+      "subject": "add tests for rebasing merged history"
+    },
+    {
+      "path": "contrib/hooks/multimail/CHANGES",
+      "born": 1396884040,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "Documentation/technical/api-strbuf.txt",
+      "born": 1195976884,
+      "died": 1421399044,
+      "sha": "bdfdaa4978dd92992737e662f25adc01d32d0774",
+      "author": "Jeff King",
+      "subject": "strbuf.h: integrate api-strbuf.txt documentation"
+    },
+    {
+      "path": "t/helper/test-strcmp-offset.c",
+      "born": 1492197148,
+      "died": 1716151482,
+      "sha": "4d00d948ff5796ba5a8a253eb73da5ea36a72657",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: port helper/test-strcmp-offset.c to unit-tests/t-strcmp-offset.c"
+    },
+    {
+      "path": "t/t0065-strcmp-offset.sh",
+      "born": 1492197148,
+      "died": 1716151482,
+      "sha": "4d00d948ff5796ba5a8a253eb73da5ea36a72657",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: port helper/test-strcmp-offset.c to unit-tests/t-strcmp-offset.c"
+    },
+    {
+      "path": "vcs-svn/repo_tree.c",
+      "born": 1281394090,
+      "died": 1503446687,
+      "sha": "b8f43b120b4d7bd0638eb072f8527c5a33a70579",
+      "author": "Jonathan Nieder",
+      "subject": "vcs-svn: move remaining repo_tree functions to fast_export.h"
+    },
+    {
+      "path": "vcs-svn/repo_tree.h",
+      "born": 1281394090,
+      "died": 1503446687,
+      "sha": "b8f43b120b4d7bd0638eb072f8527c5a33a70579",
+      "author": "Jonathan Nieder",
+      "subject": "vcs-svn: move remaining repo_tree functions to fast_export.h"
+    },
+    {
+      "path": "ci/run-docker.sh",
+      "born": 1505054668,
+      "died": 1726134216,
+      "sha": "48c55943c5c7d1ab35fe8af62f656f8e40fe18e5",
+      "author": "Jeff King",
+      "subject": "ci: drop run-docker scripts"
+    },
+    {
+      "path": "t/t0025-crlf-auto.sh",
+      "born": 1274301789,
+      "died": 1494425179,
+      "sha": "c8f7c8b7042ba51f9bfd24aba7aaab4007365380",
+      "author": "Torsten Bögershausen",
+      "subject": "t0027: tests are not expensive; remove t0025"
+    },
+    {
+      "path": ".cirrus.yml",
+      "born": 1576807905,
+      "died": 1793865601,
+      "sha": "d2b296670024cd5774ae59e530b9555ed7b2ab92",
+      "author": "Tuomas Ahola",
+      "subject": "ci: delete defunct Cirrus CI configuration"
+    },
+    {
+      "path": "t/lib-diff/COPYING",
+      "born": 1424036664,
+      "died": 1634290216,
+      "sha": "15b808da74eb239ad8fcdbe6168ed0b5260eadc1",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "\"lib-diff\" tests: make \"README\" and \"COPYING\" test data smaller"
+    },
+    {
+      "path": "t/lib-diff/README",
+      "born": 1424036664,
+      "died": 1634290216,
+      "sha": "15b808da74eb239ad8fcdbe6168ed0b5260eadc1",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "\"lib-diff\" tests: make \"README\" and \"COPYING\" test data smaller"
+    },
+    {
+      "path": "t/t4013/diff.diff_--dirstat_--cc_master~1_master",
+      "born": 1548333407,
+      "died": 1757518141,
+      "sha": "877176e0b01ea6aff551fa80734116a45748c6a3",
+      "author": "Phillip Wood",
+      "subject": "t4013: switch default branch name to main"
+    },
+    {
+      "path": "t/helper/test-example-decorate.c",
+      "born": 1512692064,
+      "died": 1716901105,
+      "sha": "456b4dce4cd11b4fc394db5ce5231b63e297ac77",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: migrate helper/test-example-decorate to the unit testing framework"
+    },
+    {
+      "path": "t/t9004-example.sh",
+      "born": 1512692064,
+      "died": 1716901105,
+      "sha": "456b4dce4cd11b4fc394db5ce5231b63e297ac77",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: migrate helper/test-example-decorate to the unit testing framework"
+    },
+    {
+      "path": "contrib/blameview/README",
+      "born": 1170017606,
+      "died": 1371066596,
+      "sha": "1af6a877c5aeeb97e8fbacb06992e976e5cdbf83",
+      "author": "Jeff King",
+      "subject": "contrib: drop blameview/ directory"
+    },
+    {
+      "path": "contrib/blameview/blameview.perl",
+      "born": 1170017606,
+      "died": 1371066596,
+      "sha": "1af6a877c5aeeb97e8fbacb06992e976e5cdbf83",
+      "author": "Jeff King",
+      "subject": "contrib: drop blameview/ directory"
+    },
+    {
+      "path": "contrib/p4import/README",
+      "born": 1184529152,
+      "died": 1385413128,
+      "sha": "30a3318ac06c639f0ccb25b3abf627b3120c4dc9",
+      "author": "Jonathan Nieder",
+      "subject": "contrib: remove git-p4import"
+    },
+    {
+      "path": "mergetools/gvimdiff3",
+      "born": 1398039860,
+      "died": 1596058272,
+      "sha": "83bbf9b92ea8a10a60f44369a200b39ce5db78cd",
+      "author": "pudinha",
+      "subject": "mergetool--lib: improve support for vimdiff-style tool variants"
+    },
+    {
+      "path": "mergetools/vimdiff3",
+      "born": 1398039860,
+      "died": 1596058272,
+      "sha": "83bbf9b92ea8a10a60f44369a200b39ce5db78cd",
+      "author": "pudinha",
+      "subject": "mergetool--lib: improve support for vimdiff-style tool variants"
+    },
+    {
+      "path": "contrib/continuous/cidaemon",
+      "born": 1174365221,
+      "died": 1370204047,
+      "sha": "9721ac90106e1f6c86a2f18d92fc262fe1ffbffc",
+      "author": "Ramkumar Ramachandra",
+      "subject": "contrib: remove continuous/ and patches/"
+    },
+    {
+      "path": "contrib/continuous/post-receive-cinotify",
+      "born": 1174365221,
+      "died": 1370204047,
+      "sha": "9721ac90106e1f6c86a2f18d92fc262fe1ffbffc",
+      "author": "Ramkumar Ramachandra",
+      "subject": "contrib: remove continuous/ and patches/"
+    },
+    {
+      "path": "compat/fnmatch/fnmatch.c",
+      "born": 1197211414,
+      "died": 1392429709,
+      "sha": "2c0a1bd616f6d81905c4e8b98e8c9f2d7324924c",
+      "author": "Nguyễn Thái Ngọc Duy",
+      "subject": "actually remove compat fnmatch source code"
+    },
+    {
+      "path": "compat/fnmatch/fnmatch.h",
+      "born": 1197211414,
+      "died": 1392429709,
+      "sha": "2c0a1bd616f6d81905c4e8b98e8c9f2d7324924c",
+      "author": "Nguyễn Thái Ngọc Duy",
+      "subject": "actually remove compat fnmatch source code"
+    },
+    {
+      "path": "compat/gmtime.c",
+      "born": 1396387722,
+      "died": 1589483934,
+      "sha": "84b0115f0dc9483dbc7f064b46afaddc4d94db92",
+      "author": "Carlo Marcelo Arenas Belón",
+      "subject": "compat: remove gmtime"
+    },
+    {
+      "path": "t/t0210/scrub_normal.perl",
+      "born": 1550874310,
+      "died": 1743656769,
+      "sha": "9f4bce35b399508737e30bb5b22787d86cb5001f",
+      "author": "Patrick Steinhardt",
+      "subject": "t0210: refactor trace2 scrubbing to not use Perl"
+    },
+    {
+      "path": "templates/hooks--post-commit.sample",
+      "born": 1124410808,
+      "died": 1317124613,
+      "sha": "8d714b11df2b65e5f4272c1616e561930010be90",
+      "author": "Gerrit Pape",
+      "subject": "templates/hooks--*: remove sample hooks without any functionality"
+    },
+    {
+      "path": "fixup-builtins",
+      "born": 1183229357,
+      "died": 1372434379,
+      "sha": "531c8dd4fb18e653d6170d367e4b23c3164d5ce0",
+      "author": "Ramkumar Ramachandra",
+      "subject": "fixup-builtins: retire an old transition helper script"
+    },
+    {
+      "path": ".travis.yml",
+      "born": 1448616207,
+      "died": 1637684948,
+      "sha": "4a6e4b9602630d50eb9d630c721bb01df97049f9",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "CI: remove Travis CI support"
+    },
+    {
+      "path": "Documentation/technical/api-hash.txt",
+      "born": 1195976884,
+      "died": 1384456992,
+      "sha": "efc684245b81ae0fb8f0afbd06dc1c3101c4e5a0",
+      "author": "Karsten Blees",
+      "subject": "remove old hash.[ch] implementation"
+    },
+    {
+      "path": "contrib/patches/docbook-xsl-manpages-charmap.patch",
+      "born": 1186197549,
+      "died": 1370204047,
+      "sha": "9721ac90106e1f6c86a2f18d92fc262fe1ffbffc",
+      "author": "Ramkumar Ramachandra",
+      "subject": "contrib: remove continuous/ and patches/"
+    },
+    {
+      "path": "t/t0021/rot13-filter.pl",
+      "born": 1476660037,
+      "died": 1660525598,
+      "sha": "4d1d843be7a15717b425ad39f8cd4c4a510b4121",
+      "author": "Matheus Tavares",
+      "subject": "tests: use the new C rot13-filter helper to avoid PERL prereq"
+    },
+    {
+      "path": "contrib/buildsystems/Generators/Vcxproj.pm",
+      "born": 1564430892,
+      "died": 1746430789,
+      "sha": "dc5e178f608fff68addb749081c72049e90e6995",
+      "author": "Johannes Schindelin",
+      "subject": "contrib/buildsystems: drop support for building . vcproj/.vcxproj files"
+    },
+    {
+      "path": "contrib/hooks/multimail/CONTRIBUTING.rst",
+      "born": 1444589000,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/doc/gerrit.rst",
+      "born": 1444589000,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/doc/gitolite.rst",
+      "born": 1444589000,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "t/t0015-hash.sh",
+      "born": 1542168571,
+      "died": 1716969630,
+      "sha": "279493254864f0cbc002e1768de6e4f634c8150c",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: migrate helper/test-{sha1, sha256} to unit-tests/t-hash"
+    },
+    {
+      "path": "Documentation/technical/api-trace.txt",
+      "born": 1405123728,
+      "died": 1574024696,
+      "sha": "f1ecbe0f539ad8cb40cadb69e369cf42aa975d33",
+      "author": "Heba Waly",
+      "subject": "trace: move doc to trace.h"
+    },
+    {
+      "path": "contrib/hooks/multimail/doc/customizing-emails.rst",
+      "born": 1462264302,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "contrib/hooks/multimail/doc/troubleshooting.rst",
+      "born": 1462264302,
+      "died": 1623313764,
+      "sha": "f74d11471fa8870d4bcbe7dbff2f3ddac6783e7f",
+      "author": "Johannes Schindelin",
+      "subject": "multimail: stop shipping a copy"
+    },
+    {
+      "path": "t/lib-httpd/apply-one-time-perl.sh",
+      "born": 1582809791,
+      "died": 1743656767,
+      "sha": "cee137b7e53403fe9170c9aeb758fa946b2f0c4c",
+      "author": "Patrick Steinhardt",
+      "subject": "t/lib-httpd: refactor \"one-time-perl\" CGI script to not depend on Perl"
+    },
+    {
+      "path": "t/helper/test-oidmap.c",
+      "born": 1560593219,
+      "died": 1719988193,
+      "sha": "28c1c077001d5cf715eb6264d75bc2537aa8cfd2",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate helper/test-oidmap.c to unit-tests/t-oidmap.c"
+    },
+    {
+      "path": "t/t0016-oidmap.sh",
+      "born": 1560593220,
+      "died": 1719988193,
+      "sha": "28c1c077001d5cf715eb6264d75bc2537aa8cfd2",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t: migrate helper/test-oidmap.c to unit-tests/t-oidmap.c"
+    },
+    {
+      "path": "contrib/fast-import/git-p4.bat",
+      "born": 1179232976,
+      "died": 1333930680,
+      "sha": "b6f930576469052af87e96b549c37630b56aab93",
+      "author": "Pete Wyckoff",
+      "subject": "git-p4: move to toplevel"
+    },
+    {
+      "path": "contrib/fast-import/git-p4.txt",
+      "born": 1174426860,
+      "died": 1324778851,
+      "sha": "6679c34c47be19ba8e9ea72129dfe768a49c5ab4",
+      "author": "Pete Wyckoff",
+      "subject": "git-p4: introduce asciidoc documentation"
+    },
+    {
+      "path": "t/test9200a.png",
+      "born": 1163345382,
+      "died": 1311096107,
+      "sha": "b5967f820c9774285ec4380e77d5356c3cd6eb99",
+      "author": "Vitaliy Ivanov",
+      "subject": "tests: cleanup binary test vector files"
+    },
+    {
+      "path": "contrib/examples/git-log.sh",
+      "born": 1376069333,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "contrib/examples/git-whatchanged.sh",
+      "born": 1376069333,
+      "died": 1522010813,
+      "sha": "49eb8d39c78f161231e63293df60f343d208f409",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove contrib/examples/*"
+    },
+    {
+      "path": "t/lib-merge.sh",
+      "born": 1603731696,
+      "died": 1744127321,
+      "sha": "bfbd201e39b86028440fc95c47173d8da38e1cd2",
+      "author": "Elijah Newren",
+      "subject": "tests: remove GIT_TEST_MERGE_ALGORITHM and test_expect_merge_algorithm"
+    },
+    {
+      "path": "contrib/coccinelle/the_repository.pending.cocci",
+      "born": 1542154367,
+      "died": 1680011936,
+      "sha": "035c7de9e9ea11d26df5f9e4bb117f91ed11a9fd",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "cocci: apply the \"revision.h\" part of \"the_repository.pending\""
+    },
+    {
+      "path": "mozilla-sha1/sha1.c",
+      "born": 1114112002,
+      "died": 1250554196,
+      "sha": "30ae47b4cc19dce42f51b4fa378d315a71b08957",
+      "author": "Nicolas Pitre",
+      "subject": "remove ARM and Mozilla SHA1 implementations"
+    },
+    {
+      "path": "mozilla-sha1/sha1.h",
+      "born": 1114112002,
+      "died": 1250554196,
+      "sha": "30ae47b4cc19dce42f51b4fa378d315a71b08957",
+      "author": "Nicolas Pitre",
+      "subject": "remove ARM and Mozilla SHA1 implementations"
+    },
+    {
+      "path": "Documentation/technical/api-submodule-config.txt",
+      "born": 1439857317,
+      "died": 1574024698,
+      "sha": "d95a77d05988ed1682c3e2bf1b94523341ef58b7",
+      "author": "Heba Waly",
+      "subject": "submodule-config: move doc to submodule-config.h"
+    },
+    {
+      "path": "t/chainlint.sed",
+      "born": 1531291593,
+      "died": 1661992196,
+      "sha": "fb41727b7ed7f62d121cd846f826fb1c62d1bc6a",
+      "author": "Eric Sunshine",
+      "subject": "t: retire unused chainlint.sed"
+    },
+    {
+      "path": "update-server-info.c",
+      "born": 1122166481,
+      "died": 1251536692,
+      "sha": "53a1116c611e9e717d90e1406b29d97648460773",
+      "author": "René Scharfe",
+      "subject": "update-server-info: make builtin, use parseopt"
+    },
+    {
+      "path": "ci/install-docker-dependencies.sh",
+      "born": 1585962529,
+      "died": 1712897072,
+      "sha": "9cdeb34b962d5c1633ac5d23ebba4e24a816242a",
+      "author": "Patrick Steinhardt",
+      "subject": "ci: merge scripts which install dependencies"
+    },
+    {
+      "path": "arm/sha1.c",
+      "born": 1127233633,
+      "died": 1250554196,
+      "sha": "30ae47b4cc19dce42f51b4fa378d315a71b08957",
+      "author": "Nicolas Pitre",
+      "subject": "remove ARM and Mozilla SHA1 implementations"
+    },
+    {
+      "path": "arm/sha1.h",
+      "born": 1127233633,
+      "died": 1250554196,
+      "sha": "30ae47b4cc19dce42f51b4fa378d315a71b08957",
+      "author": "Nicolas Pitre",
+      "subject": "remove ARM and Mozilla SHA1 implementations"
+    },
+    {
+      "path": "arm/sha1_arm.S",
+      "born": 1127233633,
+      "died": 1250554196,
+      "sha": "30ae47b4cc19dce42f51b4fa378d315a71b08957",
+      "author": "Nicolas Pitre",
+      "subject": "remove ARM and Mozilla SHA1 implementations"
+    },
+    {
+      "path": "git_remote_helpers/.gitignore",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/Makefile",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/__init__.py",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/git/__init__.py",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/git/git.py",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/setup.py",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/util.py",
+      "born": 1258508552,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "t/unit-tests/t-reftable-basics.c",
+      "born": 1633638300,
+      "died": 1753367309,
+      "sha": "ed5dcbf2f06749ccc541f73c52ee23963781108b",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert reftable basics test to use clar test framework"
+    },
+    {
+      "path": "contrib/convert-grafts-to-replace-refs.sh",
+      "born": 1405782071,
+      "died": 1524955522,
+      "sha": "a3694d949fcd39f9a909cf762f698df8ce83215c",
+      "author": "Johannes Schindelin",
+      "subject": "Remove obsolete script to convert grafts to replace refs"
+    },
+    {
+      "path": "Documentation/technical/api-hashmap.txt",
+      "born": 1384456674,
+      "died": 1498850047,
+      "sha": "1ecbf31d0298a1ed952623108e23234d5cf37086",
+      "author": "Stefan Beller",
+      "subject": "hashmap: migrate documentation from Documentation/technical into header"
+    },
+    {
+      "path": "reftable/reftable-reader.h",
+      "born": 1633638308,
+      "died": 1744031774,
+      "sha": "b648bd654947db06e5549d724f46d3660ac11e19",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable/reader: rename data structure to \"table\""
+    },
+    {
+      "path": "Documentation/pt_BR/gittutorial.txt",
+      "born": 1246289542,
+      "died": 1356617752,
+      "sha": "0a85441cdb0298e56487d43e037a8de18a71d24b",
+      "author": "Thomas Ackermann",
+      "subject": "Remove Documentation/pt_BR/gittutorial.txt"
+    },
+    {
+      "path": "contrib/ciabot/README",
+      "born": 1270203011,
+      "died": 1380227582,
+      "sha": "6dab2781a1dea0c5dd52ac3bddaed08ec08e8969",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove ciabot"
+    },
+    {
+      "path": "contrib/ciabot/ciabot.py",
+      "born": 1270203011,
+      "died": 1380227582,
+      "sha": "6dab2781a1dea0c5dd52ac3bddaed08ec08e8969",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove ciabot"
+    },
+    {
+      "path": "contrib/ciabot/ciabot.sh",
+      "born": 1270203011,
+      "died": 1380227582,
+      "sha": "6dab2781a1dea0c5dd52ac3bddaed08ec08e8969",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove ciabot"
+    },
+    {
+      "path": "git-remote-testpy.py",
+      "born": 1269881308,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/git/exporter.py",
+      "born": 1269881308,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/git/importer.py",
+      "born": 1269881308,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/git/non_local.py",
+      "born": 1269881308,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "git_remote_helpers/git/repo.py",
+      "born": 1269881308,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "t/t5800-remote-testpy.sh",
+      "born": 1269881309,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "Documentation/config/reset.txt",
+      "born": 1540621414,
+      "died": 1648059479,
+      "sha": "2efc9b84e5e9ea063ecfb2f813cb56653a03c10a",
+      "author": "Victoria Dye",
+      "subject": "reset: remove 'reset.quiet' config option"
+    },
+    {
+      "path": "compat/vcbuild/include/sys/poll.h",
+      "born": 1253089223,
+      "died": 1359656915,
+      "sha": "41f2999180f5a58f2a4214d896359c1587c9024f",
+      "author": "Ramsay Jones",
+      "subject": "msvc: Fix compilation errors caused by poll.h emulation"
+    },
+    {
+      "path": "ci/config/allow-ref.sample",
+      "born": 1588868411,
+      "died": 1693425092,
+      "sha": "edf80d23f1e945646a873dc9a4fa6634dd9e8ae8",
+      "author": "Jeff King",
+      "subject": "ci: deprecate ci/config/allow-ref script"
+    },
+    {
+      "path": "compat/zlib-uncompress2.c",
+      "born": 1633638303,
+      "died": 1738053687,
+      "sha": "3656d57bbf4d82b62f368d56d3c4703f3916c2dc",
+      "author": "Patrick Steinhardt",
+      "subject": "compat: drop `uncompress2()` compatibility shim"
+    },
+    {
+      "path": "t/lib-prereq-FILEMODE.sh",
+      "born": 1281732004,
+      "died": 1385413336,
+      "sha": "b018c73526ca9d941c64d6a41d9c24968de38c2b",
+      "author": "Jonathan Nieder",
+      "subject": "test: make FILEMODE a lazy prereq"
+    },
+    {
+      "path": "git-rebase--preserve-merges.sh",
+      "born": 1527510859,
+      "died": 1631048706,
+      "sha": "a74b35081c51adbde3ef01870ba03e859db33be6",
+      "author": "Johannes Schindelin",
+      "subject": "rebase: drop support for `--preserve-merges`"
+    },
+    {
+      "path": "templates/hooks--post-receive.sample",
+      "born": 1214358321,
+      "died": 1317124613,
+      "sha": "8d714b11df2b65e5f4272c1616e561930010be90",
+      "author": "Gerrit Pape",
+      "subject": "templates/hooks--*: remove sample hooks without any functionality"
+    },
+    {
+      "path": "Documentation/howto/rebase-and-edit.txt",
+      "born": 1124094353,
+      "died": 1223810508,
+      "sha": "616ab43737558b4e589104432a16cf9f331ac457",
+      "author": "Thomas Rast",
+      "subject": "Documentation: remove stale howto/rebase-and-edit.txt"
+    },
+    {
+      "path": "reftable/publicbasics.c",
+      "born": 1633638300,
+      "died": 1727866527,
+      "sha": "a5a15a4514f45c4ba8e901675951bfe551d77fae",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable/basics: merge \"publicbasics\" into \"basics\""
+    },
+    {
+      "path": "reftable/reftable-malloc.h",
+      "born": 1633638300,
+      "died": 1727866527,
+      "sha": "a5a15a4514f45c4ba8e901675951bfe551d77fae",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable/basics: merge \"publicbasics\" into \"basics\""
+    },
+    {
+      "path": "git_remote_helpers/setup.cfg",
+      "born": 1284757253,
+      "died": 1378570769,
+      "sha": "ae34ac126fa609fb17955b02c685d7de164b4e54",
+      "author": "John Keeping",
+      "subject": "git_remote_helpers: remove little used Python library"
+    },
+    {
+      "path": "contrib/emacs/vc-git.el",
+      "born": 1141482739,
+      "died": 1234013094,
+      "sha": "7851386948dce72c739bcdfe08f069afe4f5ea45",
+      "author": "Alexandre Julliard",
+      "subject": "emacs: Remove the no longer maintained vc-git package."
+    },
+    {
+      "path": "t/helper/test-oidtree.c",
+      "born": 1625699419,
+      "died": 1717865829,
+      "sha": "ed548408723d6e969160279398cc47f88f5700bc",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: migrate helper/test-oidtree.c to unit-tests/t-oidtree.c"
+    },
+    {
+      "path": "t/t0069-oidtree.sh",
+      "born": 1625699419,
+      "died": 1717865829,
+      "sha": "ed548408723d6e969160279398cc47f88f5700bc",
+      "author": "Ghanshyam Thakkar",
+      "subject": "t/: migrate helper/test-oidtree.c to unit-tests/t-oidtree.c"
+    },
+    {
+      "path": "reftable/reftable-tests.h",
+      "born": 1633638300,
+      "died": 1725768356,
+      "sha": "15e29ea1c648149304b31d662b286718d0e6fde8",
+      "author": "Chandra Pratap",
+      "subject": "t: move reftable/stack_test.c to the unit testing framework"
+    },
+    {
+      "path": "reftable/test_framework.c",
+      "born": 1633638300,
+      "died": 1725768356,
+      "sha": "15e29ea1c648149304b31d662b286718d0e6fde8",
+      "author": "Chandra Pratap",
+      "subject": "t: move reftable/stack_test.c to the unit testing framework"
+    },
+    {
+      "path": "reftable/test_framework.h",
+      "born": 1633638300,
+      "died": 1725768356,
+      "sha": "15e29ea1c648149304b31d662b286718d0e6fde8",
+      "author": "Chandra Pratap",
+      "subject": "t: move reftable/stack_test.c to the unit testing framework"
+    },
+    {
+      "path": "t/t0032-reftable-unittest.sh",
+      "born": 1633638300,
+      "died": 1725768356,
+      "sha": "15e29ea1c648149304b31d662b286718d0e6fde8",
+      "author": "Chandra Pratap",
+      "subject": "t: move reftable/stack_test.c to the unit testing framework"
+    },
+    {
+      "path": "reftable/generic.c",
+      "born": 1633638307,
+      "died": 1724308529,
+      "sha": "6014639837a8f118513563e6d9e3ff404e470b31",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable/generic: drop interface"
+    },
+    {
+      "path": "reftable/generic.h",
+      "born": 1633638307,
+      "died": 1724308529,
+      "sha": "6014639837a8f118513563e6d9e3ff404e470b31",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable/generic: drop interface"
+    },
+    {
+      "path": "reftable/reftable-generic.h",
+      "born": 1633638307,
+      "died": 1724308529,
+      "sha": "6014639837a8f118513563e6d9e3ff404e470b31",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable/generic: drop interface"
+    },
+    {
+      "path": "reftable/dump.c",
+      "born": 1633638314,
+      "died": 1724308502,
+      "sha": "2b06b28fd65b6f706476df229aa8ca823c44b394",
+      "author": "Patrick Steinhardt",
+      "subject": "t/helper: inline `reftable_dump_main()`"
+    },
+    {
+      "path": "reftable/tree_test.c",
+      "born": 1633638305,
+      "died": 1722780406,
+      "sha": "ec9c0704fc6ad646f5482d3e31e3a5b3be1677ef",
+      "author": "Chandra Pratap",
+      "subject": "t: move reftable/tree_test.c to the unit testing framework"
+    },
+    {
+      "path": "git-merge-stupid.sh",
+      "born": 1126400179,
+      "died": 1215269031,
+      "sha": "51add76e92c9de9bcad3d421303b45ab488d529e",
+      "author": "Miklos Vajna",
+      "subject": "Retire 'stupid' merge strategy"
+    },
+    {
+      "path": "compat/strtok_r.c",
+      "born": 1281743980,
+      "died": 1361897918,
+      "sha": "13a23199195bb29d7f9e64baaa35c1718a92c556",
+      "author": "Erik Faye-Lund",
+      "subject": "Revert \"compat: add strtok_r()\""
+    },
+    {
+      "path": "t/t9000-addresses.sh",
+      "born": 1436276295,
+      "died": 1515407673,
+      "sha": "c8f9d13dc6ddcb6c9e22584324c18b7d74e772ea",
+      "author": "Matthieu Moy",
+      "subject": "perl/Git: remove now useless email-address parsing code"
+    },
+    {
+      "path": "t/t9000/test.pl",
+      "born": 1436276295,
+      "died": 1515407673,
+      "sha": "c8f9d13dc6ddcb6c9e22584324c18b7d74e772ea",
+      "author": "Matthieu Moy",
+      "subject": "perl/Git: remove now useless email-address parsing code"
+    },
+    {
+      "path": "reftable/refname.c",
+      "born": 1633638312,
+      "died": 1712579046,
+      "sha": "485c63cf5c8a325d2df14f2eeb22f1a01b55a11c",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable: remove name checks"
+    },
+    {
+      "path": "reftable/refname.h",
+      "born": 1633638312,
+      "died": 1712579046,
+      "sha": "485c63cf5c8a325d2df14f2eeb22f1a01b55a11c",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable: remove name checks"
+    },
+    {
+      "path": "reftable/refname_test.c",
+      "born": 1633638312,
+      "died": 1712579046,
+      "sha": "485c63cf5c8a325d2df14f2eeb22f1a01b55a11c",
+      "author": "Patrick Steinhardt",
+      "subject": "reftable: remove name checks"
+    },
+    {
+      "path": "Documentation/git-local-fetch.txt",
+      "born": 1115760750,
+      "died": 1194571364,
+      "sha": "6fd7a1efe4f3b91c31017303ea2692b90eff7cdf",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: remove documentation for removed tools."
+    },
+    {
+      "path": "Documentation/git-ssh-fetch.txt",
+      "born": 1115760750,
+      "died": 1194571364,
+      "sha": "6fd7a1efe4f3b91c31017303ea2692b90eff7cdf",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: remove documentation for removed tools."
+    },
+    {
+      "path": "Documentation/git-ssh-upload.txt",
+      "born": 1115760750,
+      "died": 1194571364,
+      "sha": "6fd7a1efe4f3b91c31017303ea2692b90eff7cdf",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: remove documentation for removed tools."
+    },
+    {
+      "path": "rsh.c",
+      "born": 1114307243,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "rsh.h",
+      "born": 1114307243,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "ssh-fetch.c",
+      "born": 1114307243,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "ssh-upload.c",
+      "born": 1114307243,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "fetch.h",
+      "born": 1114905236,
+      "died": 1189479765,
+      "sha": "30ae764b1e11f10b5fca723a876a0f3de3ca11ab",
+      "author": "Daniel Barkalow",
+      "subject": "Modularize commit-walker"
+    },
+    {
+      "path": "local-fetch.c",
+      "born": 1115006968,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "t/t1013-loose-object-format.sh",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/14/9cedb5c46929d18e0f118e9fa31927487af3b6",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/16/56f9233d999f61ef23ef390b9c71d75399f435",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/1e/72a6b2c4a577ab0338860fa9fe87f761fc9bbd",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/25/7cc5642cb1a054f08cc83f2d943e56fd3ebe99",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/2e/65efe2a145dda7ee51d1741299f848e5bf752e",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/6b/aee0540ea990d9761a3eb9ab183003a71c3696",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/70/e6a83d8dcb26fc8bc0cf702e2ddeb6adca18fd",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/76/e7fa9941f4d5f97f64fea65a2cba436bc79cbb",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/78/75c6237d3fcdd0ac2f0decc7d3fa6a50b66c09",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/7a/37b887a73791d12d26c0d3e39568a8fb0fa6e8",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/85/df50785d62d3b05ab03d9cbf7e4a0b49449730",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/8d/4e360d6c70fbd72411991c02a09c442cf7a9fa",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/95/b1625de3ba8b2214d1e0d0591138aea733f64f",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/9a/e9e86b7bd6cb1472d9373702d8249973da0832",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/bd/15045f6ce8ff75747562173640456a394412c8",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/e6/9de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "t/t1013/objects/f8/16d5255855ac160652ee5253b06cd8ee14165a",
+      "born": 1312742773,
+      "died": 1385034517,
+      "sha": "b039718d925475124cb431a05f5933bd191bae27",
+      "author": "Jeff King",
+      "subject": "drop support for \"experimental\" loose objects"
+    },
+    {
+      "path": "contrib/diffall/README",
+      "born": 1330112937,
+      "died": 1399666366,
+      "sha": "502b0a1ad145a7d77733008946c833ba7d3d100d",
+      "author": "Jonathan Nieder",
+      "subject": "contrib: remove git-diffall"
+    },
+    {
+      "path": "contrib/diffall/git-diffall",
+      "born": 1330112937,
+      "died": 1399666366,
+      "sha": "502b0a1ad145a7d77733008946c833ba7d3d100d",
+      "author": "Jonathan Nieder",
+      "subject": "contrib: remove git-diffall"
+    },
+    {
+      "path": "interpolate.c",
+      "born": 1158715911,
+      "died": 1227395819,
+      "sha": "7de1950cb28cee7d6b1e9cdaf22f30ddcdc5bd01",
+      "author": "René Scharfe",
+      "subject": "remove the unused files interpolate.c and interpolate.h"
+    },
+    {
+      "path": "interpolate.h",
+      "born": 1158715911,
+      "died": 1227395819,
+      "sha": "7de1950cb28cee7d6b1e9cdaf22f30ddcdc5bd01",
+      "author": "René Scharfe",
+      "subject": "remove the unused files interpolate.c and interpolate.h"
+    },
+    {
+      "path": "interdiff.c",
+      "born": 1532253425,
+      "died": 1599549368,
+      "sha": "cdffbdc217aba8a39d786a642d1376a5a605adec",
+      "author": "Eric Sunshine",
+      "subject": "diff: move show_interdiff() from its own file to diff-lib"
+    },
+    {
+      "path": "interdiff.h",
+      "born": 1532253425,
+      "died": 1599549368,
+      "sha": "cdffbdc217aba8a39d786a642d1376a5a605adec",
+      "author": "Eric Sunshine",
+      "subject": "diff: move show_interdiff() from its own file to diff-lib"
+    },
+    {
+      "path": "compat/vcbuild/include/arpa/inet.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/grp.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/inttypes.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/netdb.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/netinet/in.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/netinet/tcp.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/pwd.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/sys/ioctl.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/sys/select.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/sys/socket.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "compat/vcbuild/include/sys/wait.h",
+      "born": 1253089223,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "git-applypatch.sh",
+      "born": 1113295220,
+      "died": 1180059925,
+      "sha": "59c8e2cb2aee2e4eb75007602b264bc4e7928bc0",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-applypatch"
+    },
+    {
+      "path": "git-applymbox.sh",
+      "born": 1113295220,
+      "died": 1179619813,
+      "sha": "d45cc6e2670bbfecb16c608a2bb0e3f358a9ece7",
+      "author": "Petr Baudis",
+      "subject": "git-applymbox: Remove command"
+    },
+    {
+      "path": "contrib/vim/syntax/gitcommit.vim",
+      "born": 1158016969,
+      "died": 1222718894,
+      "sha": "1d4c4986708688c14e72a5b442a3432048aeea79",
+      "author": "SZEDER Gábor",
+      "subject": "remove vim syntax highlighting in favor of upstream"
+    },
+    {
+      "path": "path-list.c",
+      "born": 1153888338,
+      "died": 1216663429,
+      "sha": "c455c87c5cd42bbbe586b31cea1143132f3a39e4",
+      "author": "Johannes Schindelin",
+      "subject": "Rename path_list to string_list"
+    },
+    {
+      "path": "path-list.h",
+      "born": 1153888338,
+      "died": 1216663429,
+      "sha": "c455c87c5cd42bbbe586b31cea1143132f3a39e4",
+      "author": "Johannes Schindelin",
+      "subject": "Rename path_list to string_list"
+    },
+    {
+      "path": "ssh-pull.c",
+      "born": 1126821397,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "ssh-push.c",
+      "born": 1126821397,
+      "died": 1189479760,
+      "sha": "fbdeef948bbc085124f9634d5108940dce5fc688",
+      "author": "Daniel Barkalow",
+      "subject": "Remove obsolete commit-walkers"
+    },
+    {
+      "path": "ci/run-windows-build.sh",
+      "born": 1490355467,
+      "died": 1551382432,
+      "sha": "50b206371d25c8e24f2f78cb139cc969040adb2a",
+      "author": "Johannes Schindelin",
+      "subject": "travis: remove the hack to build the Windows job on Azure Pipelines"
+    },
+    {
+      "path": "object-store-ll.h",
+      "born": 1684218846,
+      "died": 1744709903,
+      "sha": "68cd492a3e662c75dec364986c81e94716d4ac56",
+      "author": "Patrick Steinhardt",
+      "subject": "object-store: merge \"object-store-ll.h\" and \"object-store.h\""
+    },
+    {
+      "path": "po/nl.po",
+      "born": 1333368848,
+      "died": 1390036094,
+      "sha": "608a82348b640e694ac0e9b89f372f9f88d0e442",
+      "author": "Jiang Xin",
+      "subject": "l10n: remove 2 blank translations on Danish, Dutch"
+    },
+    {
+      "path": "po/da.po",
+      "born": 1334076659,
+      "died": 1390036094,
+      "sha": "608a82348b640e694ac0e9b89f372f9f88d0e442",
+      "author": "Jiang Xin",
+      "subject": "l10n: remove 2 blank translations on Danish, Dutch"
+    },
+    {
+      "path": "Documentation/git-applypatch.txt",
+      "born": 1124786987,
+      "died": 1180059925,
+      "sha": "59c8e2cb2aee2e4eb75007602b264bc4e7928bc0",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-applypatch"
+    },
+    {
+      "path": "Documentation/git-resolve.txt",
+      "born": 1115760750,
+      "died": 1170873423,
+      "sha": "207dfa07919baba034291f1d5169f86272839d59",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-resolve."
+    },
+    {
+      "path": "Documentation/howto/make-dist.txt",
+      "born": 1124094353,
+      "died": 1179029680,
+      "sha": "82c8bf28f8e4b5d2c647289abccb69b5fe69d3b1",
+      "author": "J. Bruce Fields",
+      "subject": "user-manual: move howto/make-dist.txt into user manual"
+    },
+    {
+      "path": "Documentation/howto/using-topic-branches.txt",
+      "born": 1124145412,
+      "died": 1179035327,
+      "sha": "9e2163ea45b688e9de4744ebb9b01ea7e1ed8d56",
+      "author": "J. Bruce Fields",
+      "subject": "user-manual: move howto/using-topic-branches into manual"
+    },
+    {
+      "path": "Documentation/git-applymbox.txt",
+      "born": 1124786987,
+      "died": 1179619813,
+      "sha": "d45cc6e2670bbfecb16c608a2bb0e3f358a9ece7",
+      "author": "Petr Baudis",
+      "subject": "git-applymbox: Remove command"
+    },
+    {
+      "path": "object-refs.c",
+      "born": 1150656302,
+      "died": 1203975966,
+      "sha": "7914053ba9901be1f1530f46e8e2e6ee6f4ae5b1",
+      "author": "Martin Koegler",
+      "subject": "Remove unused object-ref code"
+    },
+    {
+      "path": "t/lib-httpd/apply-one-time-sed.sh",
+      "born": 1530138618,
+      "died": 1582809791,
+      "sha": "eafff6e41e6a16c23764dcd31373bedd61572cf1",
+      "author": "Johannes Schindelin",
+      "subject": "t/lib-httpd: avoid using macOS' sed"
+    },
+    {
+      "path": "merge-file.h",
+      "born": 1302201084,
+      "died": 1354835281,
+      "sha": "fa2364ec3457cc107e47d617779f1ffa23647ca4",
+      "author": "Junio C Hamano",
+      "subject": "Which merge_file() function do you mean?"
+    },
+    {
+      "path": "builtin-diff-stages.c",
+      "born": 1118355193,
+      "died": 1170896626,
+      "sha": "4cc41a16c15a6d73b13f9211eb8bf49ec869705f",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-diff-stages."
+    },
+    {
+      "path": "Documentation/git-diff-stages.txt",
+      "born": 1119212093,
+      "died": 1170896626,
+      "sha": "4cc41a16c15a6d73b13f9211eb8bf49ec869705f",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-diff-stages."
+    },
+    {
+      "path": "builtin/rebase--helper.c",
+      "born": 1486678986,
+      "died": 1538085370,
+      "sha": "34b47315d9721a576b9536492cca0c11588113a2",
+      "author": "Alban Gruin",
+      "subject": "rebase -i: move rebase--helper modes to rebase--interactive"
+    },
+    {
+      "path": "Documentation/sort_glossary.pl",
+      "born": 1124378937,
+      "died": 1174251757,
+      "sha": "f562e6f3169f652dd9e840286e43d9e8ca45cf14",
+      "author": "J. Bruce Fields",
+      "subject": "glossary: stop generating automatically"
+    },
+    {
+      "path": "git-revert.sh",
+      "born": 1123651817,
+      "died": 1172723190,
+      "sha": "9509af686bffdbd7c3f17faf3c07d2034d480ffc",
+      "author": "Johannes Schindelin",
+      "subject": "Make git-revert & git-cherry-pick a builtin"
+    },
+    {
+      "path": "fetch-object.c",
+      "born": 1512493129,
+      "died": 1561470037,
+      "sha": "db27dca5cfe41ffa62f3a34cff2f7fafb2547307",
+      "author": "Christian Couder",
+      "subject": "Remove fetch-object.{c,h} in favor of promisor-remote.{c,h}"
+    },
+    {
+      "path": "fetch-object.h",
+      "born": 1512493129,
+      "died": 1561470037,
+      "sha": "db27dca5cfe41ffa62f3a34cff2f7fafb2547307",
+      "author": "Christian Couder",
+      "subject": "Remove fetch-object.{c,h} in favor of promisor-remote.{c,h}"
+    },
+    {
+      "path": "contrib/remote-helpers/Makefile",
+      "born": 1351995212,
+      "died": 1400620691,
+      "sha": "b2c851a8e67da752d8a5dbde5a9dae6e3428a4c9",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'jc/graduate-remote-hg-bzr' (early part)\""
+    },
+    {
+      "path": "contrib/remote-helpers/test-hg.sh",
+      "born": 1351995212,
+      "died": 1400620691,
+      "sha": "b2c851a8e67da752d8a5dbde5a9dae6e3428a4c9",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'jc/graduate-remote-hg-bzr' (early part)\""
+    },
+    {
+      "path": "contrib/remote-helpers/test-hg-bidi.sh",
+      "born": 1351995214,
+      "died": 1400620691,
+      "sha": "b2c851a8e67da752d8a5dbde5a9dae6e3428a4c9",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'jc/graduate-remote-hg-bzr' (early part)\""
+    },
+    {
+      "path": "contrib/remote-helpers/test-hg-hg-git.sh",
+      "born": 1351995215,
+      "died": 1400620691,
+      "sha": "b2c851a8e67da752d8a5dbde5a9dae6e3428a4c9",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'jc/graduate-remote-hg-bzr' (early part)\""
+    },
+    {
+      "path": "compat/vcbuild/include/termios.h",
+      "born": 1271662640,
+      "died": 1320088364,
+      "sha": "439fbb807259ad52f1af86ca5e5c98b5f189a246",
+      "author": "Vincent van Ravesteijn",
+      "subject": "MSVC: Remove unneeded header stubs"
+    },
+    {
+      "path": "contrib/remote-helpers/test-bzr.sh",
+      "born": 1352643596,
+      "died": 1400620691,
+      "sha": "b2c851a8e67da752d8a5dbde5a9dae6e3428a4c9",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'jc/graduate-remote-hg-bzr' (early part)\""
+    },
+    {
+      "path": "Documentation/howto/isolate-bugs-with-bisect.txt",
+      "born": 1131417925,
+      "died": 1179028344,
+      "sha": "4db75b70d1a4c56bb6d91e03e6f9a84bccb6c760",
+      "author": "J. Bruce Fields",
+      "subject": "Documentation: remove howto's now incorporated into manual"
+    },
+    {
+      "path": "mru.c",
+      "born": 1469765219,
+      "died": 1516751211,
+      "sha": "ec2dd32c705f43ef133a54cee99426c44eb3ab88",
+      "author": "Gargi Sharma",
+      "subject": "mru: Replace mru.[ch] with list.h implementation"
+    },
+    {
+      "path": "mru.h",
+      "born": 1469765219,
+      "died": 1516751211,
+      "sha": "ec2dd32c705f43ef133a54cee99426c44eb3ab88",
+      "author": "Gargi Sharma",
+      "subject": "mru: Replace mru.[ch] with list.h implementation"
+    },
+    {
+      "path": "compat/cygwin.c",
+      "born": 1499092897,
+      "died": 1544848410,
+      "sha": "1cadad6f658bfb3ab54b25dd04bac372253473b6",
+      "author": "Torsten Bögershausen",
+      "subject": "git clone <url> C:\\cygwin\\home\\USER\\repo' is working (again)"
+    },
+    {
+      "path": "compat/cygwin.h",
+      "born": 1499092897,
+      "died": 1544848410,
+      "sha": "1cadad6f658bfb3ab54b25dd04bac372253473b6",
+      "author": "Torsten Bögershausen",
+      "subject": "git clone <url> C:\\cygwin\\home\\USER\\repo' is working (again)"
+    },
+    {
+      "path": "mergetools/defaults",
+      "born": 1313652226,
+      "died": 1359247572,
+      "sha": "073678b8e6324a155fa99f40eee0637941a70a34",
+      "author": "David Aguilar",
+      "subject": "mergetools: simplify how we handle \"vim\" and \"defaults\""
+    },
+    {
+      "path": "git-shortlog.perl",
+      "born": 1117941695,
+      "died": 1161516211,
+      "sha": "b8ec59234ba2c1833e29eece9ed87f7a471cbae2",
+      "author": "Johannes Schindelin",
+      "subject": "Build in shortlog"
+    },
+    {
+      "path": "t/harness",
+      "born": 1281278964,
+      "died": 1324660098,
+      "sha": "d24fbca7a5dcce2eb5e41266dd1be111b47a730c",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "Remove Git's support for smoke testing"
+    },
+    {
+      "path": "templates/remotes--",
+      "born": 1124532342,
+      "died": 1166521837,
+      "sha": "75c384efb52d0e3eb1e8c2f53668b4066fe6a8d6",
+      "author": "Junio C Hamano",
+      "subject": "Do not create $GIT_DIR/remotes/ directory anymore."
+    },
+    {
+      "path": "git-branch.sh",
+      "born": 1121142623,
+      "died": 1161638865,
+      "sha": "c31820c26b8f164433e67d28c403ca0df0316055",
+      "author": "Lars Hjemli",
+      "subject": "Make git-branch a builtin"
+    },
+    {
+      "path": "t/t5100/0010",
+      "born": 1215726093,
+      "died": 1256124915,
+      "sha": "66bcb6a68f8759ab7a7b5ca47085ab1c1402062e",
+      "author": "Johannes Sixt",
+      "subject": "Remove a left-over file from t/t5100"
+    },
+    {
+      "path": "builtin-runstatus.c",
+      "born": 1157702734,
+      "died": 1197698905,
+      "sha": "fa4701601a62664a9246a211c5d26f238820737e",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-runstatus for real."
+    },
+    {
+      "path": "templates/hooks--post-receive",
+      "born": 1175282186,
+      "died": 1214358321,
+      "sha": "f98f8cbac01e0d5dbb30660d7ea70af6a1439dfd",
+      "author": "Junio C Hamano",
+      "subject": "Ship sample hooks with .sample suffix"
+    },
+    {
+      "path": "t/unit-tests/t-strbuf.c",
+      "born": 1699555843,
+      "died": 1738361659,
+      "sha": "4b995465b2ed97cb6df5d48bcb843f7f631627bf",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert strbuf test to use clar test framework"
+    },
+    {
+      "path": "git-prune.sh",
+      "born": 1113851710,
+      "died": 1152206182,
+      "sha": "ba84a797e76c27932e0b317c7ce54925e81093f7",
+      "author": "Linus Torvalds",
+      "subject": "builtin \"git prune\""
+    },
+    {
+      "path": "azure-pipelines.yml",
+      "born": 1548771569,
+      "died": 1586539091,
+      "sha": "6081d3898fe5e33e739cc0771f6df102b30b1db6",
+      "author": "Johannes Schindelin",
+      "subject": "ci: retire the Azure Pipelines definition"
+    },
+    {
+      "path": "git-merge-recursive-old.py",
+      "born": 1126399587,
+      "died": 1164012571,
+      "sha": "7cdbff14d4823c3a3d64c2011ab0b23f794efef8",
+      "author": "Junio C Hamano",
+      "subject": "remove merge-recursive-old"
+    },
+    {
+      "path": "gitMergeCommon.py",
+      "born": 1126399587,
+      "died": 1164012571,
+      "sha": "7cdbff14d4823c3a3d64c2011ab0b23f794efef8",
+      "author": "Junio C Hamano",
+      "subject": "remove merge-recursive-old"
+    },
+    {
+      "path": "compat/vcbuild/include/dirent.h",
+      "born": 1253089224,
+      "died": 1290537509,
+      "sha": "d1b6e6e015501272c7491b3a4adf3cd3904edefa",
+      "author": "Erik Faye-Lund",
+      "subject": "win32: use our own dirent.h"
+    },
+    {
+      "path": "compat/subprocess.py",
+      "born": 1127184474,
+      "died": 1164012571,
+      "sha": "7cdbff14d4823c3a3d64c2011ab0b23f794efef8",
+      "author": "Junio C Hamano",
+      "subject": "remove merge-recursive-old"
+    },
+    {
+      "path": "Documentation/diff-heuristic-options.txt",
+      "born": 1473068693,
+      "died": 1509289948,
+      "sha": "bab76141da04ab094ece449e2127ef43a8fa60c8",
+      "author": "Carlos Martín Nieto",
+      "subject": "diff: --indent-heuristic is no longer experimental"
+    },
+    {
+      "path": "hash-ll.h",
+      "born": 1682194640,
+      "died": 1718347832,
+      "sha": "8a676bdc5c3a9377322834326605b3804c7c54bf",
+      "author": "Patrick Steinhardt",
+      "subject": "hash-ll: merge with \"hash.h\""
+    },
+    {
+      "path": "get-tar-commit-id.c",
+      "born": 1114829464,
+      "died": 1149948821,
+      "sha": "52ba03cbb1c718093946f5254187082bd7b32845",
+      "author": "Rene Scharfe",
+      "subject": "Built-in git-get-tar-commit-id"
+    },
+    {
+      "path": "contrib/ciabot/INSTALL",
+      "born": 1345695053,
+      "died": 1380227582,
+      "sha": "6dab2781a1dea0c5dd52ac3bddaed08ec08e8969",
+      "author": "Stefan Beller",
+      "subject": "contrib: remove ciabot"
+    },
+    {
+      "path": "Documentation/git-runstatus.txt",
+      "born": 1163859349,
+      "died": 1197698905,
+      "sha": "fa4701601a62664a9246a211c5d26f238820737e",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-runstatus for real."
+    },
+    {
+      "path": "git-push.sh",
+      "born": 1120857865,
+      "died": 1154533062,
+      "sha": "ec19a22b74d39da1bf22e10acadc7f712a4976c5",
+      "author": "Jeff King",
+      "subject": "git-push: remove obsolete git-push.sh"
+    },
+    {
+      "path": "index.c",
+      "born": 1116192192,
+      "died": 1149623509,
+      "sha": "021b6e454944a4fba878651ebf9bfe0a3f6c3077",
+      "author": "Junio C Hamano",
+      "subject": "Make index file locking code reusable to others."
+    },
+    {
+      "path": "t/unit-tests/t-mem-pool.c",
+      "born": 1703791146,
+      "died": 1737116964,
+      "sha": "c143dfa7ed4115d1fd7d23150a0314768377f108",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert mem-pool test to use clar test framework"
+    },
+    {
+      "path": "git-legacy-stash.sh",
+      "born": 1551136589,
+      "died": 1583257573,
+      "sha": "8a2cd3f5123ac822fd64ca8efc4f84e122a1edb3",
+      "author": "Thomas Gummerer",
+      "subject": "stash: remove the stash.useBuiltin setting"
+    },
+    {
+      "path": "t/unit-tests/clar/test/clar_test.h",
+      "born": 1725459408,
+      "died": 1757509798,
+      "sha": "e7f04f651ac4550db3572720027503617d62ffeb",
+      "author": "Patrick Steinhardt",
+      "subject": "t/unit-tests: update clar to fcbed04"
+    },
+    {
+      "path": "t/unit-tests/t-prio-queue.c",
+      "born": 1705865325,
+      "died": 1737116965,
+      "sha": "8b702f93dd4d239acd07f9a4991be3297ef333c9",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: adapt priority queue test to use clar test framework"
+    },
+    {
+      "path": "clone-pack.c",
+      "born": 1120603537,
+      "died": 1150872866,
+      "sha": "efc7fa5355da79326f92716eef37ddd71c7ec034",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-clone-pack"
+    },
+    {
+      "path": "git-whatchanged.sh",
+      "born": 1116355633,
+      "died": 1146550498,
+      "sha": "7b763f7c6536f40090b06c79896a147ba97b0b03",
+      "author": "Junio C Hamano",
+      "subject": "builtin-log/whatchanged/show: make them official."
+    },
+    {
+      "path": "git-rerere.perl",
+      "born": 1138518924,
+      "died": 1168321958,
+      "sha": "3f43d72392b6c0477debd7edbd49bae9b7f41e60",
+      "author": "Junio C Hamano",
+      "subject": "rm git-rerere.perl -- it is now a built-in."
+    },
+    {
+      "path": "Documentation/git-clone-pack.txt",
+      "born": 1121311554,
+      "died": 1150872866,
+      "sha": "efc7fa5355da79326f92716eef37ddd71c7ec034",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-clone-pack"
+    },
+    {
+      "path": "diffcore-pathspec.c",
+      "born": 1116781477,
+      "died": 1144709844,
+      "sha": "77882f60d9df2fd410ba7d732b01738315643c05",
+      "author": "Junio C Hamano",
+      "subject": "Retire diffcore-pathspec."
+    },
+    {
+      "path": "git-diff.sh",
+      "born": 1118700574,
+      "died": 1146549498,
+      "sha": "8ab99476ec2298a43e94949e0bb7aa5125793a28",
+      "author": "Junio C Hamano",
+      "subject": "builtin-diff: call it \"git-diff\", really."
+    },
+    {
+      "path": "fetch-clone.c",
+      "born": 1134627458,
+      "died": 1162418783,
+      "sha": "da093d37506f034bfb14e6de26cce9c14b1a1216",
+      "author": "Nicolas Pitre",
+      "subject": "improve fetch-pack's handling of kept packs"
+    },
+    {
+      "path": "git-format-patch.sh",
+      "born": 1120594745,
+      "died": 1148204901,
+      "sha": "685637381a967cd7388495f97b12b7cf177abbb4",
+      "author": "Junio C Hamano",
+      "subject": "git-format-patch: now built-in."
+    },
+    {
+      "path": "git-log.sh",
+      "born": 1117642406,
+      "died": 1145044030,
+      "sha": "e3a125a94d34d22a8ca53e84949a1bb38cd6e425",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-log.sh (take #4)"
+    },
+    {
+      "path": "t/unit-tests/t-trailer.c",
+      "born": 1714625659,
+      "died": 1741088002,
+      "sha": "bc9342771b7438ddf785960cd418ab8c6a7aebef",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert trailer test to use clar"
+    },
+    {
+      "path": "contrib/colordiff/README",
+      "born": 1144821914,
+      "died": 1170808396,
+      "sha": "a7fd83b0b06c518c90b59836264cf93efce0795f",
+      "author": "Junio C Hamano",
+      "subject": "Remove contrib/colordiff"
+    },
+    {
+      "path": "contrib/colordiff/colordiff.perl",
+      "born": 1144821914,
+      "died": 1170808396,
+      "sha": "a7fd83b0b06c518c90b59836264cf93efce0795f",
+      "author": "Junio C Hamano",
+      "subject": "Remove contrib/colordiff"
+    },
+    {
+      "path": "test-absolute-path.c",
+      "born": 1185928139,
+      "died": 1211266140,
+      "sha": "d553e737897e8edbbc2092bf345fc58b2dae5251",
+      "author": "David Reiss",
+      "subject": "Fold test-absolute-path into test-path-utils"
+    },
+    {
+      "path": "contrib/coccinelle/tests/unused.c",
+      "born": 1657028819,
+      "died": 1682024030,
+      "sha": "138ef8068c54d72c9bd1b09753408fde7750ec86",
+      "author": "SZEDER Gábor",
+      "subject": "cocci: remove 'unused.cocci'"
+    },
+    {
+      "path": "contrib/coccinelle/tests/unused.res",
+      "born": 1657028819,
+      "died": 1682024030,
+      "sha": "138ef8068c54d72c9bd1b09753408fde7750ec86",
+      "author": "SZEDER Gábor",
+      "subject": "cocci: remove 'unused.cocci'"
+    },
+    {
+      "path": "contrib/coccinelle/unused.cocci",
+      "born": 1657028819,
+      "died": 1682024030,
+      "sha": "138ef8068c54d72c9bd1b09753408fde7750ec86",
+      "author": "SZEDER Gábor",
+      "subject": "cocci: remove 'unused.cocci'"
+    },
+    {
+      "path": "git-fmt-merge-msg.perl",
+      "born": 1127375722,
+      "died": 1151939923,
+      "sha": "00449f992b629f7f7884fb2cf46ff411a2a4f381",
+      "author": "Johannes Schindelin",
+      "subject": "Make git-fmt-merge-msg a builtin"
+    },
+    {
+      "path": "count-delta.c",
+      "born": 1116961772,
+      "died": 1141469479,
+      "sha": "f5948cfe673ec65c09b926249cc02ab4451243fa",
+      "author": "Junio C Hamano",
+      "subject": "count-delta: no need for this anymore."
+    },
+    {
+      "path": "count-delta.h",
+      "born": 1116961772,
+      "died": 1141469479,
+      "sha": "f5948cfe673ec65c09b926249cc02ab4451243fa",
+      "author": "Junio C Hamano",
+      "subject": "count-delta: no need for this anymore."
+    },
+    {
+      "path": "git-mv.perl",
+      "born": 1130084134,
+      "died": 1153878755,
+      "sha": "11be42a47632a6f7219d34f5e312aa20ae076142",
+      "author": "Johannes Schindelin",
+      "subject": "Make git-mv a builtin"
+    },
+    {
+      "path": "git-count-objects.sh",
+      "born": 1122769907,
+      "died": 1146549939,
+      "sha": "468eb79ed453017151c1230057986a7a79264395",
+      "author": "Junio C Hamano",
+      "subject": "builtin-count-objects: make it official."
+    },
+    {
+      "path": "contrib/scalar/.gitignore",
+      "born": 1638538456,
+      "died": 1662134203,
+      "sha": "7b5c93c6c6847b4b6037e38418bc8bbb8c2eada8",
+      "author": "Victoria Dye",
+      "subject": "scalar: include in standard Git build & installation"
+    },
+    {
+      "path": "contrib/scalar/Makefile",
+      "born": 1638538456,
+      "died": 1662134203,
+      "sha": "7b5c93c6c6847b4b6037e38418bc8bbb8c2eada8",
+      "author": "Victoria Dye",
+      "subject": "scalar: include in standard Git build & installation"
+    },
+    {
+      "path": "contrib/scalar/t/Makefile",
+      "born": 1638538458,
+      "died": 1662134203,
+      "sha": "7b5c93c6c6847b4b6037e38418bc8bbb8c2eada8",
+      "author": "Victoria Dye",
+      "subject": "scalar: include in standard Git build & installation"
+    },
+    {
+      "path": "compat/mkstemps.c",
+      "born": 1243758950,
+      "died": 1266877932,
+      "sha": "00787ed55adbc2350efa911bf0bdebf6ca08c095",
+      "author": "Matthieu Moy",
+      "subject": "Move gitmkstemps to path.c"
+    },
+    {
+      "path": "epoch.c",
+      "born": 1118072380,
+      "died": 1141168040,
+      "sha": "765ac8ec469f110e88376e4fac05d0ed475bcb28",
+      "author": "Linus Torvalds",
+      "subject": "Rip out merge-order and make \"git log <paths>...\" work again."
+    },
+    {
+      "path": "epoch.h",
+      "born": 1118072380,
+      "died": 1141168040,
+      "sha": "765ac8ec469f110e88376e4fac05d0ed475bcb28",
+      "author": "Linus Torvalds",
+      "subject": "Rip out merge-order and make \"git log <paths>...\" work again."
+    },
+    {
+      "path": "t/t6001-rev-list-merge-order.sh",
+      "born": 1118241461,
+      "died": 1141168040,
+      "sha": "765ac8ec469f110e88376e4fac05d0ed475bcb28",
+      "author": "Linus Torvalds",
+      "subject": "Rip out merge-order and make \"git log <paths>...\" work again."
+    },
+    {
+      "path": "t/unit-tests/t-oidtree.c",
+      "born": 1717865829,
+      "died": 1740478244,
+      "sha": "149585079facfbdb5713bb8852caea2068cd4f28",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert oidtree test to use clar test framework"
+    },
+    {
+      "path": "t/unit-tests/t-strcmp-offset.c",
+      "born": 1716151482,
+      "died": 1738361660,
+      "sha": "af8bf677c150144166454f311642825a0b08e506",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert strcmp-offset test to use clar test framework"
+    },
+    {
+      "path": "git-status.sh",
+      "born": 1117482660,
+      "died": 1139561159,
+      "sha": "cf7bb589af739563c90dc32b4901bea73aaaa9d0",
+      "author": "Junio C Hamano",
+      "subject": "git-status -v"
+    },
+    {
+      "path": "git-add.sh",
+      "born": 1126139183,
+      "died": 1147926064,
+      "sha": "c699f9b924d763b762df932769d91e3d053634a8",
+      "author": "Linus Torvalds",
+      "subject": "Remove old \"git-add.sh\" remnants"
+    },
+    {
+      "path": "t/unit-tests/t-example-decorate.c",
+      "born": 1716901105,
+      "died": 1738361658,
+      "sha": "e0f807bdad096ef6a4d9f29de333d65d8282aeb1",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: adapt example decorate test to use clar test framework"
+    },
+    {
+      "path": "git-grep.sh",
+      "born": 1126551970,
+      "died": 1147823191,
+      "sha": "63dffdf03da65ddf1a02c3215ad15ba109189d42",
+      "author": "Linus Torvalds",
+      "subject": "Remove old \"git-grep.sh\" remnants"
+    },
+    {
+      "path": "Documentation/technical/api-path-list.txt",
+      "born": 1195976884,
+      "died": 1216663429,
+      "sha": "c455c87c5cd42bbbe586b31cea1143132f3a39e4",
+      "author": "Johannes Schindelin",
+      "subject": "Rename path_list to string_list"
+    },
+    {
+      "path": "t/unit-tests/t-oidmap.c",
+      "born": 1719988193,
+      "died": 1740478243,
+      "sha": "69bc044def16e8d8f85cd321b00ae53abe96a567",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert oidmap test to use clar test framework"
+    },
+    {
+      "path": "git-annotate.perl",
+      "born": 1140432369,
+      "died": 1160389925,
+      "sha": "f789e347465dded7fcec3a605473fa3f549792d8",
+      "author": "Ryan Anderson",
+      "subject": "Remove git-annotate.perl and create a builtin-alias for git-blame"
+    },
+    {
+      "path": "Documentation/core-intro.txt",
+      "born": 1169057079,
+      "died": 1188792079,
+      "sha": "40dac517ee09e2d0d5ae7b4f904f29b36fa82ef2",
+      "author": "J. Bruce Fields",
+      "subject": "documentation: replace Discussion section by link to user-manual chapter"
+    },
+    {
+      "path": "contrib/scalar/README.md",
+      "born": 1638538455,
+      "died": 1657584367,
+      "sha": "72d3a5da32a095abe1fdb7534a6c7e0451ae3021",
+      "author": "Victoria Dye",
+      "subject": "scalar: convert README.md into a technical design doc"
+    },
+    {
+      "path": "check-ref-format.c",
+      "born": 1129421414,
+      "died": 1147954555,
+      "sha": "9370bae2cef351617272aa142fbe4ce039833d13",
+      "author": "Lukas Sandström",
+      "subject": "Make git-check-format-ref a builtin."
+    },
+    {
+      "path": "t/t8005/cp1251.txt",
+      "born": 1224622557,
+      "died": 1243036026,
+      "sha": "bb43414b371c663189f4ee32949d82303cac918c",
+      "author": "Brandon Casey",
+      "subject": "t8005: convert CP1251 character set to ISO8859-5"
+    },
+    {
+      "path": "t/t9103-git-svn-graft-branches.sh",
+      "born": 1151462351,
+      "died": 1168930766,
+      "sha": "d05d72e07e49869fe988d4d99e6ac60711570db5",
+      "author": "Eric Wong",
+      "subject": "git-svn: remove graft-branches command"
+    },
+    {
+      "path": "builtin/rebase--interactive.c",
+      "born": 1538085367,
+      "died": 1555511437,
+      "sha": "0609b741a43dee2934ceb76850fea5963ab0c8f6",
+      "author": "Phillip Wood",
+      "subject": "rebase -i: combine rebase--interactive.c with rebase.c"
+    },
+    {
+      "path": "t/unit-tests/t-oid-array.c",
+      "born": 1725225989,
+      "died": 1740478242,
+      "sha": "869a1edf4470fab379fdead671036d6906112da2",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: convert oid-array test to use clar test framework"
+    },
+    {
+      "path": "debian/changelog",
+      "born": 1121390791,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/control",
+      "born": 1121390791,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/copyright",
+      "born": 1121390791,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/docs",
+      "born": 1121390791,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/git-core.doc-base",
+      "born": 1121390791,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/rules",
+      "born": 1121390791,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/compat",
+      "born": 1122014167,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "t/t5501-old-fetch-and-upload.sh",
+      "born": 1130467683,
+      "died": 1144798539,
+      "sha": "5ca64e488fcf4574fd1b52f7d523d9f31fbead4f",
+      "author": "Junio C Hamano",
+      "subject": "Retire t5501-old-fetch-and-upload test."
+    },
+    {
+      "path": "rev-tree.c",
+      "born": 1113252910,
+      "died": 1126935055,
+      "sha": "9dcc829fe13b7c843a1df6c38479d5b8b8c7d20f",
+      "author": "Junio C Hamano",
+      "subject": "Retire rev-tree."
+    },
+    {
+      "path": "export.c",
+      "born": 1113944434,
+      "died": 1126934496,
+      "sha": "0fe51391a80919870f94ddb442df234bb2223f3b",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-export."
+    },
+    {
+      "path": "debian/git-core.files",
+      "born": 1123718076,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/git-tk.files",
+      "born": 1123718076,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "tools/Makefile",
+      "born": 1113288410,
+      "died": 1126120976,
+      "sha": "597c9cc540c2ca5d0b0eeaa3f453dffa14afab6d",
+      "author": "Junio C Hamano",
+      "subject": "Flatten tools/ directory to make build procedure simpler."
+    },
+    {
+      "path": "diff-helper.c",
+      "born": 1114478805,
+      "died": 1127283879,
+      "sha": "5cfcd07c931e6029a77f9393309f7d0ec7cdc118",
+      "author": "Junio C Hamano",
+      "subject": "Retire diff-helper."
+    },
+    {
+      "path": "generate-macos-wrapper.sh",
+      "born": 1741687639,
+      "died": 1753949186,
+      "sha": "df41037be019863d1de86e5bacce91d7218758b1",
+      "author": "Carlo Marcelo Arenas Belón",
+      "subject": "git-gui: retire Git Gui.app"
+    },
+    {
+      "path": "contrib/git-svn/.gitignore",
+      "born": 1140461849,
+      "died": 1152170056,
+      "sha": "60d02ccc18408e54ace8692532fcc73d4035b3c2",
+      "author": "Eric Wong",
+      "subject": "git-svn: migrate out of contrib"
+    },
+    {
+      "path": "contrib/git-svn/Makefile",
+      "born": 1140461849,
+      "died": 1152170056,
+      "sha": "60d02ccc18408e54ace8692532fcc73d4035b3c2",
+      "author": "Eric Wong",
+      "subject": "git-svn: migrate out of contrib"
+    },
+    {
+      "path": "debian/.gitignore",
+      "born": 1125054005,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "Documentation/git-diff-helper.txt",
+      "born": 1115760750,
+      "died": 1127283879,
+      "sha": "5cfcd07c931e6029a77f9393309f7d0ec7cdc118",
+      "author": "Junio C Hamano",
+      "subject": "Retire diff-helper."
+    },
+    {
+      "path": "git-external-diff-script",
+      "born": 1117099865,
+      "died": 1128408439,
+      "sha": "e9b2e586181ae7631a048b88221fb857706900e9",
+      "author": "Junio C Hamano",
+      "subject": "Remove unused external-diff script. Signed-off-by: Junio C Hamano <junkio@cox.net>"
+    },
+    {
+      "path": "Documentation/git-rev-tree.txt",
+      "born": 1115760750,
+      "died": 1126935055,
+      "sha": "9dcc829fe13b7c843a1df6c38479d5b8b8c7d20f",
+      "author": "Junio C Hamano",
+      "subject": "Retire rev-tree."
+    },
+    {
+      "path": "Documentation/git-export.txt",
+      "born": 1115760750,
+      "died": 1126934496,
+      "sha": "0fe51391a80919870f94ddb442df234bb2223f3b",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-export."
+    },
+    {
+      "path": "builtin-upload-tar.c",
+      "born": 1148003204,
+      "died": 1159134121,
+      "sha": "fd88d9c81ecdefd656b01f288ed9127b7abef53e",
+      "author": "Junio C Hamano",
+      "subject": "Remove upload-tar and make git-tar-tree a thin wrapper to git-archive"
+    },
+    {
+      "path": "t/t7106-reset-sequence.sh",
+      "born": 1312454352,
+      "died": 1323522228,
+      "sha": "a7eff1e027270062c4c08f11d63b4103f3d917fe",
+      "author": "Jonathan Nieder",
+      "subject": "Revert \"reset: Make reset remove the sequencer state\""
+    },
+    {
+      "path": "t/t0080-vcs-svn.sh",
+      "born": 1281391871,
+      "died": 1292236003,
+      "sha": "cba3546a43c64e2078664dbb6469aadf6bc473d3",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop obj_pool"
+    },
+    {
+      "path": "test-obj-pool.c",
+      "born": 1281391871,
+      "died": 1292236003,
+      "sha": "cba3546a43c64e2078664dbb6469aadf6bc473d3",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop obj_pool"
+    },
+    {
+      "path": "vcs-svn/obj_pool.h",
+      "born": 1281391871,
+      "died": 1292236003,
+      "sha": "cba3546a43c64e2078664dbb6469aadf6bc473d3",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop obj_pool"
+    },
+    {
+      "path": "test-treap.c",
+      "born": 1281392254,
+      "died": 1292235797,
+      "sha": "5db348dbd51cdeac711521d1fa7258785e72d202",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop treap"
+    },
+    {
+      "path": "vcs-svn/trp.h",
+      "born": 1281392254,
+      "died": 1292235797,
+      "sha": "5db348dbd51cdeac711521d1fa7258785e72d202",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop treap"
+    },
+    {
+      "path": "vcs-svn/trp.txt",
+      "born": 1281392254,
+      "died": 1292235797,
+      "sha": "5db348dbd51cdeac711521d1fa7258785e72d202",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop treap"
+    },
+    {
+      "path": "test-string-pool.c",
+      "born": 1281393282,
+      "died": 1292235456,
+      "sha": "28c5d9ed2a2bc562bc8c50092f52f58b3aa08039",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop string_pool"
+    },
+    {
+      "path": "vcs-svn/string_pool.c",
+      "born": 1281393282,
+      "died": 1292235456,
+      "sha": "28c5d9ed2a2bc562bc8c50092f52f58b3aa08039",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop string_pool"
+    },
+    {
+      "path": "vcs-svn/string_pool.h",
+      "born": 1281393282,
+      "died": 1292235456,
+      "sha": "28c5d9ed2a2bc562bc8c50092f52f58b3aa08039",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop string_pool"
+    },
+    {
+      "path": "vcs-svn/string_pool.txt",
+      "born": 1281393282,
+      "died": 1292235456,
+      "sha": "28c5d9ed2a2bc562bc8c50092f52f58b3aa08039",
+      "author": "David Barr",
+      "subject": "vcs-svn: drop string_pool"
+    },
+    {
+      "path": "gitenv.c",
+      "born": 1115686676,
+      "died": 1126302534,
+      "sha": "a9ab586a5db015d200dfdadcf5876d62f15dd36c",
+      "author": "Junio C Hamano",
+      "subject": "Retire support for old environment variables."
+    },
+    {
+      "path": "git-octopus.sh",
+      "born": 1124531922,
+      "died": 1135044211,
+      "sha": "e32faa8adbc8ba9803088e849bc26680134c853c",
+      "author": "Junio C Hamano",
+      "subject": "Remove \"octopus\"."
+    },
+    {
+      "path": "ci/run-build.sh",
+      "born": 1505054668,
+      "died": 1515432134,
+      "sha": "3c93b82920506a62ebdf3b6453d91b44aae0be97",
+      "author": "SZEDER Gábor",
+      "subject": "travis-ci: build Git during the 'script' phase"
+    },
+    {
+      "path": "t/t0100-environment-names.sh",
+      "born": 1116049962,
+      "died": 1126302534,
+      "sha": "a9ab586a5db015d200dfdadcf5876d62f15dd36c",
+      "author": "Junio C Hamano",
+      "subject": "Retire support for old environment variables."
+    },
+    {
+      "path": "t/t0110-environment-names-old.sh",
+      "born": 1116060342,
+      "died": 1126302534,
+      "sha": "a9ab586a5db015d200dfdadcf5876d62f15dd36c",
+      "author": "Junio C Hamano",
+      "subject": "Retire support for old environment variables."
+    },
+    {
+      "path": "git-apply-patch-script",
+      "born": 1114965192,
+      "died": 1125102427,
+      "sha": "e47e35acdda5e334befcde6ffaf207cb5a63b6f4",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-apply-patch-script."
+    },
+    {
+      "path": "Documentation/git-octopus.txt",
+      "born": 1124925788,
+      "died": 1135044211,
+      "sha": "e32faa8adbc8ba9803088e849bc26680134c853c",
+      "author": "Junio C Hamano",
+      "subject": "Remove \"octopus\"."
+    },
+    {
+      "path": "check-files.c",
+      "born": 1113290594,
+      "died": 1123121632,
+      "sha": "20f6633112c2a95b4907b4ff2e41e3c450395d34",
+      "author": "Junio C Hamano",
+      "subject": "Retire check-files."
+    },
+    {
+      "path": "git-rename.perl",
+      "born": 1122169942,
+      "died": 1131890880,
+      "sha": "1331df878113037aabc496860b49ed14a762517c",
+      "author": "Josef Weidendorfer",
+      "subject": "Remove git-rename. git-mv does the same"
+    },
+    {
+      "path": "Documentation/git-rename.txt",
+      "born": 1122271991,
+      "died": 1131890880,
+      "sha": "1331df878113037aabc496860b49ed14a762517c",
+      "author": "Josef Weidendorfer",
+      "subject": "Remove git-rename. git-mv does the same"
+    },
+    {
+      "path": "Documentation/git-upload-tar.txt",
+      "born": 1149704110,
+      "died": 1159134121,
+      "sha": "fd88d9c81ecdefd656b01f288ed9127b7abef53e",
+      "author": "Junio C Hamano",
+      "subject": "Remove upload-tar and make git-tar-tree a thin wrapper to git-archive"
+    },
+    {
+      "path": "Documentation/git-apply-patch-script.txt",
+      "born": 1115760750,
+      "died": 1125102427,
+      "sha": "e47e35acdda5e334befcde6ffaf207cb5a63b6f4",
+      "author": "Junio C Hamano",
+      "subject": "Remove git-apply-patch-script."
+    },
+    {
+      "path": "Documentation/howto/dangling-objects.txt",
+      "born": 1169790934,
+      "died": 1179028344,
+      "sha": "4db75b70d1a4c56bb6d91e03e6f9a84bccb6c760",
+      "author": "J. Bruce Fields",
+      "subject": "Documentation: remove howto's now incorporated into manual"
+    },
+    {
+      "path": "TODO",
+      "born": 1162887514,
+      "died": 1172039345,
+      "sha": "7391b2e9991e138786a2ac049ce7f276f7abce40",
+      "author": "Shawn O. Pearce",
+      "subject": "git-gui: Remove TODO list."
+    },
+    {
+      "path": "t/t5501-post-upload-pack.sh",
+      "born": 1251329950,
+      "died": 1260476231,
+      "sha": "1456b043fc0f0a395c35d6b5e55b0dad1b6e7acc",
+      "author": "Junio C Hamano",
+      "subject": "Remove post-upload-hook"
+    },
+    {
+      "path": "reftable/reftable.c",
+      "born": 1633638307,
+      "died": 1642691532,
+      "sha": "9391b88dab5145f01c9b8c3d79dba567058086e1",
+      "author": "Han-Wen Nienhuys",
+      "subject": "reftable: remove outdated file reftable.c"
+    },
+    {
+      "path": "cmd-rename.sh",
+      "born": 1126139183,
+      "died": 1135044140,
+      "sha": "ba922ccee7565c949b4db318e5c27997cbdbfdba",
+      "author": "Junio C Hamano",
+      "subject": "Remove unused cmd-rename.sh"
+    },
+    {
+      "path": "neue",
+      "born": 1700113477,
+      "died": 1708958183,
+      "sha": "4f66942215e773698e9c46eea0c305b4f1edc718",
+      "author": "Johannes Schindelin",
+      "subject": "neue: remove a bogus empty file"
+    },
+    {
+      "path": "compat/clipped-write.c",
+      "born": 1368224697,
+      "died": 1376981035,
+      "sha": "a487916dd51cd0e8949c1b739cb0a6a61ee03363",
+      "author": "Steffen Prohaska",
+      "subject": "Revert \"compat/clipped-write.c: large write(2) fails on Mac OS X/XNU\""
+    },
+    {
+      "path": "t/unit-tests/t-strvec.c",
+      "born": 1716810424,
+      "died": 1725459437,
+      "sha": "d7f0c47964adc7ec6b6f5ef211c91be822587fb0",
+      "author": "Patrick Steinhardt",
+      "subject": "t/unit-tests: convert strvec tests to use clar"
+    },
+    {
+      "path": "git",
+      "born": 1117642406,
+      "died": 1126139183,
+      "sha": "215a7ad1ef790467a4cd3f0dcffbd6e5f04c38f7",
+      "author": "Junio C Hamano",
+      "subject": "Big tool rename."
+    },
+    {
+      "path": "t/t8005/iso8859-5.txt",
+      "born": 1243036026,
+      "died": 1251532172,
+      "sha": "e71c008dce548ba882a604b255dd7945b3a61b21",
+      "author": "Nanako Shiraishi",
+      "subject": "Remove unused t/t8005/iso8859-5.txt"
+    },
+    {
+      "path": "generate-cmdlist.perl",
+      "born": 1432229960,
+      "died": 1440365469,
+      "sha": "82aec45b7d9dd235b6a490d2c93600e13c36c40d",
+      "author": "Eric Sunshine",
+      "subject": "generate-cmdlist: re-implement as shell script"
+    },
+    {
+      "path": "perl/Git.xs",
+      "born": 1151116469,
+      "died": 1159035647,
+      "sha": "18b0fc1ce1ef92716d4c5d5c7acd5d5a61a0a556",
+      "author": "Petr Baudis",
+      "subject": "Git.pm: Kill Git.xs for now"
+    },
+    {
+      "path": "t/t4150-am-subdir.sh",
+      "born": 1204619104,
+      "died": 1212271903,
+      "sha": "8ec00d0534c28763ed07533920daa47baca0d6a6",
+      "author": "Stephan Beyer",
+      "subject": "Merge t4150-am-subdir.sh and t4151-am.sh into t4150-am.sh"
+    },
+    {
+      "path": "git-rm.sh",
+      "born": 1140563091,
+      "died": 1148080774,
+      "sha": "d9b814cc97f16daac06566a5340121c446136d22",
+      "author": "Linus Torvalds",
+      "subject": "Add builtin \"git rm\" command"
+    },
+    {
+      "path": "t/t1005-read-tree-m-2way-emu23.sh",
+      "born": 1118453768,
+      "died": 1125900288,
+      "sha": "ee6566e8d70da682ac4926dd8a67ac821b2c1743",
+      "author": "Daniel Barkalow",
+      "subject": "[PATCH] Rewrite read-tree"
+    },
+    {
+      "path": "Documentation/git-check-files.txt",
+      "born": 1115760750,
+      "died": 1123145343,
+      "sha": "0dd385c44a309774476b923803eafd9bb73b4804",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-check-files documentation too."
+    },
+    {
+      "path": "git-add-script",
+      "born": 1118800565,
+      "died": 1126139183,
+      "sha": "215a7ad1ef790467a4cd3f0dcffbd6e5f04c38f7",
+      "author": "Junio C Hamano",
+      "subject": "Big tool rename."
+    },
+    {
+      "path": "contrib/coccinelle/index-compatibility.pending.cocci",
+      "born": 1668863252,
+      "died": 1676024919,
+      "sha": "dfd0a89374c6eba332dfa3f5670a29eaf96efa3b",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "cocci & cache.h: remove \"USE_THE_INDEX_COMPATIBILITY_MACROS\""
+    },
+    {
+      "path": "Documentation/technical/api-sub-process.txt",
+      "born": 1493998081,
+      "died": 1501093048,
+      "sha": "7e2e1bbb24a5a0868fc83f1eddf804574f9e4b54",
+      "author": "Jonathan Tan",
+      "subject": "Documentation: migrate sub-process docs to header"
+    },
+    {
+      "path": "contrib/mailmap.linux",
+      "born": 1163953731,
+      "died": 1171041508,
+      "sha": "ad34a028c126fde97359c9d67e8d634043670a21",
+      "author": "Nicolas Pitre",
+      "subject": "remove mailmap.linux"
+    },
+    {
+      "path": "generate-macos-app.sh",
+      "born": 1747118887,
+      "died": 1753949186,
+      "sha": "df41037be019863d1de86e5bacce91d7218758b1",
+      "author": "Carlo Marcelo Arenas Belón",
+      "subject": "git-gui: retire Git Gui.app"
+    },
+    {
+      "path": "Documentation/technical/cruft-packs.txt",
+      "born": 1653088652,
+      "died": 1659630520,
+      "sha": "6b6029dd1d347ce2c83a43afc275c5641b514ab4",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "docs: move cruft pack docs to gitformat-pack"
+    },
+    {
+      "path": "git-citool",
+      "born": 1162864259,
+      "died": 1169341207,
+      "sha": "41bdcda37376a5faa63028f01260890723c3fcfa",
+      "author": "Shawn O. Pearce",
+      "subject": "git-gui: Modified makefile to embed version into git-gui script."
+    },
+    {
+      "path": "t/t9109-git-svn-svk-mirrorpaths.sh",
+      "born": 1165295858,
+      "died": 1171709587,
+      "sha": "befc9adc0ced7d3e1c1316d6420007357d50b202",
+      "author": "Eric Wong",
+      "subject": "git-svn: fix useSvmProps, hopefully for the last time"
+    },
+    {
+      "path": "t/t3433-rebase-options-compatibility.sh",
+      "born": 1572616798,
+      "died": 1578860861,
+      "sha": "4d924528d8bfe947abfc54ee9bd3892ab509c8cd",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'ra/rebase-i-more-options'\""
+    },
+    {
+      "path": "t/unit-tests/clar-generate.awk",
+      "born": 1725459432,
+      "died": 1731655961,
+      "sha": "9a91ab940012601247d6ef46e10e0c136b86ba69",
+      "author": "Patrick Steinhardt",
+      "subject": "t/unit-tests: convert \"clar-generate.awk\" into a shell script"
+    },
+    {
+      "path": "write-blob.c",
+      "born": 1115016349,
+      "died": 1120866715,
+      "sha": "7672db20c2060f20b01788e4a4289ebc5f818605",
+      "author": "Bryan Larsen",
+      "subject": "[PATCH] Expose object ID computation functions."
+    },
+    {
+      "path": "t/t7412-submodule--helper.sh",
+      "born": 1456786715,
+      "died": 1462411339,
+      "sha": "89044baa8b8a14b48e78a42ebdc43cfcd144ce28",
+      "author": "Jeff King",
+      "subject": "submodule: stop sanitizing config options"
+    },
+    {
+      "path": "debian/git-arch.files",
+      "born": 1131187182,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/git-cvs.files",
+      "born": 1131187182,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/git-doc.files",
+      "born": 1131187182,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/git-email.files",
+      "born": 1131187182,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "debian/git-svn.files",
+      "born": 1131187182,
+      "died": 1136603892,
+      "sha": "7d0e65b892ff0adf2ba6626bbe7cdfc723a8b702",
+      "author": "Junio C Hamano",
+      "subject": "Retire debian/ directory."
+    },
+    {
+      "path": "Documentation/git-write-blob.txt",
+      "born": 1115760750,
+      "died": 1120866715,
+      "sha": "7672db20c2060f20b01788e4a4289ebc5f818605",
+      "author": "Bryan Larsen",
+      "subject": "[PATCH] Expose object ID computation functions."
+    },
+    {
+      "path": "t/t6043-merge-rename-directories.sh",
+      "born": 1518634298,
+      "died": 1523437631,
+      "sha": "8b026edac3104ecc40a68fd58b764fb3c717babb",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'en/rename-directory-detection'\""
+    },
+    {
+      "path": "build-rev-cache.c",
+      "born": 1122166481,
+      "died": 1126728535,
+      "sha": "0f56479d7325083953be36b8c8ee90380ff27f92",
+      "author": "Junio C Hamano",
+      "subject": "Retire info/rev-cache"
+    },
+    {
+      "path": "rev-cache.c",
+      "born": 1122166481,
+      "died": 1126728535,
+      "sha": "0f56479d7325083953be36b8c8ee90380ff27f92",
+      "author": "Junio C Hamano",
+      "subject": "Retire info/rev-cache"
+    },
+    {
+      "path": "rev-cache.h",
+      "born": 1122166481,
+      "died": 1126728535,
+      "sha": "0f56479d7325083953be36b8c8ee90380ff27f92",
+      "author": "Junio C Hamano",
+      "subject": "Retire info/rev-cache"
+    },
+    {
+      "path": "show-rev-cache.c",
+      "born": 1122166481,
+      "died": 1126728535,
+      "sha": "0f56479d7325083953be36b8c8ee90380ff27f92",
+      "author": "Junio C Hamano",
+      "subject": "Retire info/rev-cache"
+    },
+    {
+      "path": "t/t2408-worktree-relative.sh",
+      "born": 1728357151,
+      "died": 1732918975,
+      "sha": "b7016344f1d4ef8457821e0436f335ec388b8dac",
+      "author": "Caleb White",
+      "subject": "worktree: add relative cli/config options to `add` command"
+    },
+    {
+      "path": "Documentation/git-notes.txt",
+      "born": 1229774733,
+      "died": 1234330293,
+      "sha": "954cfb5cfd17d57b9b31b19b73efe73199407e07",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'js/notes'\""
+    },
+    {
+      "path": "git-notes.sh",
+      "born": 1229774733,
+      "died": 1234330293,
+      "sha": "954cfb5cfd17d57b9b31b19b73efe73199407e07",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'js/notes'\""
+    },
+    {
+      "path": "contrib/fast-import/p4-fast-export.py",
+      "born": 1170199019,
+      "died": 1174424967,
+      "sha": "c5fdcbcc20ebf0716fd17e3ac4f73baacf38a699",
+      "author": "Simon Hausmann",
+      "subject": "Removed p4-fast-export and p4-git-sync as they've been integrated into git-p4 now."
+    },
+    {
+      "path": "stripspace.c",
+      "born": 1117482660,
+      "died": 1121533526,
+      "sha": "c5f7674a97e621bfab5544165098b4860ee6e247",
+      "author": "Linus Torvalds",
+      "subject": "Prepare git-tools for merging into the main git archive"
+    },
+    {
+      "path": "t/unit-tests/clar/test/.gitignore",
+      "born": 1725459408,
+      "died": 1729508193,
+      "sha": "7d5f18a901a7b2c2fd4722b0dbc915b97e61787b",
+      "author": "Patrick Steinhardt",
+      "subject": "t/unit-tests: update clar to 206accb"
+    },
+    {
+      "path": "t/unit-tests/clar/test/Makefile",
+      "born": 1725459408,
+      "died": 1729508193,
+      "sha": "7d5f18a901a7b2c2fd4722b0dbc915b97e61787b",
+      "author": "Patrick Steinhardt",
+      "subject": "t/unit-tests: update clar to 206accb"
+    },
+    {
+      "path": "git-clone-dumb-http",
+      "born": 1122166507,
+      "died": 1125906459,
+      "sha": "0516de30e8bdd26086e2a3edd3375981fd0c34d6",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-clone-dumb-http."
+    },
+    {
+      "path": "contrib/fast-import/p4-debug.py",
+      "born": 1170972019,
+      "died": 1174334352,
+      "sha": "86949eef4088d7b57fe7433568d573a926816f5c",
+      "author": "Simon Hausmann",
+      "subject": "Start moving the git-p4 tools into one single script."
+    },
+    {
+      "path": "delta.c",
+      "born": 1116622757,
+      "died": 1119868413,
+      "sha": "c4584ae3fd7cd595a638a07dfd853e9d2745e930",
+      "author": "Junio C Hamano",
+      "subject": "[PATCH] Remove \"delta\" object representation."
+    },
+    {
+      "path": "git-deltafy-script",
+      "born": 1116622823,
+      "died": 1119868413,
+      "sha": "c4584ae3fd7cd595a638a07dfd853e9d2745e930",
+      "author": "Junio C Hamano",
+      "subject": "[PATCH] Remove \"delta\" object representation."
+    },
+    {
+      "path": "mkdelta.c",
+      "born": 1116622823,
+      "died": 1119868413,
+      "sha": "c4584ae3fd7cd595a638a07dfd853e9d2745e930",
+      "author": "Junio C Hamano",
+      "subject": "[PATCH] Remove \"delta\" object representation."
+    },
+    {
+      "path": "contrib/fast-import/p4-clean-tags.py",
+      "born": 1171099563,
+      "died": 1174334352,
+      "sha": "86949eef4088d7b57fe7433568d573a926816f5c",
+      "author": "Simon Hausmann",
+      "subject": "Start moving the git-p4 tools into one single script."
+    },
+    {
+      "path": "Documentation/git-mkdelta.txt",
+      "born": 1116783857,
+      "died": 1119868413,
+      "sha": "c4584ae3fd7cd595a638a07dfd853e9d2745e930",
+      "author": "Junio C Hamano",
+      "subject": "[PATCH] Remove \"delta\" object representation."
+    },
+    {
+      "path": "git-parse-remote",
+      "born": 1121498184,
+      "died": 1124531846,
+      "sha": "e0bfc81e05e57679916ab070c8fb2525f24771d4",
+      "author": "Junio C Hamano",
+      "subject": "[PATCH] Retire git-parse-remote."
+    },
+    {
+      "path": "ci/git-problem-matcher.json",
+      "born": 1586539093,
+      "died": 1589563442,
+      "sha": "4024295568276bffbea6d2c84a9feb1ad1205a41",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"ci: add a problem matcher for GitHub Actions\""
+    },
+    {
+      "path": "builtin/skew.c",
+      "born": 1307819051,
+      "died": 1310666526,
+      "sha": "c6d72c49720aa333e9c646f447147e8e546df174",
+      "author": "Junio C Hamano",
+      "subject": "Revert clock-skew based attempt to optimize tag --contains traversal"
+    },
+    {
+      "path": "t/t3007-ls-files-other-negative.sh",
+      "born": 1455527019,
+      "died": 1458324375,
+      "sha": "5cee349370bd2dce48d0d653ab4ce99bb79a3415",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Merge branch 'nd/exclusion-regression-fix'\""
+    },
+    {
+      "path": "Documentation/git-zip-tree.txt",
+      "born": 1156627161,
+      "died": 1159023971,
+      "sha": "31756c5da8198eb09f2792230e1bed4d107f5135",
+      "author": "Rene Scharfe",
+      "subject": "Remove git-zip-tree"
+    },
+    {
+      "path": "Documentation/git-build-rev-cache.txt",
+      "born": 1124786987,
+      "died": 1126728535,
+      "sha": "0f56479d7325083953be36b8c8ee90380ff27f92",
+      "author": "Junio C Hamano",
+      "subject": "Retire info/rev-cache"
+    },
+    {
+      "path": "Documentation/git-show-rev-cache.txt",
+      "born": 1124786987,
+      "died": 1126728535,
+      "sha": "0f56479d7325083953be36b8c8ee90380ff27f92",
+      "author": "Junio C Hamano",
+      "subject": "Retire info/rev-cache"
+    },
+    {
+      "path": "t/t5100-delta-pull.sh",
+      "born": 1117951898,
+      "died": 1119868413,
+      "sha": "c4584ae3fd7cd595a638a07dfd853e9d2745e930",
+      "author": "Junio C Hamano",
+      "subject": "[PATCH] Remove \"delta\" object representation."
+    },
+    {
+      "path": "CREDITS-GEN",
+      "born": 1171850808,
+      "died": 1173720364,
+      "sha": "bb616ddd159508e6c6469626d494a69e28da7032",
+      "author": "Shawn O. Pearce",
+      "subject": "git-gui: Revert \"git-gui: Display all authors of git-gui.\" This reverts commit 871f4c97ad7e021d1a0a98c80c5da77fcf70e4af."
+    },
+    {
+      "path": "Documentation/git-pickaxe.txt",
+      "born": 1161298804,
+      "died": 1163040474,
+      "sha": "acca687fa9db8eaa380b65d63c3f0d4364892acf",
+      "author": "Junio C Hamano",
+      "subject": "git-pickaxe: retire pickaxe"
+    },
+    {
+      "path": "t/t8003-pickaxe.sh",
+      "born": 1161298804,
+      "died": 1163040474,
+      "sha": "acca687fa9db8eaa380b65d63c3f0d4364892acf",
+      "author": "Junio C Hamano",
+      "subject": "git-pickaxe: retire pickaxe"
+    },
+    {
+      "path": "debian/git-core.install",
+      "born": 1122014167,
+      "died": 1123718076,
+      "sha": "5acc5bfd6303f1fec4b3d175a15a2ff800983be7",
+      "author": "Matthias Urlichs",
+      "subject": "Debian packaging fixes."
+    },
+    {
+      "path": "git-findtags.perl",
+      "born": 1129225662,
+      "died": 1130876763,
+      "sha": "e3a39000e295e4bd6faff97decc31e6cb4520bb1",
+      "author": "Petr Baudis",
+      "subject": "Remove git-findtags.perl"
+    },
+    {
+      "path": "Documentation/extensions.rb",
+      "born": 1413070656,
+      "died": 1414368823,
+      "sha": "c6c3e0db842c0c3649de27edd28f8a6975bee105",
+      "author": "brian m. carlson",
+      "subject": "Documentation: remove Asciidoctor linkgit macro"
+    },
+    {
+      "path": "Documentation/git-clone-dumb-http.txt",
+      "born": 1124786987,
+      "died": 1125906459,
+      "sha": "0516de30e8bdd26086e2a3edd3375981fd0c34d6",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-clone-dumb-http."
+    },
+    {
+      "path": "gsimm.c",
+      "born": 1145089959,
+      "died": 1146167306,
+      "sha": "b8c59e6ad30697e7313b28ec0f7c7c9f1e4c7b5e",
+      "author": "Junio C Hamano",
+      "subject": "Retire rabinpoly fingerprinting code"
+    },
+    {
+      "path": "gsimm.h",
+      "born": 1145089959,
+      "died": 1146167306,
+      "sha": "b8c59e6ad30697e7313b28ec0f7c7c9f1e4c7b5e",
+      "author": "Junio C Hamano",
+      "subject": "Retire rabinpoly fingerprinting code"
+    },
+    {
+      "path": "rabinpoly.c",
+      "born": 1145089959,
+      "died": 1146167306,
+      "sha": "b8c59e6ad30697e7313b28ec0f7c7c9f1e4c7b5e",
+      "author": "Junio C Hamano",
+      "subject": "Retire rabinpoly fingerprinting code"
+    },
+    {
+      "path": "rabinpoly.h",
+      "born": 1145089959,
+      "died": 1146167306,
+      "sha": "b8c59e6ad30697e7313b28ec0f7c7c9f1e4c7b5e",
+      "author": "Junio C Hamano",
+      "subject": "Retire rabinpoly fingerprinting code"
+    },
+    {
+      "path": "test-gsimm.c",
+      "born": 1145089959,
+      "died": 1146167306,
+      "sha": "b8c59e6ad30697e7313b28ec0f7c7c9f1e4c7b5e",
+      "author": "Junio C Hamano",
+      "subject": "Retire rabinpoly fingerprinting code"
+    },
+    {
+      "path": "tools/.gitignore",
+      "born": 1125054005,
+      "died": 1126120976,
+      "sha": "597c9cc540c2ca5d0b0eeaa3f453dffa14afab6d",
+      "author": "Junio C Hamano",
+      "subject": "Flatten tools/ directory to make build procedure simpler."
+    },
+    {
+      "path": "t/unit-tests/clar/test/selftest_suite/CMakeLists.txt",
+      "born": 1757509798,
+      "died": 1758546971,
+      "sha": "93dbb6b3c572fc8877b56233730b5d12b327a7a4",
+      "author": "Patrick Steinhardt",
+      "subject": "t/unit-tests: update to 10e96bc"
+    },
+    {
+      "path": "outgoing/packfile.h",
+      "born": 1503094816,
+      "died": 1503969161,
+      "sha": "97e64b0c9493014df542ecbc04c4e7d04b1f5e0c",
+      "author": "Jonathan Tan",
+      "subject": "Remove inadvertently added outgoing/packfile.h"
+    },
+    {
+      "path": "contrib/fast-import/p4-git-sync.py",
+      "born": 1173736834,
+      "died": 1174424967,
+      "sha": "c5fdcbcc20ebf0716fd17e3ac4f73baacf38a699",
+      "author": "Simon Hausmann",
+      "subject": "Removed p4-fast-export and p4-git-sync as they've been integrated into git-p4 now."
+    },
+    {
+      "path": "Documentation/git-show-branches-script.txt",
+      "born": 1124095335,
+      "died": 1124777806,
+      "sha": "f5e375c9a99d731c05eef701f119da85d62fc158",
+      "author": "Junio C Hamano",
+      "subject": "Clean-up output from  \"git show-branch\" and document it."
+    },
+    {
+      "path": "git-show-branches-script",
+      "born": 1124095335,
+      "died": 1124777806,
+      "sha": "f5e375c9a99d731c05eef701f119da85d62fc158",
+      "author": "Junio C Hamano",
+      "subject": "Clean-up output from  \"git show-branch\" and document it."
+    },
+    {
+      "path": "git-fetch-dumb-http",
+      "born": 1122356538,
+      "died": 1122882109,
+      "sha": "0f2b4c4654a046bc2ccaeafd3340450edf4aeb7e",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-fetch-dumb-http and missing-revs"
+    },
+    {
+      "path": "missing-revs.c",
+      "born": 1122356538,
+      "died": 1122882109,
+      "sha": "0f2b4c4654a046bc2ccaeafd3340450edf4aeb7e",
+      "author": "Junio C Hamano",
+      "subject": "Retire git-fetch-dumb-http and missing-revs"
+    },
+    {
+      "path": "Documentation/core-git.txt",
+      "born": 1115362132,
+      "died": 1115760750,
+      "sha": "2cf565c53c88c557eedd7e5629437b3c6fe74329",
+      "author": "David Greaves",
+      "subject": "[PATCH 1/4] split core-git.txt and update"
+    },
+    {
+      "path": "Documentation/merge-pull-opts.txt",
+      "born": 1131091580,
+      "died": 1131341456,
+      "sha": "93d69d86912c44206543f6670e93f9fc6f2f859f",
+      "author": "Jon Loeliger",
+      "subject": "Refactored merge options into separate merge-options.txt."
+    },
+    {
+      "path": "merge-tree.c",
+      "born": 1113467843,
+      "died": 1113679452,
+      "sha": "2fbdd1317480d2f14756d94e41a8eb07442d4841",
+      "author": "Linus Torvalds",
+      "subject": "Remove \"merge-tree.c\""
+    },
+    {
+      "path": "Documentation/split_docs.pl",
+      "born": 1115572968,
+      "died": 1115760750,
+      "sha": "2cf565c53c88c557eedd7e5629437b3c6fe74329",
+      "author": "David Greaves",
+      "subject": "[PATCH 1/4] split core-git.txt and update"
+    },
+    {
+      "path": "compat/strchrnul.c",
+      "born": 1194569376,
+      "died": 1194695748,
+      "sha": "9e79f00f06a5500b30941e6925adda070504e6cf",
+      "author": "Andreas Ericsson",
+      "subject": "Simplify strchrnul() compat code"
+    },
+    {
+      "path": "unresolve.c",
+      "born": 1145476289,
+      "died": 1145515925,
+      "sha": "2bd452d3b9f62ecc3406307cd6a5553856d21ff2",
+      "author": "Junio C Hamano",
+      "subject": "git-update-index --unresolve"
+    },
+    {
+      "path": "t/t0001-delta.sh",
+      "born": 1134419314,
+      "died": 1134434595,
+      "sha": "86c9523305f75818d4dce485a18f6b4ccae78233",
+      "author": "Junio C Hamano",
+      "subject": "Revert \"Add deltifier test.\""
+    },
+    {
+      "path": "Documentation/cmds-ancillaryinterrogators.txt",
+      "born": 1169161393,
+      "died": 1169164933,
+      "sha": "72fe6a59890870ed9c3e9e1e6381fc0d7ba75fe4",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: Generate command lists."
+    },
+    {
+      "path": "Documentation/cmds-ancillarymanipulators.txt",
+      "born": 1169161393,
+      "died": 1169164933,
+      "sha": "72fe6a59890870ed9c3e9e1e6381fc0d7ba75fe4",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: Generate command lists."
+    },
+    {
+      "path": "Documentation/cmds-mainporcelain.txt",
+      "born": 1169161393,
+      "died": 1169164933,
+      "sha": "72fe6a59890870ed9c3e9e1e6381fc0d7ba75fe4",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: Generate command lists."
+    },
+    {
+      "path": "Documentation/cmds-plumbinginterrogators.txt",
+      "born": 1169161393,
+      "died": 1169164933,
+      "sha": "72fe6a59890870ed9c3e9e1e6381fc0d7ba75fe4",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: Generate command lists."
+    },
+    {
+      "path": "Documentation/cmds-plumbingmanipulators.txt",
+      "born": 1169161393,
+      "died": 1169164933,
+      "sha": "72fe6a59890870ed9c3e9e1e6381fc0d7ba75fe4",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: Generate command lists."
+    },
+    {
+      "path": "Documentation/cmds-synchingrepositories.txt",
+      "born": 1169161393,
+      "died": 1169164933,
+      "sha": "72fe6a59890870ed9c3e9e1e6381fc0d7ba75fe4",
+      "author": "Junio C Hamano",
+      "subject": "Documentation: Generate command lists."
+    },
+    {
+      "path": "Documentation/config/dummy.txt",
+      "born": 1540621354,
+      "died": 1540621431,
+      "sha": "6053f1ae13ced4e6c1a8315e1b8308c79a587e2f",
+      "author": "Nguyễn Thái Ngọc Duy",
+      "subject": "config.txt: remove config/dummy.txt"
+    },
+    {
+      "path": "t/unit-tests/lib-reftable-clar.c",
+      "born": 1753367308,
+      "died": 1753367317,
+      "sha": "9bbc981c6f27e00d050d4f70b0293f56e39b019a",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: finalize migration of reftable-related tests"
+    },
+    {
+      "path": "t/unit-tests/lib-reftable-clar.h",
+      "born": 1753367308,
+      "died": 1753367317,
+      "sha": "9bbc981c6f27e00d050d4f70b0293f56e39b019a",
+      "author": "Seyi Kuforiji",
+      "subject": "t/unit-tests: finalize migration of reftable-related tests"
+    },
+    {
+      "path": "t/t3070/wildtest.txt",
+      "born": 1350282352,
+      "died": 1350282355,
+      "sha": "feabcc173b7a5f55c2b1ec78f230276c63ae4d36",
+      "author": "Nguyễn Thái Ngọc Duy",
+      "subject": "Integrate wildmatch to git"
+    },
+    {
+      "path": "contrib/coccinelle/refs.pending.cocci",
+      "born": 1634377166,
+      "died": 1634377167,
+      "sha": "f1da24ca5eeecf8931ffc08b4c8251c689c94a47",
+      "author": "Ævar Arnfjörð Bjarmason",
+      "subject": "refs API: post-migration API renaming [2/2]"
+    },
+    {
+      "path": "git-rebase--common.sh",
+      "born": null,
+      "died": 1564586321,
+      "sha": "5efed0ecf936596377c241aa0e0bd40839bafbd5",
+      "author": "Johannes Schindelin",
+      "subject": "rebase: fold git-rebase--common into the -p backend"
+    },
+    {
+      "path": "git-rebase--am.sh",
+      "born": null,
+      "died": 1564586318,
+      "sha": "d5b581f228fb8b2ec3a9d6225f657dff7d28925d",
+      "author": "Johannes Schindelin",
+      "subject": "Drop unused git-rebase--am.sh"
+    },
+    {
+      "path": "t/t1200-tutorial.sh",
+      "born": null,
+      "died": 1502313773,
+      "sha": "3ae6bf9265e8c89303d1bb86ae6e00015d2eaa5f",
+      "author": "Stefan Beller",
+      "subject": "t1200: remove t1200-tutorial.sh"
+    },
+    {
+      "path": "contrib/subtree/asciidoc.conf",
+      "born": null,
+      "died": 1334027485,
+      "sha": "c96c5383ff05e58be83116f1b97bd438bffc7450",
+      "author": "David A. Greene",
+      "subject": "Remove unnecessary git-subtree files"
+    },
+    {
+      "path": "contrib/subtree/git-subtree",
+      "born": null,
+      "died": 1334027485,
+      "sha": "c96c5383ff05e58be83116f1b97bd438bffc7450",
+      "author": "David A. Greene",
+      "subject": "Remove unnecessary git-subtree files"
+    },
+    {
+      "path": "contrib/subtree/install.sh",
+      "born": null,
+      "died": 1334027485,
+      "sha": "c96c5383ff05e58be83116f1b97bd438bffc7450",
+      "author": "David A. Greene",
+      "subject": "Remove unnecessary git-subtree files"
+    },
+    {
+      "path": "contrib/subtree/manpage-base.xsl",
+      "born": null,
+      "died": 1334027485,
+      "sha": "c96c5383ff05e58be83116f1b97bd438bffc7450",
+      "author": "David A. Greene",
+      "subject": "Remove unnecessary git-subtree files"
+    },
+    {
+      "path": "contrib/subtree/manpage-normal.xsl",
+      "born": null,
+      "died": 1334027485,
+      "sha": "c96c5383ff05e58be83116f1b97bd438bffc7450",
+      "author": "David A. Greene",
+      "subject": "Remove unnecessary git-subtree files"
+    },
+    {
+      "path": "contrib/subtree/shellopts.sh",
+      "born": null,
+      "died": 1334027485,
+      "sha": "c96c5383ff05e58be83116f1b97bd438bffc7450",
+      "author": "David A. Greene",
+      "subject": "Remove unnecessary git-subtree files"
+    },
+    {
+      "path": "gitweb/test/Märchen",
+      "born": null,
+      "died": 1212258498,
+      "sha": "6ab69bf253848d641fb08348eca10b7cf79fd275",
+      "author": "Jakub Narebski",
+      "subject": "gitweb: Remove gitweb/test/ directory"
+    },
+    {
+      "path": "gitweb/test/file with spaces",
+      "born": null,
+      "died": 1212258498,
+      "sha": "6ab69bf253848d641fb08348eca10b7cf79fd275",
+      "author": "Jakub Narebski",
+      "subject": "gitweb: Remove gitweb/test/ directory"
+    },
+    {
+      "path": "gitweb/test/file+plus+sign",
+      "born": null,
+      "died": 1212258498,
+      "sha": "6ab69bf253848d641fb08348eca10b7cf79fd275",
+      "author": "Jakub Narebski",
+      "subject": "gitweb: Remove gitweb/test/ directory"
+    },
+    {
+      "path": "git-cherry.sh",
+      "born": null,
+      "died": 1162754781,
+      "sha": "c74390e4a1d78e718de72e5615b7352aeec03979",
+      "author": "Junio C Hamano",
+      "subject": "cherry is built-in, do not ship git-cherry.sh"
+    },
+    {
+      "path": "git.sh",
+      "born": null,
+      "died": 1132205564,
+      "sha": "27dedf0c3b78d1072fb5449149421284f9e5297b",
+      "author": "Junio C Hamano",
+      "subject": "GIT 0.99.9j aka 1.0rc3"
+    },
+    {
+      "path": "cvs2git.c",
+      "born": null,
+      "died": 1121533526,
+      "sha": "c5f7674a97e621bfab5544165098b4860ee6e247",
+      "author": "Linus Torvalds",
+      "subject": "Prepare git-tools for merging into the main git archive"
+    }
+  ],
+  "extinctions": [
+    {
+      "sha": "e448263716f1c89ddcd6e5423c2c119d767b5518",
+      "time": 1653576631,
+      "year": 2022,
+      "author": "Jiang Xin",
+      "subject": "po/git.pot: this is now a generated file",
+      "deletions": 25151,
+      "files": 1
+    },
+    {
+      "sha": "71e3a31e40203e3ac9cc4bf5d5cac943963f1e8f",
+      "time": 1656102234,
+      "year": 2022,
+      "author": "Peter Krefting",
+      "subject": "l10n: sv.po: Update Swedish translation (5367t0f0u)",
+      "deletions": 22159,
+      "files": 1
+    },
+    {
+      "sha": "c9d5deafe2447e240d995ca1dd904b8b2124c507",
+      "time": 1655989708,
+      "year": 2022,
+      "author": "Yi-Jyun Pan",
+      "subject": "l10n: zh_TW: v2.37.0 round 1",
+      "deletions": 19973,
+      "files": 1
+    }
+  ]
+}

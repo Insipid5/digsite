@@ -5,7 +5,7 @@
     "sha": "1b7f0e2940856d3bf7aaf4be97b5f236691feec3",
     "time": 1796401064
   },
-  "generatedAt": "2026-12-07T02:38:56.740Z",
+  "generatedAt": "2026-12-07T03:05:12.978Z",
   "files": {
     "rock": 7106,
     "blamed": 4000,
@@ -14,7 +14,7 @@
   "totals": {
     "lines": 1010583,
     "commits": 21831,
-    "authors": 2015,
+    "authors": 2007,
     "fossils": 5185,
     "years": 14
   },
@@ -29,8 +29,8 @@
     {
       "year": 2013,
       "lines": 3125,
-      "commits": 1116,
-      "deletions": 112573,
+      "commits": 1077,
+      "deletions": 86801,
       "topAuthors": [
         {
           "name": "Paul O’Shannessy",
@@ -63,8 +63,8 @@
     {
       "year": 2014,
       "lines": 1679,
-      "commits": 1312,
-      "deletions": 34086,
+      "commits": 1247,
+      "deletions": 31917,
       "topAuthors": [
         {
           "name": "Paul O’Shannessy",
@@ -97,8 +97,8 @@
     {
       "year": 2015,
       "lines": 3784,
-      "commits": 1556,
-      "deletions": 70769,
+      "commits": 1537,
+      "deletions": 61524,
       "topAuthors": [
         {
           "name": "Sophie Alpert",
@@ -131,8 +131,8 @@
     {
       "year": 2016,
       "lines": 17991,
-      "commits": 1537,
-      "deletions": 132263,
+      "commits": 1533,
+      "deletions": 129234,
       "topAuthors": [
         {
           "name": "Sophie Alpert",
@@ -165,8 +165,8 @@
     {
       "year": 2017,
       "lines": 60328,
-      "commits": 1595,
-      "deletions": 295700,
+      "commits": 1587,
+      "deletions": 269311,
       "topAuthors": [
         {
           "name": "Dan Abramov",
@@ -199,8 +199,8 @@
     {
       "year": 2018,
       "lines": 32112,
-      "commits": 1013,
-      "deletions": 62393,
+      "commits": 1004,
+      "deletions": 56897,
       "topAuthors": [
         {
           "name": "Andrew Clark",
@@ -233,8 +233,8 @@
     {
       "year": 2019,
       "lines": 59930,
-      "commits": 1965,
-      "deletions": 238467,
+      "commits": 1943,
+      "deletions": 163923,
       "topAuthors": [
         {
           "name": "Brian Vaughn",
@@ -267,8 +267,8 @@
     {
       "year": 2020,
       "lines": 66340,
-      "commits": 1079,
-      "deletions": 144975,
+      "commits": 1068,
+      "deletions": 126993,
       "topAuthors": [
         {
           "name": "Dan Abramov",
@@ -301,8 +301,8 @@
     {
       "year": 2021,
       "lines": 57965,
-      "commits": 926,
-      "deletions": 110995,
+      "commits": 918,
+      "deletions": 78391,
       "topAuthors": [
         {
           "name": "Brian Vaughn",
@@ -335,8 +335,8 @@
     {
       "year": 2022,
       "lines": 52657,
-      "commits": 987,
-      "deletions": 173333,
+      "commits": 947,
+      "deletions": 142020,
       "topAuthors": [
         {
           "name": "Josh Story",
@@ -369,8 +369,8 @@
     {
       "year": 2023,
       "lines": 134177,
-      "commits": 1955,
-      "deletions": 299807,
+      "commits": 1932,
+      "deletions": 149538,
       "topAuthors": [
         {
           "name": "Joe Savona",
@@ -403,8 +403,8 @@
     {
       "year": 2024,
       "lines": 158270,
-      "commits": 2171,
-      "deletions": 234492,
+      "commits": 2145,
+      "deletions": 171076,
       "topAuthors": [
         {
           "name": "Sebastian Markbåge",
@@ -437,8 +437,8 @@
     {
       "year": 2025,
       "lines": 162376,
-      "commits": 1434,
-      "deletions": 327712,
+      "commits": 1432,
+      "deletions": 118196,
       "topAuthors": [
         {
           "name": "Sebastian Markbåge",
@@ -471,8 +471,8 @@
     {
       "year": 2026,
       "lines": 199849,
-      "commits": 580,
-      "deletions": 117623,
+      "commits": 575,
+      "deletions": 108406,
       "topAuthors": [
         {
           "name": "Joseph Savona",
@@ -41998,31 +41998,31 @@
   ],
   "extinctions": [
     {
-      "sha": "9eabb37338e6bea18441dec58a4284fe00ee09ae",
-      "time": 1737749950,
-      "year": 2025,
-      "author": "Joe Savona",
-      "subject": "[compiler][be] Remove unused experimental Rust port",
-      "deletions": 223571,
-      "files": 1146
-    },
-    {
-      "sha": "a13df48d4ed225ea516b8db553d2854edb9a48e2",
-      "time": 1692680108,
-      "year": 2023,
-      "author": "Joe Savona",
-      "subject": "[rust] Serialize range as array",
-      "deletions": 73054,
-      "files": 506
-    },
-    {
       "sha": "b8390310b14cce89fd26df83f969505b5f129f10",
       "time": 1567003172,
       "year": 2019,
       "author": "Brian Vaughn",
       "subject": "Revert \"Import React DevTools v4\"",
-      "deletions": 63526,
-      "files": 383
+      "deletions": 39878,
+      "files": 341
+    },
+    {
+      "sha": "75f7f1e9babb59ca599d590a407efd5a060a6492",
+      "time": 1374085293,
+      "year": 2013,
+      "author": "Paul O’Shannessy",
+      "subject": "remove likebutton from docs for now",
+      "deletions": 39568,
+      "files": 118
+    },
+    {
+      "sha": "ebb1d316bd7998db04916fd8fdb8d5f4a1b7df58",
+      "time": 1507310285,
+      "year": 2017,
+      "author": "Brian Vaughn",
+      "subject": "Delete documentation and website source (#11137)",
+      "deletions": 38154,
+      "files": 573
     }
   ]
 }
