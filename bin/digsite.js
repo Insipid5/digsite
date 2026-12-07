@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { analyze, yearOf } from '../src/analyze.js';
 import { renderSVG, THEMES, mix, compact, fmtInt, fmtDate, hashString } from '../src/render.js';
 import { renderHTML } from '../src/html.js';
@@ -273,7 +274,10 @@ function openFile(f) {
   } catch {}
 }
 
-const isMain = process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(new URL(import.meta.url).pathname);
+let isMain = false;
+try {
+  isMain = !!process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url));
+} catch {}
 if (isMain) {
   main().then((code) => process.exit(code));
 }

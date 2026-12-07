@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 export function makeRepo(steps) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'digsite-test-'));
   const run = (args, env = {}) =>
-    execFileSync('git', args, { cwd: dir, env: { ...process.env, GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1', ...env }, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
+    execFileSync('git', args, { cwd: dir, env: { ...process.env, GIT_CONFIG_GLOBAL: os.devNull, GIT_CONFIG_NOSYSTEM: '1', ...env }, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
   run(['init', '-q', '-b', 'main']);
   for (const s of steps) {
     for (const [p, content] of Object.entries(s.files)) {

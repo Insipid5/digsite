@@ -7,7 +7,7 @@
   "files": ["bin", "src", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test"
   },
   "keywords": ["git", "visualization", "git-blame", "history", "svg", "readme", "code-archaeology", "fun", "cli"],
   "license": "MIT",
